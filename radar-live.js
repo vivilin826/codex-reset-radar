@@ -3,7 +3,7 @@ const $ = id => document.getElementById(id);
 const bjDay = new Intl.DateTimeFormat('sv-SE', {timeZone:'Asia/Shanghai', year:'numeric', month:'2-digit', day:'2-digit'});
 const bjTime = new Intl.DateTimeFormat('zh-CN', {timeZone:'Asia/Shanghai', year:'numeric', month:'2-digit', day:'2-digit', hour:'2-digit', minute:'2-digit', hour12:false});
 const today = bjDay.format(new Date());
-let month = today.slice(0,7), selected = '', kind = 'all', limit = 5, events = [], busy = false;
+let weekOffset = 0, selected = '', kind = 'all', limit = 5, events = [], busy = false;
 const key = e => e.id + ':' + e.status;
 function node(tag, value) {
   const element = document.createElement(tag);
@@ -29,34 +29,53 @@ function record(parent, title, meta, description, url) {
   box.append(node('small',meta),node('h3',title),node('p',description),link);
   parent.append(box);
 }
-function shiftMonth(offset) {
-  const date = new Date(month + '-15T12:00:00Z');
-  date.setUTCMonth(date.getUTCMonth()+offset);
-  month = date.toISOString().slice(0,7);
-  selected = '';
-  draw();
+const dayMs = 86400000;
+const clock = new Intl.DateTimeFormat('en-GB', {timeZone:'Asia/Shanghai',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+const phaseNames = {announced:'预告', confirmed:'确认', observed:'观察'};
+function drawCalendar(filtered) {
+  const grouped = new Map();
+  for (const event of filtered) {
+    const date = bjDay.format(new Date(event.published_at));
+    if (!grouped.has(date)) grouped.set(date, []);
+    grouped.get(date).push(event);
+  }
+  const nowDay = Date.parse(bjDay.format(new Date()));
+  const weekday = (new Date(nowDay).getUTCDay()+6)%7;
+  const start = nowDay + (weekOffset*84-weekday-77)*dayMs;
+  const iso = offset => new Date(start+offset*dayMs).toISOString().slice(0,10);
+  $('month').textContent = iso(0).replaceAll('-','.')+' — '+iso(83).slice(5).replace('-','.')+' · 12 周';
+  $('next').disabled = weekOffset===0;
+  const table = $('days');
+  table.replaceChildren();
+  const header = table.createTHead().insertRow();
+  header.append(node('th','周'));
+  for(let w=0;w<12;w++) header.append(node('th',iso(w*7).slice(5).replace('-','.')));
+  const body = table.createTBody();
+  for(const [r,weekday] of Array.from('一二三四五六日').entries()){
+    const row = body.insertRow();
+    const label=node('th',weekday); label.scope='row'; row.append(label);
+    for(let w=0;w<12;w++){
+      const day=iso(w*7+r), items=(grouped.get(day)||[]).slice().reverse();
+      const cell = node(items.length?'button':'span','');
+      cell.className='day-cell';
+      cell.append(node('b',Number(day.slice(-2))));
+      if(items.length){
+        const has = status=>items.some(e=>e.status===status);
+        const tone = has('announced') && has('confirmed')?'both':has('confirmed')?'done':has('announced')?'forecast':'observation';
+        cell.classList.add(tone);
+        const lines=items.map(e=>(phaseNames[e.status]||'记录')+' '+clock.format(new Date(e.published_at)));
+        for(const line of lines) cell.append(node('small',line));
+        cell.setAttribute('aria-label',day+' '+lines.join('，'));
+        cell.setAttribute('aria-pressed',String(selected===day));
+        cell.onclick=()=>{selected=selected===day?'':day;limit=5;draw();$('rows').scrollIntoView({block:'nearest'})};
+      }
+      row.insertCell().append(cell);
+    }
+  }
 }
 function draw() {
   const filtered = events.filter(e => kind==='all' || e.type===kind || e.status===kind);
-  const dates = new Set(filtered.map(e => bjDay.format(new Date(e.published_at))));
-  const [year, m] = month.split('-').map(Number);
-  $('month').textContent = year+' 年 '+m+' 月';
-  const days = $('days');
-  days.replaceChildren(...Array.from('一二三四五六日',d=>node('small',d)));
-  const first = new Date(Date.UTC(year,m-1,1)).getUTCDay();
-  for(let i=0;i<(first+6)%7;i++) days.append(node('span',''));
-  const count = new Date(Date.UTC(year,m,0)).getUTCDate();
-  for(let i=1;i<=count;i++){
-    const day = month+'-'+String(i).padStart(2,'0');
-    const active = dates.has(day);
-    const cell = node(active?'button':'span',i);
-    if(active){
-      cell.setAttribute('aria-label',day+' 查看公告');
-      cell.setAttribute('aria-pressed',String(day===selected));
-      cell.onclick=()=>{selected=selected===day?'':day;limit=5;draw()};
-    }
-    days.append(cell);
-  }
+  drawCalendar(filtered);
   $('clear').hidden=!selected;
   $('clear').textContent=selected+' × 清除日期';
   const visible=filtered.filter(e=>!selected || selected===bjDay.format(new Date(e.published_at)));
@@ -65,8 +84,9 @@ function draw() {
   if(!visible.length) $('rows').append(node('p','这个筛选条件下暂无记录。'));
   $('more').hidden=visible.length<=limit;
 }
-$('back').onclick=()=>shiftMonth(-1);
-$('next').onclick=()=>shiftMonth(1);
+function shiftWeeks(delta){ weekOffset=Math.min(0,weekOffset+delta); selected='';limit=5;draw(); }
+$('back').onclick=()=>shiftWeeks(-1);
+$('next').onclick=()=>shiftWeeks(1);
 $('more').onclick=()=>{limit+=10;draw()};
 $('clear').onclick=()=>{selected='';draw()};
 const filters=document.querySelectorAll('[data-kind]');
@@ -113,6 +133,10 @@ $('wish').onclick = () => {
 };
 function update(data){
   events=[...data.events];
+  const grantAnnouncement = data.source_posts?.['2125784147889393806'];
+  if(grantAnnouncement && !events.some(e=>e.source_url===grantAnnouncement.url)){
+    events.push({id:grantAnnouncement.id,type:'banked',status:'announced',status_label:'Tibo 已预告',title:'11 月 26 日重置卡发放预告',summary:grantAnnouncement.translation || grantAnnouncement.text,published_at:grantAnnouncement.published_at,source_url:grantAnnouncement.url});
+  }
   // Preserve the two November banked grants verified in the previous archive.
   for(const id of ['2116692529970311254','2117035794678546764']){
     const p=data.source_posts?.[id];
@@ -136,8 +160,11 @@ function update(data){
   });
   $('stageNote').textContent = ['等待下一条明确预告。','已看到公开预告，正在等后续确认。','已收录公开确认，个人额度可在用量页查看。'][stage];
   $('total').textContent = events.length+' 条';
-  $('confirmed').textContent = events.filter(e=>e.status==='confirmed').length+' 条';
-  $('oldest').textContent = events.length ? bjDay.format(new Date(events.at(-1).published_at)).slice(5).replace('-','/') : '—';
+  const confirmations=events.filter(e=>e.status==='confirmed').map(e=>Date.parse(e.published_at));
+  const gaps=confirmations.slice(1).map((time,index)=>(confirmations[index]-time)/dayMs);
+  const formatGap=value=>Number(value.toFixed(1))+' 天';
+  $('meanGap').textContent=gaps.length?formatGap(gaps.reduce((a,b)=>a+b,0)/gaps.length):'—';
+  $('maxGap').textContent=gaps.length?formatGap(Math.max(...gaps)):'—';
   $('predictionLatest').replaceChildren();
   if (latest?.status === 'announced') {
     record($('predictionLatest'), latest.title, '当前预告 · 等待结果', latest.summary, latest.source_url);
@@ -153,6 +180,7 @@ function update(data){
     record($('predictions'),p.headline,p.window||'',followed?'后续已公布两次备用重置。':p.actual_kind||p.basis||'',followed?events.find(e=>e.id==='2117035794678546764').source_url:p.confirmation_url||p.source_url);
   }
   draw();
+  if(!baseline){const scroller=$('weekScroll');scroller.scrollLeft=scroller.scrollWidth;}
   const signals=events.filter(e=>['announced','confirmed'].includes(e.status));
   const fresh=signals.find(e=>!seen.has(key(e)));
   if(baseline && enabled && fresh && window.Notification?.permission==='granted'){
