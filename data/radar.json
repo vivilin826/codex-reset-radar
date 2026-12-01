@@ -2,14 +2,14 @@
   "mode": "live",
   "verified_at": "2026-10-31T06:15:00Z",
   "status": {
-    "emoji": "🗓️",
+    "emoji": "🎟️",
     "key": "announced",
     "title": "12 月 2 日早上约 8 点 · Codex 全局重置预告",
-    "description": "Tibo 预告美国太平洋标准时间 12 月 1 日下午 4 点左右全局重置，对应北京时间 12 月 2 日早上 8 点左右，具体生效时间以实际情况为准。"
+    "description": "预告尚未双来源落地确认，窗口可能变化。"
   },
   "forecast": {
     "label": "Tibo 已预告 · 全局重置",
-    "confidence": "尚未确认生效",
+    "confidence": "预告可信度：待双来源确认",
     "window": "北京时间 12 月 2 日早上 8 点左右",
     "reason": "Tibo 预告美国太平洋标准时间 12 月 1 日下午 4 点左右全局重置，对应北京时间 12 月 2 日早上 8 点左右，具体生效时间以实际情况为准。"
   },
@@ -20,8 +20,8 @@
     "explanation": "Go、Plus、Pro、Business 用户各获一张可留待之后使用的重置卡。北京时间 15:26 为公告时间，个人是否收到以 Codex Usage 为准。"
   },
   "advice": {
-    "title": "留意实际生效",
-    "text": "到预计时间后，可在 Codex Usage 查看个人额度是否刷新。"
+    "title": "大任务先留着",
+    "text": "看到落地确认后再放开跑被卡住的活，避免刚用完额度就重置。"
   },
   "evidence": [
     {
@@ -329,12 +329,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-11-30T22:36:16Z",
-    "last_success_at": "2026-11-30T22:36:16Z",
+    "last_attempt_at": "2026-12-01T11:39:20Z",
+    "last_success_at": "2026-12-01T11:39:21Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 0,
+    "new_or_changed": 1,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -5499,17 +5499,31 @@
       "published_at": "2026-12-01T06:13:50Z",
       "text": "Global reset tomorrow around 4pm PST. We're so back",
       "url": "https://x.com/thsottiaux/status/2127647342405054646",
-      "kind_hint": "planned",
+      "kind_hint": "global",
       "candidate_state": "announcement_candidate",
       "is_reply": false,
       "original_verification": "agent_direct_view",
       "upstream_source": "https://x.com/thsottiaux",
       "upstream_channel": "x",
       "quota_verified": false,
-      "translation": "Tibo 预告美国太平洋标准时间 12 月 1 日下午 4 点左右全局重置，对应北京时间 12 月 2 日早上 8 点左右，具体生效时间以实际情况为准。"
+      "translation": "美国太平洋标准时间明天下午 4 点左右（北京时间 12 月 2 日早上 8 点左右）会进行全局重置。我们回来了！"
     }
   },
   "review_queue": [
+    {
+      "id": "2127647342405054646",
+      "published_at": "2026-12-01T06:13:50Z",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "kind_hint": "global",
+      "candidate_state": "announcement_candidate",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "美国太平洋标准时间明天下午 4 点左右（北京时间 12 月 2 日早上 8 点左右）会进行全局重置。我们回来了！"
+    },
     {
       "id": "2125853628250599730",
       "published_at": "2026-11-26T07:26:16Z",
@@ -6189,20 +6203,6 @@
       "url": "https://x.com/thsottiaux/status/2102463847714247142",
       "kind_hint": "banked",
       "candidate_state": "context_candidate",
-      "is_reply": false,
-      "original_verification": "third_party_copy",
-      "upstream_source": "https://codex-reset.com/",
-      "upstream_channel": "timeline",
-      "quota_verified": false,
-      "translation": ""
-    },
-    {
-      "id": "2098685367058612394",
-      "published_at": "2026-09-12T08:09:17Z",
-      "text": "Reset for every paid Codex and ChatGPT Work user, announced with that morning's Astra quality update and confirmed fully propagated: “Reset all propagated. Sweet dreams.”",
-      "url": "https://x.com/thsottiaux/status/2098685367058612394",
-      "kind_hint": "global",
-      "candidate_state": "confirmation_candidate",
       "is_reply": false,
       "original_verification": "third_party_copy",
       "upstream_source": "https://codex-reset.com/",
