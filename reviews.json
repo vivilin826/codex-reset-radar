@@ -10,6 +10,17 @@
       "effective_at": "2026-11-26T07:26:16Z",
       "summary": "Go、Plus、Pro、Business 用户各获一张可留待之后使用的重置卡。北京时间 15:26 为公告时间，个人是否收到以 Codex Usage 为准。",
       "source_url": "https://x.com/thsottiaux/status/2125853628250599730"
+    },
+    {
+      "id": "2127647342405054646",
+      "title": "12 月 2 日早上约 8 点 · Codex 全局重置预告",
+      "type": "global",
+      "type_label": "全局重置预告",
+      "status": "announced",
+      "status_label": "Tibo 已预告 · 尚待生效",
+      "effective_at": null,
+      "summary": "Tibo 预告美国太平洋标准时间 12 月 1 日下午 4 点左右全局重置，对应北京时间 12 月 2 日早上 8 点左右，具体生效时间以实际情况为准。",
+      "source_url": "https://x.com/thsottiaux/status/2127647342405054646"
     }
   ],
   "_instructions": "New posts go to site/data/radar.json review_queue; manually verify original link, timing, plans, reset type, then put approved entries here. Add homepage forecast/status only after independently verified. Do not guess actual individual quota times."

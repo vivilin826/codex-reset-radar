@@ -2,12 +2,17 @@
   "mode": "live",
   "verified_at": "2026-10-31T06:15:00Z",
   "status": {
-    "emoji": "🎟️",
-    "key": "reset",
-    "title": "11 月 26 日重置卡已上线",
-    "description": "Go、Plus、Pro、Business 用户各获一张可留待之后使用的重置卡。北京时间 15:26 为公告时间，个人是否收到以 Codex Usage 为准。"
+    "emoji": "🗓️",
+    "key": "announced",
+    "title": "12 月 2 日早上约 8 点 · Codex 全局重置预告",
+    "description": "Tibo 预告美国太平洋标准时间 12 月 1 日下午 4 点左右全局重置，对应北京时间 12 月 2 日早上 8 点左右，具体生效时间以实际情况为准。"
   },
-  "forecast": {},
+  "forecast": {
+    "label": "Tibo 已预告 · 全局重置",
+    "confidence": "尚未确认生效",
+    "window": "北京时间 12 月 2 日早上 8 点左右",
+    "reason": "Tibo 预告美国太平洋标准时间 12 月 1 日下午 4 点左右全局重置，对应北京时间 12 月 2 日早上 8 点左右，具体生效时间以实际情况为准。"
+  },
   "last_reset": {
     "display": "11 月 26 日 15:26",
     "description": "Tibo 确认上线",
@@ -15,10 +20,18 @@
     "explanation": "Go、Plus、Pro、Business 用户各获一张可留待之后使用的重置卡。北京时间 15:26 为公告时间，个人是否收到以 Codex Usage 为准。"
   },
   "advice": {
-    "title": "查看你的重置卡",
-    "text": "打开 Codex Usage 查看可用重置卡，可留到需要时再使用。"
+    "title": "留意实际生效",
+    "text": "到预计时间后，可在 Codex Usage 查看个人额度是否刷新。"
   },
   "evidence": [
+    {
+      "headline": "12 月 2 日早上约 8 点 · Codex 全局重置预告",
+      "label": "Tibo 已预告 · 尚待生效",
+      "published_at": "2026-12-01T06:13:50Z",
+      "original_text": "Global reset tomorrow around 4pm PST. We're so back",
+      "translation": "Tibo 预告美国太平洋标准时间 12 月 1 日下午 4 点左右全局重置，对应北京时间 12 月 2 日早上 8 点左右，具体生效时间以实际情况为准。",
+      "source_url": "https://x.com/thsottiaux/status/2127647342405054646"
+    },
     {
       "headline": "Day 26：未来两天将有 Banked Reset",
       "label": "新预告 · 尚未确认到账",
@@ -37,6 +50,18 @@
     }
   ],
   "events": [
+    {
+      "id": "2127647342405054646",
+      "title": "12 月 2 日早上约 8 点 · Codex 全局重置预告",
+      "type": "global",
+      "type_label": "全局重置预告",
+      "status": "announced",
+      "status_label": "Tibo 已预告 · 尚待生效",
+      "effective_at": null,
+      "summary": "Tibo 预告美国太平洋标准时间 12 月 1 日下午 4 点左右全局重置，对应北京时间 12 月 2 日早上 8 点左右，具体生效时间以实际情况为准。",
+      "source_url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "published_at": "2026-12-01T06:13:50Z"
+    },
     {
       "id": "2125853628250599730",
       "title": "11 月 26 日重置卡已上线",
@@ -5468,6 +5493,20 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "重置卡已上线。"
+    },
+    "2127647342405054646": {
+      "id": "2127647342405054646",
+      "published_at": "2026-12-01T06:13:50Z",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "kind_hint": "planned",
+      "candidate_state": "announcement_candidate",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "Tibo 预告美国太平洋标准时间 12 月 1 日下午 4 点左右全局重置，对应北京时间 12 月 2 日早上 8 点左右，具体生效时间以实际情况为准。"
     }
   },
   "review_queue": [
