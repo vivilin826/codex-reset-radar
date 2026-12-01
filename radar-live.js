@@ -91,12 +91,25 @@ $('notify').onclick=async()=>{
     try{localStorage.setItem('radar-alerts',enabled?'on':'off')}catch{}
     $('permission').textContent=enabled?'已开启，页面打开时会检查新消息。':'已关闭。';
     notificationLabel();
-  }catch(error){$('permission').textContent=error.message}
+    if(enabled) $('notify').title='页面保持打开时接收提醒';
+  }catch(error){$('permission').textContent=error.message; $('permission').scrollIntoView({block:'center'})}
 };
 $('copy').onclick=async()=>{
   const url=new URL('feed.xml',location.href).href;
   try{await navigator.clipboard.writeText(url);$('copied').textContent='已复制，可粘贴到订阅页的 Feed URL 栏。'}
   catch{$('copied').textContent=url}
+};
+$('email').onclick = $('emailBottom').onclick = () => $('mailDialog').showModal();
+let wishes = 0;
+try { wishes = Number(localStorage.getItem('radar-wishes')) || 0; } catch {}
+function showWishes() {
+  $('wishCount').textContent = wishes ? '本机已记下 ' + wishes + ' 个愿望。' : '在这台设备上记下期待。';
+}
+showWishes();
+$('wish').onclick = () => {
+  wishes++;
+  try { localStorage.setItem('radar-wishes', wishes); } catch {}
+  showWishes();
 };
 function update(data){
   events=[...data.events];
@@ -114,6 +127,23 @@ function update(data){
   $('previous').textContent=previous?.title||'暂无确认记录';
   $('previousText').textContent=previous?bjTime.format(new Date(previous.published_at))+' · 北京时间':'';
   source($('previousLink'),previous?.source_url);
+  const elapsed = previous ? Date.parse(today) - Date.parse(bjDay.format(new Date(previous.published_at))) : NaN;
+  $('elapsed').textContent = Number.isFinite(elapsed) ? Math.max(0, Math.round(elapsed / 86400000)) : '—';
+  const stage = latest?.status === 'confirmed' ? 2 : latest?.status === 'announced' ? 1 : 0;
+  Array.from($('steps').children).forEach((step,i) => {
+    step.classList.toggle('active', i <= stage);
+    if(i === stage) step.setAttribute('aria-current','step'); else step.removeAttribute('aria-current');
+  });
+  $('stageNote').textContent = ['等待下一条明确预告。','已看到公开预告，正在等后续确认。','已收录公开确认，个人额度可在用量页查看。'][stage];
+  $('total').textContent = events.length+' 条';
+  $('confirmed').textContent = events.filter(e=>e.status==='confirmed').length+' 条';
+  $('oldest').textContent = events.length ? bjDay.format(new Date(events.at(-1).published_at)).slice(5).replace('-','/') : '—';
+  $('predictionLatest').replaceChildren();
+  if (latest?.status === 'announced') {
+    record($('predictionLatest'), latest.title, '当前预告 · 等待结果', latest.summary, latest.source_url);
+  } else if (latest) {
+    record($('predictionLatest'), latest.title, latest.status_label, latest.summary, latest.source_url);
+  }
   const stamp=Date.parse(data.pipeline?.last_success_at);
   const stale=data.pipeline?.state!=='ok'||Date.now()-stamp>3*3600000;
   $('fresh').textContent=Number.isFinite(stamp)?(stale?'采集延迟 · 上次成功 ':'上次采集 ')+bjTime.format(stamp)+' 北京时间':'暂无采集时间';
@@ -144,3 +174,4 @@ async function refresh(){
 refresh();
 setInterval(refresh,300000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
+

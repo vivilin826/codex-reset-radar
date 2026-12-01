@@ -1,12 +1,32 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Codex 重置雷达</title><link rel="alternate" type="application/rss+xml" href="feed.xml" title="Codex 重置雷达"><link rel="stylesheet" href="radar.css"><script defer src="radar-live.js"></script></head>
-<body><header><div class="bar"><a class="brand" href="#today"><i aria-hidden="true">◉</i> Codex 重置雷达</a><nav><a href="#today">最新动态</a><a href="#history">历史日历</a><a href="#alerts">订阅提醒</a></nav></div></header>
-<main><section id="today"><div class="intro"><h1>重置动态<span>．</span></h1><p id="fresh" role="status">正在读取公开记录…</p></div>
-<div class="overview"><article class="lead"><div class="scope" aria-hidden="true"><i></i></div><div class="layer"><span class="pill" id="state">最新消息</span><h2 id="headline">正在读取…</h2><p id="summary"></p><a id="primary" hidden>查看消息来源 ↗</a></div></article>
-<aside><small>最近一次确认</small><h2 id="previous">—</h2><p id="previousText"></p><a id="previousLink" hidden>查看确认记录 ↗</a></aside></div></section>
-<section id="history" class="paper"><div class="heading"><h2>历史日历</h2><small>北京时间 UTC+8</small></div>
-<div class="archive"><div><div class="month"><button id="back" aria-label="上个月">‹</button><strong id="month"></strong><button id="next" aria-label="下个月">›</button></div><div id="days" class="days"></div><p class="legend">● 有公告的日期可点选</p></div>
-<div><div class="filters" aria-label="记录筛选"><button data-kind="all" aria-pressed="true">全部</button><button data-kind="global">全局重置</button><button data-kind="banked">重置卡</button><button data-kind="announced">预告</button></div><button id="clear" hidden></button><div id="rows" aria-live="polite"></div><button id="more" hidden>查看更多 ↓</button></div></div></section>
-<details class="paper" id="reviews"><summary>历史预测与核对</summary><div id="predictions"></div></details>
-<section class="paper" id="alerts"><h2>订阅重置提醒</h2><div class="options"><div><h3>浏览器通知</h3><p>保持本页打开，有新预告或确认消息时接收桌面提醒。</p><button id="notify">开启浏览器提醒</button><p id="permission" role="status"></p></div><div><h3>邮件通知</h3><p>复制订阅地址，在 Blogtrottr 填入地址和邮箱，即可按所选频率接收邮件。</p><button id="copy">复制订阅地址</button> <a href="https://blogtrottr.com/" target="_blank" rel="noopener">去订阅 ↗</a><p id="copied" role="status"></p></div></div></section>
-<footer>Codex 重置雷达 · 独立整理公开公告。个人额度以账号用量页为准。</footer></main></body></html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff2d0"><title>Codex 重置雷达</title>
+<link rel="alternate" type="application/rss+xml" href="feed.xml" title="Codex 重置雷达">
+<link rel="stylesheet" href="radar.css?v=apricot2"><script defer src="radar-live.js?v=apricot2"></script>
+</head>
+<body>
+<header><div class="bar"><a class="brand" href="#today"><i aria-hidden="true">◉</i> Codex 重置雷达</a><nav><a href="#reviews">预测核对</a><a href="#history">翻看历史 ↓</a></nav></div></header>
+<main>
+<section id="today">
+ <div class="intro"><h1>Codex 重置动态<span>．</span></h1><div class="actions"><button id="notify">开启浏览器提醒</button><button id="email">邮件订阅 ↗</button></div></div>
+ <p id="fresh" role="status">正在读取公开记录…</p>
+ <div class="overview">
+  <article class="lead"><span class="pill" id="state">最新消息</span><div class="scope" aria-hidden="true"><i></i></div><div class="layer"><h2>下一次重置</h2><h3 id="headline">正在读取…</h3><p id="summary"></p><a id="primary" hidden>查看消息来源 ↗</a></div></article>
+  <aside><h2>上次确认</h2><div class="distance"><strong id="elapsed">—</strong><span>天前</span></div><h3 id="previous">—</h3><p id="previousText"></p><a id="previousLink" hidden>查看确认记录 ↗</a></aside>
+ </div>
+ <div class="notes"><section class="progress"><h2>本次消息进展</h2><ol id="steps"><li>等待预告</li><li>已有预告</li><li>公布结果</li></ol><p id="stageNote"></p></section>
+ <section class="wish"><div><h2>重置许愿簿</h2><p id="wishCount" aria-live="polite">在这台设备上记下期待。</p></div><button id="wish">许个愿 +1</button></section></div>
+</section>
+<section class="paper" id="reviews"><div class="heading"><h2>预测核对</h2><a href="#history">查看公告 ↓</a></div><div id="predictionLatest"></div><details><summary>展开往期预测</summary><div id="predictions"></div></details></section>
+<section id="history" class="paper"><div class="heading"><h2>历史日历</h2><small>公告日期 · 北京时间</small></div>
+ <div class="archiveStats"><div><small>已收录公告</small><strong id="total">—</strong></div><div><small>已确认记录</small><strong id="confirmed">—</strong></div><div><small>最早收录</small><strong id="oldest">—</strong></div></div>
+ <div class="month"><button id="back" aria-label="上个月">‹</button><strong id="month"></strong><button id="next" aria-label="下个月">›</button></div><div id="days" class="days"></div><p class="legend">深色日期有记录，点选可查看当天公告。</p>
+ <div class="heading archiveHead"><h2>重置公告</h2><div class="filters" aria-label="记录筛选"><button data-kind="all" aria-pressed="true">全部</button><button data-kind="global">全局重置</button><button data-kind="banked">重置卡</button><button data-kind="announced">预告</button></div></div>
+ <button id="clear" hidden></button><div id="rows" aria-live="polite"></div><button id="more" hidden>查看更多 ↓</button>
+</section>
+<section class="paper" id="alerts"><h2>订阅提醒</h2><p>浏览器提醒在本页打开时接收。邮件通过 Blogtrottr 投递，可在订阅时选择频率。</p><button id="emailBottom">设置邮件订阅</button><p id="permission" role="status"></p></section>
+<footer>Codex 重置雷达 · 独立整理公开公告。个人额度以账号用量页为准。</footer>
+</main><dialog id="mailDialog"><form method="dialog"><button aria-label="关闭">×</button></form><h2>订阅邮件提醒</h2><p>复制雷达订阅地址，在 Blogtrottr 的 Feed URL 栏粘贴，再填写邮箱。</p><button id="copy">复制订阅地址</button> <a href="https://blogtrottr.com/" target="_blank" rel="noopener">前往 Blogtrottr ↗</a><p id="copied" role="status"></p></dialog>
+</body></html>
