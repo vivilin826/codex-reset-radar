@@ -2,16 +2,16 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#e9dac0"><title>重置雷达 · Codex / Gemini</title>
+<meta name="theme-color" content="#e9dac0"><title>AI 重置雷达 · Codex / Claude Code</title>
 <link rel="alternate" type="application/rss+xml" href="feed.xml" title="Codex 重置雷达">
-<link rel="stylesheet" href="radar.css?v=gemini1"><script defer src="radar-live.js?v=gemini1"></script>
+<link rel="stylesheet" href="radar.css?v=claude1"><script defer src="radar-live.js?v=claude1"></script>
 </head>
 <body>
-<header><div class="bar"><a class="brand" href="#today"><i aria-hidden="true">◉</i> 重置雷达</a><nav id="codexNav" aria-label="Codex 页面导航"><a href="#reviews">预测核对</a><a href="#history">翻看历史 ↓</a></nav></div></header>
+<header><div class="bar"><a class="brand" href="#today"><i aria-hidden="true">◉</i> AI 重置雷达</a><nav id="codexNav" aria-label="Codex 页面导航"><a href="#reviews">预测核对</a><a href="#history">翻看历史 ↓</a></nav></div></header>
 <main>
-<nav class="product-nav" aria-label="切换重置雷达">
+<nav class="product-nav" aria-label="切换 AI 重置雷达">
  <a id="codexViewLink" href="#codex" aria-current="page">Codex</a>
- <a id="geminiViewLink" href="#gemini">Gemini</a>
+ <a id="claudeViewLink" href="#claude">Claude Code</a>
 </nav>
 <div id="codexView">
 <section id="today">
@@ -42,44 +42,86 @@
  <div class="heading archiveHead"><h2>重置公告</h2><div class="filters" aria-label="记录筛选"><button data-kind="all" aria-pressed="true">全部</button><button data-kind="global">全局重置</button><button data-kind="banked">重置卡</button><button data-kind="announced">预告</button></div></div>
  <button id="clear" hidden></button><div id="rows" aria-live="polite"></div><button id="more" hidden>查看更多 ↓</button>
 </section>
-<section class="paper" id="alerts"><h2>订阅提醒</h2><p>浏览器提醒在本页打开时接收。邮件订阅可直接填写邮箱，点击确认邮件后开始接收。</p><button id="emailBottom">设置邮件订阅</button><p id="permission" role="status"></p></section>
+<section class="paper" id="alerts"><h2>订阅提醒</h2><p>订阅 Codex 重置提醒。浏览器提醒在网页打开时接收，邮件提醒需在邮箱里确认订阅。</p><button id="emailBottom">设置邮件订阅</button><p id="permission" role="status"></p></section>
 <footer>Codex 重置雷达 · 独立整理公开公告。个人额度以账号用量页为准。</footer>
 </div>
-<section id="geminiView" aria-labelledby="geminiTitle" hidden>
- <div class="gemini-intro">
-  <h1 id="geminiTitle">Gemini <span>额度重置</span></h1>
-  <p>查 Gemini 网页和 App 的个人用量，或查看 Gemini API 的每日重置倒计时。</p>
+<section id="claudeView" aria-labelledby="claudeTitle" hidden>
+ <div class="edition-intro">
+  <h1 id="claudeTitle">Claude Code <span>重置动态</span></h1>
+  <p>查 Anthropic 赠送的免费重置和官方统一重置公告。</p>
  </div>
- <div class="gemini-grid">
-  <article class="lead gemini-card">
-   <div class="ink-strip"><h2>Gemini 网页和 App</h2><span class="pill">个人 Google 账号</span></div>
+ <div class="claude-toolbar">
+  <div class="filters" role="group" aria-label="筛选 Claude 重置公告">
+   <button type="button" data-claude-filter="all" aria-pressed="true">全部</button>
+   <button type="button" data-claude-filter="gift" aria-pressed="false">赠送重置</button>
+   <button type="button" data-claude-filter="global" aria-pressed="false">统一重置</button>
+  </div>
+  <a class="quota-button" href="https://claude.ai/settings/usage" target="_blank" rel="noopener noreferrer">查看我的 Claude 用量 ↗</a>
+ </div>
+ <div class="claude-grid" aria-label="已核对的 Claude 重置记录">
+  <article class="lead claude-record" data-claude-kind="gift">
+   <div class="ink-strip"><h2>赠送重置</h2><span class="pill">官方已公布</span></div>
    <div class="layer">
-    <h3>每 5 小时刷新</h3>
-    <p>Google 说明，个人账号的使用额度每 5 小时刷新，直到达到周上限。达到上限时，Gemini 会提示你自己的下次刷新时间。</p>
-    <p>打开 Gemini 后，在设置中进入「使用限额」。</p>
-    <div class="gemini-links"><a class="gemini-button" href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">打开 Gemini ↗</a><a href="https://support.google.com/gemini/answer/16275805" target="_blank" rel="noopener noreferrer">Google 官方说明 ↗</a></div>
+    <h3>Claude Duet 预览赠送完整重置</h3>
+    <dl>
+     <dt>适用套餐</dt><dd>获得 Duet 预览资格的用户。Pro 赠 3 次，Max 和 Ultra 赠 1 次。</dd>
+     <dt>恢复额度</dt><dd>每次恢复适用的 5 小时和每周用量额度。</dd>
+     <dt>使用方式</dt><dd>在 Claude 网页或桌面端「设置 → 用量」使用。</dd>
+     <dt>到期</dt><dd>官方写明未用次数于 <time datetime="2026-12-15">2026 年 12 月 15 日</time>失效，具体时刻请看账号页面。</dd>
+    </dl>
+    <a href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet#pricing-and-usage-limits" target="_blank" rel="noopener noreferrer">Anthropic 官方说明 ↗</a>
    </div>
   </article>
-  <article class="lead gemini-card">
-   <div class="ink-strip"><h2>Gemini API</h2><span class="pill">每日请求额度 · RPD</span></div>
+  <article class="lead claude-record" data-claude-kind="gift">
+   <div class="ink-strip"><h2>赠送重置</h2><span class="pill" data-deadline-status>限时使用</span></div>
    <div class="layer">
-    <h3 id="apiCountdown" aria-label="距离 API 每日额度重置">—</h3>
-    <p id="apiResetTime">每天美国太平洋时间 00:00 重置。</p>
-    <p>倒计时对应每个项目的每日请求额度。每分钟限制、其他用量和项目状态可在 AI Studio 查看。</p>
-    <div class="gemini-links"><a class="gemini-button" href="https://aistudio.google.com/rate-limit" target="_blank" rel="noopener noreferrer">查看项目限额 ↗</a><a href="https://ai.google.dev/gemini-api/docs/rate-limits" target="_blank" rel="noopener noreferrer">API 官方规则 ↗</a></div>
+    <h3>Fable 5.2 发布福利 · 1–3 次</h3>
+    <dl>
+     <dt>适用套餐</dt><dd>符合资格的 Max、Ultra、Team 高级席位及旧版按席位 Enterprise 高级席位。付费资格以 2026 年 11 月 9 日 10:00 PT 为界，按订阅时长赠 1–3 次。</dd>
+     <dt>恢复额度</dt><dd>恢复已用的 Fable 每周额度，有 5 小时窗口的账号也会补满该窗口。</dd>
+     <dt>使用方式</dt><dd>在 Claude 网页「设置 → 用量」选「Reset for free」。</dd>
+     <dt>到期</dt><dd><time data-deadline datetime="2027-03-08T23:59:00-08:00">北京时间 2027 年 3 月 9 日 15:59</time>。</dd>
+    </dl>
+    <a href="https://support.claude.com/en/articles/17506494-claude-fable-5-2-launch-offers" target="_blank" rel="noopener noreferrer">Anthropic 官方说明 ↗</a>
+   </div>
+  </article>
+  <article class="lead claude-record" data-claude-kind="gift">
+   <div class="ink-strip"><h2>赠送重置</h2><span class="pill" data-deadline-status>已截止</span></div>
+   <div class="layer">
+    <h3>Fable 5.2 发布福利 · 1 次</h3>
+    <dl>
+     <dt>适用套餐</dt><dd>符合资格的 Pro 和 Team 标准席位。付费资格以 2026 年 11 月 9 日 10:00 PT 为界。</dd>
+     <dt>恢复额度</dt><dd>恢复已用的 Fable 每周额度，有 5 小时窗口的账号也会补满该窗口。</dd>
+     <dt>使用方式</dt><dd>活动期间在 Claude「设置 → 用量」手动使用。</dd>
+     <dt>到期</dt><dd><time data-deadline datetime="2026-11-16T23:59:00-08:00">北京时间 2026 年 11 月 17 日 15:59</time>。</dd>
+    </dl>
+    <a href="https://support.claude.com/en/articles/17506494-claude-fable-5-2-launch-offers" target="_blank" rel="noopener noreferrer">Anthropic 官方说明 ↗</a>
+   </div>
+  </article>
+  <article class="lead claude-record" data-claude-kind="global">
+   <div class="ink-strip"><h2>官方统一重置</h2><span class="pill">历史公告</span></div>
+   <div class="layer">
+    <h3>Claude Code 质量问题修复后统一重置</h3>
+    <dl>
+     <dt>公告日期</dt><dd><time datetime="2026-04-23">2026 年 4 月 23 日</time>。</dd>
+     <dt>适用范围</dt><dd>Anthropic 公告所指的所有订阅者。</dd>
+     <dt>恢复额度</dt><dd>Anthropic 宣布重置用量上限。公告未细分各个额度窗口。</dd>
+     <dt>使用方式</dt><dd>官方统一执行，无需手动兑换。</dd>
+    </dl>
+    <a href="https://www.anthropic.com/research/april-23-postmortem" target="_blank" rel="noopener noreferrer">Anthropic 工程公告 ↗</a>
    </div>
   </article>
  </div>
- <section class="paper gemini-check">
-  <h2>Gemini CLI 怎么查？</h2>
-  <p>在 CLI 输入 <code>/stats model</code> 查看当前会话用量和适用限额。具体规则按登录方式区分，例如 Google 账号、Gemini API 密钥或 Vertex AI。</p>
-  <a href="https://geminicli.com/docs/resources/quota-and-pricing/" target="_blank" rel="noopener noreferrer">Gemini CLI 额度说明 ↗</a>
+ <section class="paper claude-help">
+  <h2>免费重置在哪里用？</h2>
+  <p>打开 Claude「设置 → 用量 → Limit resets」，看到「Reset for free」后可自行选择何时使用。Claude 和 Claude Code 共用订阅额度，恢复的用量也能在 Claude Code 使用。</p>
+  <a href="https://support.claude.com/en/articles/17007452-what-is-a-limit-reset" target="_blank" rel="noopener noreferrer">查看免费重置规则 ↗</a>
  </section>
- <footer>Gemini 版面整理 Google 的公开额度规则。个人剩余额度可在对应的账号或项目中查询。</footer>
+ <footer>Claude Code 版面收录人工核对的官方公告。个人资格、余额与到期时间请查看 Claude 用量页。</footer>
 </section>
 </main><dialog id="mailDialog" aria-labelledby="mailTitle">
  <form method="dialog"><button aria-label="关闭">×</button></form>
- <h2 id="mailTitle">订阅邮件提醒</h2>
+ <h2 id="mailTitle">订阅 Codex 邮件提醒</h2>
  <p>填写邮箱，点击收到的确认链接，即可订阅雷达的重置动态。</p>
  <form id="subscribeForm" action="https://api.follow.it/subscription-form/VmI5U0ZhRkZqTUl5V0x2ZW5JbUM0Q0Rpcy9ZRk9GbU5aWGZUbEgrVU4waCtIbmZ2dUNKZEJGZ1o4MHQxRnFRRDd2YU1rbnFsWi9SbU43UVVMWnNhUDk4N3dqcW5EbmE4R3V6Z2U4RUtrWkczV2x0dEFJMG44aHFNWDFaMTB5MVV8Qm0zUjlZZlk4RVhzQ1FLeW95RXV6SG01KzhWb2xXczU4TnFTRVVmcHFZMD0=/8" method="post" target="_blank" rel="noopener" aria-describedby="mailNotice">
   <label for="subscriberEmail">邮箱地址</label>

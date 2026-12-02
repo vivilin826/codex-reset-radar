@@ -264,33 +264,22 @@ nav a { font-weight: 690; }
   color: #fff8ed;
 }
 .product-nav a:not([aria-current]):hover { background: #ebd8bb; }
-.gemini-intro { margin: 28px 0 20px; }
-.gemini-intro h1 {
-  margin: 0;
-  font-size: clamp(31px, 6vw, 63px);
-  letter-spacing: -.045em;
-  line-height: 1.15;
-}
-.gemini-intro h1 span {
-  background: linear-gradient(transparent 81%, #eaba36 81% 94%, transparent 94%);
-}
-.gemini-intro p { margin-bottom: 0; color: var(--muted); }
-.gemini-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
-.gemini-card .layer { padding: clamp(17px, 3vw, 28px); }
-#apiCountdown { font-variant-numeric: tabular-nums; }
-.gemini-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 15px; }
-.gemini-links .gemini-button {
-  display: inline-block;
-  padding: 6px 10px;
-  border: 1px solid var(--edge);
-  border-radius: 5px;
-  background: #f2c645;
-  color: var(--ink);
-  text-decoration: none;
-  box-shadow: 2px 2px 0 var(--edge);
-}
-.gemini-links .gemini-button:hover { background: #ffe08a; }
-.gemini-check code { padding: 2px 5px; background: #ebd8bb; border-radius: 3px; }
+
+.edition-intro { margin: 28px 0 19px; }
+.edition-intro h1 { margin: 0; font-size: clamp(31px, 6vw, 62px); letter-spacing: -.045em; line-height: 1.15; }
+.edition-intro h1 span { background: linear-gradient(transparent 81%, #eaba36 81% 94%, transparent 94%); }
+.edition-intro p { margin-bottom: 0; color: var(--muted); }
+.claude-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 15px; }
+.quota-button { display: inline-block; padding: 6px 11px; border: 1px solid var(--edge); border-radius: 5px; background: #f2c645; color: var(--ink); font-weight: 690; text-decoration: none; box-shadow: 2px 2px 0 var(--edge); }
+.quota-button:hover { background: #ffe08a; }
+.claude-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.claude-record .layer { padding: clamp(16px, 2.5vw, 25px); }
+.claude-record h3 { font-size: clamp(20px, 3vw, 29px); }
+.claude-record dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 7px 14px; font-size: 14px; }
+.claude-record dt { color: var(--accent-dark); font-weight: 700; }
+.claude-record dd { margin: 0; overflow-wrap: anywhere; }
+.claude-help { border-left: 4px solid var(--accent); }
 @media (max-width: 680px) {
-  .gemini-grid { grid-template-columns: 1fr; }
+  .claude-grid { grid-template-columns: 1fr; }
+  .claude-record dl { gap: 6px 10px; }
 }
