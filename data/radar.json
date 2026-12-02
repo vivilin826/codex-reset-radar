@@ -329,12 +329,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-02T06:32:56Z",
-    "last_success_at": "2026-12-02T06:32:56Z",
+    "last_attempt_at": "2026-12-02T10:54:46Z",
+    "last_success_at": "2026-12-02T10:54:47Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 0,
+    "new_or_changed": 1,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -5619,9 +5619,37 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "2027 年将是 Codex Cloud 的一年。花 5 分钟完成设置的团队，看起来比只在本地开发的团队高效得多。"
+    },
+    "2127987172976529572": {
+      "id": "2127987172976529572",
+      "published_at": "2026-12-02T04:44:12Z",
+      "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+      "url": "https://x.com/thsottiaux/status/2127987172976529572",
+      "kind_hint": "global",
+      "candidate_state": "confirmation_candidate",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "这次全局重置同步花了比预期更长的时间，不过已经全部完成。明天还会再重置一次。我只说会在当天结束前完成，不定具体时间，好留一点余地。"
     }
   },
   "review_queue": [
+    {
+      "id": "2127987172976529572",
+      "published_at": "2026-12-02T04:44:12Z",
+      "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+      "url": "https://x.com/thsottiaux/status/2127987172976529572",
+      "kind_hint": "global",
+      "candidate_state": "confirmation_candidate",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "这次全局重置同步花了比预期更长的时间，不过已经全部完成。明天还会再重置一次。我只说会在当天结束前完成，不定具体时间，好留一点余地。"
+    },
     {
       "id": "2127647342405054646",
       "published_at": "2026-12-01T06:13:50Z",
@@ -6301,20 +6329,6 @@
       "url": "https://x.com/thsottiaux/status/2103911959544610829",
       "kind_hint": "global",
       "candidate_state": "confirmation_candidate",
-      "is_reply": false,
-      "original_verification": "third_party_copy",
-      "upstream_source": "https://codex-reset.com/",
-      "upstream_channel": "timeline",
-      "quota_verified": false,
-      "translation": ""
-    },
-    {
-      "id": "2102463847714247142",
-      "published_at": "2026-09-22T18:23:37Z",
-      "text": "GPT-6 Sol and Luna launch: one banked reset loaded into every Plus, Pro and Business account, alongside a permanent 50% API price cut.",
-      "url": "https://x.com/thsottiaux/status/2102463847714247142",
-      "kind_hint": "banked",
-      "candidate_state": "context_candidate",
       "is_reply": false,
       "original_verification": "third_party_copy",
       "upstream_source": "https://codex-reset.com/",
