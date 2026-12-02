@@ -69,19 +69,22 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           ARTIFACT_ID: ${{ steps.upload.outputs.artifact_id }}
+          ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
         run: |
-          # The artifact can take a few seconds to become visible after upload.
-          url="$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ARTIFACT_ID"
-          for attempt in {1..8}; do
-            if curl --fail --silent --show-error --max-time 5 --output /dev/null \
-                --header "Authorization: Bearer $GH_TOKEN" "$url"; then
+          # Deploy Pages finds the artifact through the run's artifact list.
+          url="$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=$ARTIFACT_NAME"
+          for attempt in {1..12}; do
+            if curl --fail --silent --show-error --max-time 7 \
+                --header "Authorization: Bearer $GH_TOKEN" "$url" \
+              | jq -e --arg id "$ARTIFACT_ID" --arg name "$ARTIFACT_NAME" \
+                '.artifacts | any((.id|tostring)==$id and .name==$name and (.expired|not))' >/dev/null; then
               exit 0
             fi
-            if [ "$attempt" -lt 8 ]; then
+            if [ "$attempt" -lt 12 ]; then
               sleep 5
             fi
           done
-          echo "::error::The uploaded Pages artifact did not become available."
+          echo "::error::The uploaded Pages artifact did not appear on the workflow run."
           exit 1
       - name: Deploy Pages (also runs after bot cache commits)
         id: deployment
