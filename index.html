@@ -2,19 +2,28 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#ebe2d3"><title>Codex 重置雷达</title>
+<meta name="theme-color" content="#e9dac0"><title>Codex 重置雷达</title>
 <link rel="alternate" type="application/rss+xml" href="feed.xml" title="Codex 重置雷达">
-<link rel="stylesheet" href="radar.css?v=paper1"><script defer src="radar-live.js?v=weekview1"></script>
+<link rel="stylesheet" href="radar.css?v=fiber1"><script defer src="radar-live.js?v=weekview1"></script>
 </head>
 <body>
 <header><div class="bar"><a class="brand" href="#today"><i aria-hidden="true">◉</i> Codex 重置雷达</a><nav><a href="#reviews">预测核对</a><a href="#history">翻看历史 ↓</a></nav></div></header>
 <main>
 <section id="today">
- <div class="intro"><h1>Codex 重置动态<span>．</span></h1><div class="actions"><button id="notify">开启浏览器提醒</button><button id="email">邮件订阅 ↗</button></div></div>
- <p id="fresh" role="status">正在读取公开记录…</p>
- <div class="overview">
-  <article class="lead"><span class="pill" id="state">最新消息</span><div class="scope" aria-hidden="true"><i></i></div><div class="layer"><h2>下一次重置</h2><h3 id="headline">正在读取…</h3><p id="summary"></p><a id="primary" hidden>查看消息来源 ↗</a></div></article>
-  <aside><h2>上次确认</h2><div class="distance"><strong id="elapsed">—</strong><span>天前</span></div><h3 id="previous">—</h3><p id="previousText"></p><a id="previousLink" hidden>查看确认记录 ↗</a></aside>
+ <div class="editorial-hero">
+  <div class="hero-copy">
+   <div class="intro"><h1><span class="title-code">Codex</span><br><span class="title-print">重置动态</span></h1></div>
+   <p id="fresh" role="status">正在读取公开记录…</p>
+   <article class="lead">
+    <div class="ink-strip"><h2>下一次重置</h2><span class="pill" id="state">最新消息</span></div>
+    <div class="layer"><h3 id="headline">正在读取…</h3><p id="summary"></p><a id="primary" hidden>查看消息来源 ↗</a></div>
+   </article>
+   <div class="actions"><button id="notify">开启浏览器提醒</button><button id="email">邮件订阅 ↗</button></div>
+  </div>
+  <div class="hero-visual">
+   <figure class="radar-print"><img src="assets/radar-paper-hero.webp" alt="橙色和金黄色纸层上的纸艺雷达，黑色盘面印有金色刻度" fetchpriority="high" width="960" height="640"></figure>
+   <aside class="previous-card"><div><h2>上次确认</h2><h3 id="previous">—</h3><p id="previousText"></p><a id="previousLink" hidden>查看确认记录 ↗</a></div><div class="distance"><strong id="elapsed">—</strong><span>天前</span></div></aside>
+  </div>
  </div>
  <div class="notes"><section class="progress"><h2>本次消息进展</h2><ol id="steps"><li>等待预告</li><li>已有预告</li><li>公布结果</li></ol><p id="stageNote"></p></section>
  <section class="wish"><div><h2>重置许愿簿</h2><p id="wishCount" aria-live="polite">在这台设备上记下期待。</p></div><button id="wish">许个愿 +1</button></section></div>
