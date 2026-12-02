@@ -1,6 +1,6 @@
 @font-face {
   font-family: "Radar Round";
-  src: url("assets/radar-round.woff2") format("woff2");
+  src: url("assets/radar-round.woff2?v=2") format("woff2");
   font-weight: 400;
   font-display: swap;
 }
