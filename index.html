@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#e9dac0"><title>Codex 重置雷达</title>
 <link rel="alternate" type="application/rss+xml" href="feed.xml" title="Codex 重置雷达">
-<link rel="stylesheet" href="radar.css?v=fiber1"><script defer src="radar-live.js?v=weekview1"></script>
+<link rel="stylesheet" href="radar.css?v=subscribe1"><script defer src="radar-live.js?v=subscribe1"></script>
 </head>
 <body>
 <header><div class="bar"><a class="brand" href="#today"><i aria-hidden="true">◉</i> Codex 重置雷达</a><nav><a href="#reviews">预测核对</a><a href="#history">翻看历史 ↓</a></nav></div></header>
@@ -37,7 +37,19 @@
  <div class="heading archiveHead"><h2>重置公告</h2><div class="filters" aria-label="记录筛选"><button data-kind="all" aria-pressed="true">全部</button><button data-kind="global">全局重置</button><button data-kind="banked">重置卡</button><button data-kind="announced">预告</button></div></div>
  <button id="clear" hidden></button><div id="rows" aria-live="polite"></div><button id="more" hidden>查看更多 ↓</button>
 </section>
-<section class="paper" id="alerts"><h2>订阅提醒</h2><p>浏览器提醒在本页打开时接收。邮件通过 Blogtrottr 投递，可在订阅时选择频率。</p><button id="emailBottom">设置邮件订阅</button><p id="permission" role="status"></p></section>
+<section class="paper" id="alerts"><h2>订阅提醒</h2><p>浏览器提醒在本页打开时接收。邮件订阅可直接填写邮箱，点击确认邮件后开始接收。</p><button id="emailBottom">设置邮件订阅</button><p id="permission" role="status"></p></section>
 <footer>Codex 重置雷达 · 独立整理公开公告。个人额度以账号用量页为准。</footer>
-</main><dialog id="mailDialog"><form method="dialog"><button aria-label="关闭">×</button></form><h2>订阅邮件提醒</h2><p>复制雷达订阅地址，在 Blogtrottr 的 Feed URL 栏粘贴，再填写邮箱。</p><button id="copy">复制订阅地址</button> <a href="https://blogtrottr.com/" target="_blank" rel="noopener">前往 Blogtrottr ↗</a><p id="copied" role="status"></p></dialog>
+</main><dialog id="mailDialog" aria-labelledby="mailTitle">
+ <form method="dialog"><button aria-label="关闭">×</button></form>
+ <h2 id="mailTitle">订阅邮件提醒</h2>
+ <p>填写邮箱，点击收到的确认链接，即可订阅雷达的重置动态。</p>
+ <form id="subscribeForm" action="https://api.follow.it/subscription-form/VmI5U0ZhRkZqTUl5V0x2ZW5JbUM0Q0Rpcy9ZRk9GbU5aWGZUbEgrVU4waCtIbmZ2dUNKZEJGZ1o4MHQxRnFRRDd2YU1rbnFsWi9SbU43UVVMWnNhUDk4N3dqcW5EbmE4R3V6Z2U4RUtrWkczV2x0dEFJMG44aHFNWDFaMTB5MVV8Qm0zUjlZZlk4RVhzQ1FLeW95RXV6SG01KzhWb2xXczU4TnFTRVVmcHFZMD0=/8" method="post" target="_blank" rel="noopener" aria-describedby="mailNotice">
+  <label for="subscriberEmail">邮箱地址</label>
+  <div class="mail-fields">
+   <input id="subscriberEmail" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" placeholder="you@example.com" required autofocus>
+   <button type="submit">订阅提醒 ↗</button>
+  </div>
+  <p id="mailNotice">邮件由 follow.it 发送。提交后，新标签会显示发送结果。</p>
+ </form>
+</dialog>
 </body></html>

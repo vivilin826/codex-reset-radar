@@ -114,11 +114,6 @@ $('notify').onclick=async()=>{
     if(enabled) $('notify').title='页面保持打开时接收提醒';
   }catch(error){$('permission').textContent=error.message; $('permission').scrollIntoView({block:'center'})}
 };
-$('copy').onclick=async()=>{
-  const url=new URL('feed.xml',location.href).href;
-  try{await navigator.clipboard.writeText(url);$('copied').textContent='已复制，可粘贴到订阅页的 Feed URL 栏。'}
-  catch{$('copied').textContent=url}
-};
 $('email').onclick = $('emailBottom').onclick = () => $('mailDialog').showModal();
 let wishes = 0;
 try { wishes = Number(localStorage.getItem('radar-wishes')) || 0; } catch {}

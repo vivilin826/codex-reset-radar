@@ -229,3 +229,14 @@ nav a { font-weight: 690; }
   .radar-print img { aspect-ratio: 1.65; }
   .previous-card { margin-top: 12px; }
 }
+
+#mailDialog form[method="dialog"] { float: right; }
+#subscribeForm { float: none; }
+#subscribeForm label { display: block; margin-bottom: 6px; font-size: 13px; font-weight: 700; }
+.mail-fields { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
+.mail-fields input { min-width: 0; width: 100%; border: 1px solid var(--edge); border-radius: 5px; background: #fffbf3; color: var(--ink); padding: 9px 10px; font: inherit; }
+.mail-fields input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.mail-fields button { color: #fff8ef; background: var(--accent); white-space: nowrap; }
+.mail-fields button:hover { background: var(--accent-dark); }
+#mailNotice { color: var(--muted); font-size: 12px; margin-bottom: 0; }
+@media (max-width: 360px) { .mail-fields { grid-template-columns: 1fr; } }
