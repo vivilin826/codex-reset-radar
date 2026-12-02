@@ -240,3 +240,57 @@ nav a { font-weight: 690; }
 .mail-fields button:hover { background: var(--accent-dark); }
 #mailNotice { color: var(--muted); font-size: 12px; margin-bottom: 0; }
 @media (max-width: 360px) { .mail-fields { grid-template-columns: 1fr; } }
+
+.product-nav {
+  display: inline-flex;
+  gap: 3px;
+  margin-top: 20px;
+  padding: 4px;
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  background: var(--paper);
+  box-shadow: 2px 2px 0 var(--edge);
+}
+.product-nav a {
+  min-width: 82px;
+  padding: 6px 13px;
+  border-radius: 4px;
+  text-align: center;
+  color: var(--ink);
+  font-weight: 720;
+}
+.product-nav a[aria-current="page"] {
+  background: var(--accent);
+  color: #fff8ed;
+}
+.product-nav a:not([aria-current]):hover { background: #ebd8bb; }
+.gemini-intro { margin: 28px 0 20px; }
+.gemini-intro h1 {
+  margin: 0;
+  font-size: clamp(31px, 6vw, 63px);
+  letter-spacing: -.045em;
+  line-height: 1.15;
+}
+.gemini-intro h1 span {
+  background: linear-gradient(transparent 81%, #eaba36 81% 94%, transparent 94%);
+}
+.gemini-intro p { margin-bottom: 0; color: var(--muted); }
+.gemini-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.gemini-card .layer { padding: clamp(17px, 3vw, 28px); }
+#apiCountdown { font-variant-numeric: tabular-nums; }
+.gemini-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 15px; }
+.gemini-links .gemini-button {
+  display: inline-block;
+  padding: 6px 10px;
+  border: 1px solid var(--edge);
+  border-radius: 5px;
+  background: #f2c645;
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: 2px 2px 0 var(--edge);
+}
+.gemini-links .gemini-button:hover { background: #ffe08a; }
+.gemini-check code { padding: 2px 5px; background: #ebd8bb; border-radius: 3px; }
+@media (max-width: 680px) {
+  .gemini-grid { grid-template-columns: 1fr; }
+}

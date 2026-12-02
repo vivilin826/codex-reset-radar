@@ -2,13 +2,18 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#e9dac0"><title>Codex 重置雷达</title>
+<meta name="theme-color" content="#e9dac0"><title>重置雷达 · Codex / Gemini</title>
 <link rel="alternate" type="application/rss+xml" href="feed.xml" title="Codex 重置雷达">
-<link rel="stylesheet" href="radar.css?v=subscribe1"><script defer src="radar-live.js?v=subscribe1"></script>
+<link rel="stylesheet" href="radar.css?v=gemini1"><script defer src="radar-live.js?v=gemini1"></script>
 </head>
 <body>
-<header><div class="bar"><a class="brand" href="#today"><i aria-hidden="true">◉</i> Codex 重置雷达</a><nav><a href="#reviews">预测核对</a><a href="#history">翻看历史 ↓</a></nav></div></header>
+<header><div class="bar"><a class="brand" href="#today"><i aria-hidden="true">◉</i> 重置雷达</a><nav id="codexNav" aria-label="Codex 页面导航"><a href="#reviews">预测核对</a><a href="#history">翻看历史 ↓</a></nav></div></header>
 <main>
+<nav class="product-nav" aria-label="切换重置雷达">
+ <a id="codexViewLink" href="#codex" aria-current="page">Codex</a>
+ <a id="geminiViewLink" href="#gemini">Gemini</a>
+</nav>
+<div id="codexView">
 <section id="today">
  <div class="editorial-hero">
   <div class="hero-copy">
@@ -39,6 +44,39 @@
 </section>
 <section class="paper" id="alerts"><h2>订阅提醒</h2><p>浏览器提醒在本页打开时接收。邮件订阅可直接填写邮箱，点击确认邮件后开始接收。</p><button id="emailBottom">设置邮件订阅</button><p id="permission" role="status"></p></section>
 <footer>Codex 重置雷达 · 独立整理公开公告。个人额度以账号用量页为准。</footer>
+</div>
+<section id="geminiView" aria-labelledby="geminiTitle" hidden>
+ <div class="gemini-intro">
+  <h1 id="geminiTitle">Gemini <span>额度重置</span></h1>
+  <p>查 Gemini 网页和 App 的个人用量，或查看 Gemini API 的每日重置倒计时。</p>
+ </div>
+ <div class="gemini-grid">
+  <article class="lead gemini-card">
+   <div class="ink-strip"><h2>Gemini 网页和 App</h2><span class="pill">个人 Google 账号</span></div>
+   <div class="layer">
+    <h3>每 5 小时刷新</h3>
+    <p>Google 说明，个人账号的使用额度每 5 小时刷新，直到达到周上限。达到上限时，Gemini 会提示你自己的下次刷新时间。</p>
+    <p>打开 Gemini 后，在设置中进入「使用限额」。</p>
+    <div class="gemini-links"><a class="gemini-button" href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">打开 Gemini ↗</a><a href="https://support.google.com/gemini/answer/16275805" target="_blank" rel="noopener noreferrer">Google 官方说明 ↗</a></div>
+   </div>
+  </article>
+  <article class="lead gemini-card">
+   <div class="ink-strip"><h2>Gemini API</h2><span class="pill">每日请求额度 · RPD</span></div>
+   <div class="layer">
+    <h3 id="apiCountdown" aria-label="距离 API 每日额度重置">—</h3>
+    <p id="apiResetTime">每天美国太平洋时间 00:00 重置。</p>
+    <p>倒计时对应每个项目的每日请求额度。每分钟限制、其他用量和项目状态可在 AI Studio 查看。</p>
+    <div class="gemini-links"><a class="gemini-button" href="https://aistudio.google.com/rate-limit" target="_blank" rel="noopener noreferrer">查看项目限额 ↗</a><a href="https://ai.google.dev/gemini-api/docs/rate-limits" target="_blank" rel="noopener noreferrer">API 官方规则 ↗</a></div>
+   </div>
+  </article>
+ </div>
+ <section class="paper gemini-check">
+  <h2>Gemini CLI 怎么查？</h2>
+  <p>在 CLI 输入 <code>/stats model</code> 查看当前会话用量和适用限额。具体规则按登录方式区分，例如 Google 账号、Gemini API 密钥或 Vertex AI。</p>
+  <a href="https://geminicli.com/docs/resources/quota-and-pricing/" target="_blank" rel="noopener noreferrer">Gemini CLI 额度说明 ↗</a>
+ </section>
+ <footer>Gemini 版面整理 Google 的公开额度规则。个人剩余额度可在对应的账号或项目中查询。</footer>
+</section>
 </main><dialog id="mailDialog" aria-labelledby="mailTitle">
  <form method="dialog"><button aria-label="关闭">×</button></form>
  <h2 id="mailTitle">订阅邮件提醒</h2>

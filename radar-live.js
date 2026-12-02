@@ -198,3 +198,56 @@ refresh();
 setInterval(refresh,300000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
 
+
+const pacificDay = new Intl.DateTimeFormat('sv-SE', {
+  timeZone: 'America/Los_Angeles', year: 'numeric', month: '2-digit', day: '2-digit'
+});
+const pacificTime = new Intl.DateTimeFormat('zh-CN', {
+  timeZone: 'America/Los_Angeles', month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+});
+
+// Find the start of the next Pacific calendar day, including daylight-saving changes.
+function nextPacificMidnight(now) {
+  const day = pacificDay.format(now);
+  let low = Math.floor(now / 60000);
+  let high = low + 26 * 60;
+  while (high - low > 1) {
+    const middle = Math.floor((low + high) / 2);
+    if (pacificDay.format(middle * 60000) === day) low = middle;
+    else high = middle;
+  }
+  return high * 60000;
+}
+let apiResetAt = 0;
+function renderApiCountdown() {
+  if ($('geminiView').hidden) return;
+  const now = Date.now();
+  if (now >= apiResetAt) {
+    apiResetAt = nextPacificMidnight(now);
+    $('apiResetTime').textContent =
+      '下次重置：北京时间 ' + bjTime.format(apiResetAt) + '（美国太平洋时间 ' + pacificTime.format(apiResetAt) + '）';
+  }
+  const seconds = Math.ceil((apiResetAt - now) / 1000);
+  $('apiCountdown').textContent = [Math.floor(seconds / 3600), Math.floor(seconds / 60) % 60, seconds % 60]
+    .map(value => String(value).padStart(2, '0')).join(':');
+}
+function renderProduct() {
+  const gemini = location.hash === '#gemini';
+  $('codexView').hidden = gemini;
+  $('codexNav').hidden = gemini;
+  $('geminiView').hidden = !gemini;
+  $('codexViewLink').removeAttribute('aria-current');
+  $('geminiViewLink').removeAttribute('aria-current');
+  $(gemini ? 'geminiViewLink' : 'codexViewLink').setAttribute('aria-current', 'page');
+  renderApiCountdown();
+}
+window.addEventListener('hashchange', () => {
+  renderProduct();
+  if (location.hash === '#codex' || location.hash === '#gemini') {
+    window.scrollTo(0, 0);
+  } else {
+    document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  }
+});
+renderProduct();
+setInterval(renderApiCountdown, 1000);
