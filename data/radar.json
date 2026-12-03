@@ -4,7 +4,7 @@
   "status": {
     "emoji": "🎟️",
     "key": "announced",
-    "title": "12 月 2 日早上约 8 点 · Codex 全局重置预告",
+    "title": "下一轮全局重置 · 预计 12 月 3 日 16:00 前",
     "description": "预告尚未双来源落地确认，窗口可能变化。"
   },
   "forecast": {
@@ -61,7 +61,8 @@
       "deadline_at": "2026-12-03T08:00:00Z",
       "summary": "Tibo 说下一轮会在当地当天结束前完成。沿用前一帖的美国太平洋时间换算，最晚预计为北京时间 12 月 3 日 16:00 左右，具体时刻未公布。",
       "source_url": "https://x.com/thsottiaux/status/2127987172976529572",
-      "published_at": "2026-12-02T04:44:12Z"
+      "published_at": "2026-12-02T04:44:12Z",
+      "effective_at": null
     },
     {
       "id": "2127987172976529572",
@@ -354,12 +355,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-02T10:54:46Z",
-    "last_success_at": "2026-12-02T10:54:47Z",
+    "last_attempt_at": "2026-12-03T02:33:26Z",
+    "last_success_at": "2026-12-03T02:33:26Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 1,
+    "new_or_changed": 7,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -5658,6 +5659,104 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "这次全局重置同步花了比预期更长的时间，不过已经全部完成。明天还会再重置一次。我只说会在当天结束前完成，不定具体时间，好留一点余地。"
+    },
+    "2128186557094097294": {
+      "id": "2128186557094097294",
+      "published_at": "2026-12-02T17:56:29Z",
+      "text": "@rezoundous 👀",
+      "url": "https://x.com/thsottiaux/status/2128186557094097294",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@rezoundous 👀"
+    },
+    "2128180097371021400": {
+      "id": "2128180097371021400",
+      "published_at": "2026-12-02T17:30:49Z",
+      "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).",
+      "url": "https://x.com/thsottiaux/status/2128180097371021400",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "亲爱的欧盟用户，你们现在有 dots 了。亲爱的 Plus 用户，你们也有 dots 了（而且包含在套餐里！）。给它点难做的事吧（或者不做也行！）。"
+    },
+    "2128179727626359204": {
+      "id": "2128179727626359204",
+      "published_at": "2026-12-02T17:29:21Z",
+      "text": "@nikitabier @AviSchiffmann Dire mistake to not look at the metrics dear Nikita",
+      "url": "https://x.com/thsottiaux/status/2128179727626359204",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@nikitabier @AviSchiffmann 不看数据可是严重的错误，亲爱的 Nikita"
+    },
+    "2128040464645542323": {
+      "id": "2128040464645542323",
+      "published_at": "2026-12-02T08:15:58Z",
+      "text": "@_samirism wonder where this one is going",
+      "url": "https://x.com/thsottiaux/status/2128040464645542323",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@_samirism 想知道这个要去哪儿"
+    },
+    "2127989535388917983": {
+      "id": "2127989535388917983",
+      "published_at": "2026-12-02T04:53:36Z",
+      "text": "@OfficialLoganK Would be funny",
+      "url": "https://x.com/thsottiaux/status/2127989535388917983",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@OfficialLoganK 那会很好笑"
+    },
+    "2127981425240797284": {
+      "id": "2127981425240797284",
+      "published_at": "2026-12-02T04:21:22Z",
+      "text": "@CtrlAltDwayne I did try Neon",
+      "url": "https://x.com/thsottiaux/status/2127981425240797284",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@CtrlAltDwayne 我确实试过 Neon"
+    },
+    "2127979299307430090": {
+      "id": "2127979299307430090",
+      "published_at": "2026-12-02T04:12:55Z",
+      "text": "@LinusMixson Actually haven't shipped that thing yet. Getting perfected",
+      "url": "https://x.com/thsottiaux/status/2127979299307430090",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@LinusMixson 那个东西其实还没上线，正在打磨完善"
     }
   },
   "review_queue": [
@@ -6363,7 +6462,7 @@
     }
   ],
   "stats": {
-    "doneCount": 12,
+    "doneCount": 13,
     "announcedCount": 1,
     "trackingStart": "2026-09-26",
     "note": "次数含人工跟踪历史记录，自动统计已确认/实测事件；非官方口径，以个人 Usage 为准。"
