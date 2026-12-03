@@ -6,8 +6,9 @@ obj=json.loads(p.read_text());reviews=json.loads(r.read_text())
 posts=obj.get('source_posts',{})
 for approval in reviews.get('approved',[]):
     pid=approval['id']
-    if pid not in posts:raise ValueError('missing source post '+pid)
-    post=posts[pid]
+    source_id = approval.get('source_post_id', pid)
+    if source_id not in posts:raise ValueError('missing source post '+source_id)
+    post=posts[source_id]
     if approval['status'] not in ('announced','confirmed','observed'):raise ValueError('invalid status')
     if approval['type'] not in ('announcement','banked','global','partial'):raise ValueError('invalid type')
     if approval.get('source_url')!=post['url']:raise ValueError('source link mismatch')
@@ -17,6 +18,8 @@ for approval in reviews.get('approved',[]):
        'status_label':approval['status_label'],'published_at':post['published_at'],
        'effective_at':approval.get('effective_at'),'summary':approval['summary'],
        'source_url':post['url']}
+    if 'deadline_at' in approval:
+        event['deadline_at'] = approval['deadline_at']
     if existing:existing.update(event)
     else:obj['events'].insert(0,event)
 if reviews.get('approved'):

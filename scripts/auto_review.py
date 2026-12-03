@@ -194,7 +194,8 @@ def main():
 
         events = data.setdefault('events', [])
         manual = [e for e in events if not e.get('auto')]
-        auto_events = [e for e in events if e.get('auto')]
+        manual_ids = {e['id'] for e in manual}
+        auto_events = [e for e in events if e.get('auto') and e['id'] not in manual_ids]
         auto_by_id = {e['id']: e for e in auto_events}
 
         confirmed = 0
@@ -208,12 +209,14 @@ def main():
             tibo['quota_verified'] = True
             tibo['candidate_state'] = 'confirmed_auto'
             event = build_event(tibo, tp)
+            confirmed += 1
+            if event['id'] in manual_ids:
+                continue
             existing = auto_by_id.get(event['id'])
             if existing:
                 existing.update(event)
             else:
                 auto_by_id[event['id']] = event
-            confirmed += 1
 
         # Manual curated events win; auto events are refreshed above.
         data['events'] = manual + sorted(auto_by_id.values(),

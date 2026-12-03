@@ -126,6 +126,34 @@ $('wish').onclick = () => {
   try { localStorage.setItem('radar-wishes', wishes); } catch {}
   showWishes();
 };
+function showForecastWindow(event, now = Date.now()) {
+  const deadline = event?.status === 'announced' ? Date.parse(event.deadline_at) : NaN;
+  const available = Number.isFinite(deadline);
+  $('forecastWindow').hidden = !available;
+  if (!available) return false;
+  const expired = now >= deadline;
+  $('forecastDeadline').textContent = bjTime.format(deadline) + ' 前';
+  $('forecastAdvice').textContent = expired
+    ? '已过预计窗口，尚未收录完成确认。请查看 Codex 用量；急用时再决定是否启用自己的重置卡。'
+    : '具体时刻未公布。如果手头不急，可以先留着自己的重置卡，等公开确认或用量页刷新。';
+  return expired;
+}
+function showCheckTimes(pipeline, article, now = Date.now()) {
+  const attempt = Date.parse(pipeline?.last_attempt_at);
+  const success = Date.parse(pipeline?.last_success_at);
+  const successful = pipeline?.state === 'ok' && Number.isFinite(success);
+  const delayed = !Number.isFinite(attempt) || now - attempt > 2 * 3600000;
+  let text = Number.isFinite(attempt) ? '云端最近检查 ' + bjTime.format(attempt) : '暂无云端检查记录';
+  if (successful && pipeline.new_or_changed === 0) text += ' · 未发现新来源';
+  if (!successful && Number.isFinite(attempt)) {
+    text += ' · 采集未成功';
+    if (Number.isFinite(success)) text += '（上次成功 ' + bjTime.format(success) + '）';
+  }
+  if (delayed && Number.isFinite(attempt)) text += ' · 定时运行延迟';
+  $('fresh').textContent = text;
+  $('newsTime').textContent = article ? '最新重置消息 ' + bjTime.format(new Date(article.published_at)) + ' 发布' : '暂无重置消息';
+  $('pageRead').textContent = '本页读取 ' + bjTime.format(now) + ' · 均为北京时间';
+}
 function update(data){
   events=[...data.events];
   const grantAnnouncement = data.source_posts?.['2125784147889393806'];
@@ -138,10 +166,15 @@ function update(data){
     if(p && !events.some(e=>String(e.id)===id))events.push({id,type:'banked',status:'confirmed',status_label:'已公布',title:'备用重置卡已公布',summary:p.translation||p.text,published_at:p.published_at,source_url:p.url});
   }
   events=events.filter(e=>Number.isFinite(Date.parse(e.published_at))).sort((a,b)=>Date.parse(b.published_at)-Date.parse(a.published_at));
-  const latest=events[0], previous=events.find(e=>e.status==='confirmed');
+  const previous=events.find(e=>e.status==='confirmed');
+  const headlines=events.filter(event=>event.status==='announced' && event.deadline_at &&
+    !events.some(confirmation=>confirmation.status==='confirmed' && confirmation.type===event.type &&
+      Date.parse(confirmation.published_at)>Date.parse(event.published_at)));
+  const latest=headlines[0]||events[0];
+  const expired=showForecastWindow(latest);
   $('headline').textContent=latest?.title||'暂无已收录消息';
   $('summary').textContent=latest?.summary||'';
-  $('state').textContent=latest?.status_label||'等待消息';
+  $('state').textContent=expired?'已过预计窗口 · 待确认':latest?.status_label||'等待消息';
   source($('primary'),latest?.source_url);
   $('previous').textContent=previous?.title||'暂无确认记录';
   $('previousText').textContent=previous?bjTime.format(new Date(previous.published_at))+' · 北京时间':'';
@@ -153,7 +186,7 @@ function update(data){
     step.classList.toggle('active', i <= stage);
     if(i === stage) step.setAttribute('aria-current','step'); else step.removeAttribute('aria-current');
   });
-  $('stageNote').textContent = ['等待下一条明确预告。','已看到公开预告，正在等后续确认。','已收录公开确认，个人额度可在用量页查看。'][stage];
+  $('stageNote').textContent = ['等待下一条明确预告。',expired?'已过预计窗口，仍在等公开确认。':'已看到公开预告，正在等后续确认。','已收录公开确认，个人额度可在用量页查看。'][stage];
   $('total').textContent = events.length+' 条';
   const confirmations=events.filter(e=>e.status==='confirmed').map(e=>Date.parse(e.published_at));
   const gaps=confirmations.slice(1).map((time,index)=>(confirmations[index]-time)/dayMs);
@@ -162,13 +195,11 @@ function update(data){
   $('maxGap').textContent=gaps.length?formatGap(Math.max(...gaps)):'—';
   $('predictionLatest').replaceChildren();
   if (latest?.status === 'announced') {
-    record($('predictionLatest'), latest.title, '当前预告 · 等待结果', latest.summary, latest.source_url);
+    record($('predictionLatest'), latest.title, expired?'已过预计窗口 · 等待确认':'当前预告 · 等待结果', latest.summary, latest.source_url);
   } else if (latest) {
     record($('predictionLatest'), latest.title, latest.status_label, latest.summary, latest.source_url);
   }
-  const stamp=Date.parse(data.pipeline?.last_success_at);
-  const stale=data.pipeline?.state!=='ok'||Date.now()-stamp>3*3600000;
-  $('fresh').textContent=Number.isFinite(stamp)?(stale?'采集延迟 · 上次成功 ':'上次采集 ')+bjTime.format(stamp)+' 北京时间':'暂无采集时间';
+  showCheckTimes(data.pipeline, events[0]);
   $('predictions').replaceChildren();
   for(const p of data.predictions||[]){
     const followed=p.id==='p-20261031-banked' && ['2116692529970311254','2117035794678546764'].every(id=>events.some(e=>e.id===id));
@@ -191,7 +222,10 @@ async function refresh(){
     const response=await fetch('data/radar.json',{cache:'no-store'});
     if(!response.ok)throw Error();
     update(await response.json());
-  }catch{$('fresh').textContent='暂时无法获取最新数据。';if(!baseline)$('headline').textContent='数据暂时无法读取'}
+  }catch{
+    $('pageRead').textContent='本页读取失败，将自动重试。';
+    if(!baseline){$('fresh').textContent='暂时无法获取云端检查记录。';$('headline').textContent='数据暂时无法读取';}
+  }
   finally{busy=false}
 }
 refresh();

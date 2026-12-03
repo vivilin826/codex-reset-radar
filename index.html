@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#e9dac0"><title>AI 重置雷达 · Codex / Claude Code</title>
 <link rel="alternate" type="application/rss+xml" href="feed.xml" title="Codex 重置雷达">
-<link rel="stylesheet" href="radar.css?v=claude1"><script defer src="radar-live.js?v=claude1"></script>
+<link rel="stylesheet" href="radar.css?v=check1"><script defer src="radar-live.js?v=check1"></script>
 </head>
 <body>
 <header><div class="bar"><a class="brand" href="#today"><i aria-hidden="true">◉</i> AI 重置雷达</a><nav id="codexNav" aria-label="Codex 页面导航"><a href="#reviews">预测核对</a><a href="#history">翻看历史 ↓</a></nav></div></header>
@@ -18,10 +18,14 @@
  <div class="editorial-hero">
   <div class="hero-copy">
    <div class="intro"><h1><span class="title-code">Codex</span><br><span class="title-print">重置动态</span></h1></div>
-   <p id="fresh" role="status">正在读取公开记录…</p>
+   <div class="check-times" aria-label="数据更新时间">
+    <p id="fresh" role="status">正在读取检查记录…</p>
+    <p id="newsTime"></p>
+    <p id="pageRead"></p>
+   </div>
    <article class="lead">
     <div class="ink-strip"><h2>下一次重置</h2><span class="pill" id="state">最新消息</span></div>
-    <div class="layer"><h3 id="headline">正在读取…</h3><p id="summary"></p><a id="primary" hidden>查看消息来源 ↗</a></div>
+    <div class="layer"><h3 id="headline">正在读取…</h3><p id="summary"></p><div id="forecastWindow" class="forecast-window" hidden><small>最晚预计 · 北京时间</small><strong id="forecastDeadline"></strong><p id="forecastAdvice"></p></div><a id="primary" hidden>查看消息来源 ↗</a></div>
    </article>
    <div class="actions"><button id="notify">开启浏览器提醒</button><button id="email">邮件订阅 ↗</button></div>
   </div>
