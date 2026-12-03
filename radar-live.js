@@ -31,17 +31,29 @@ function record(parent, title, meta, description, url) {
 }
 const dayMs = 86400000;
 const clock = new Intl.DateTimeFormat('en-GB', {timeZone:'Asia/Shanghai',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
-function calendarMark(event) {
-  if (event.status === 'announced') return {tone:'var(--mint)', label:'预告'};
-  if (event.status === 'confirmed' && event.type === 'global') return {tone:'var(--rose)', label:'全局确认'};
-  if (event.status === 'confirmed' && event.type === 'banked') return {tone:'var(--card-confirmed)', label:'重置卡确认'};
-  if (event.status === 'confirmed') return {tone:'var(--calendar-neutral)', label:'确认'};
-  return {tone:'var(--calendar-neutral)', label:event.status === 'observed' ? '观察' : '记录'};
+const calendarKinds = {
+  forecast:{tone:'var(--calendar-blue)', label:'预告', detail:'预告', side:0, order:0},
+  observation:{tone:'var(--calendar-neutral)', label:'观察', detail:'观察', side:0, order:1},
+  global:{tone:'var(--rose)', label:'确认', detail:'全局重置确认', side:1, order:2},
+  card:{tone:'var(--card-confirmed)', label:'确认', detail:'重置卡确认', side:1, order:3},
+  other:{tone:'var(--calendar-neutral)', label:'确认', detail:'确认', side:1, order:4}
+};
+function calendarKind(event) {
+  if (event.status === 'announced') return 'forecast';
+  if (event.status !== 'confirmed') return 'observation';
+  return event.type === 'global' ? 'global' : event.type === 'banked' ? 'card' : 'other';
 }
-function calendarTone(marks) {
-  const tones = [...new Set(marks.map(mark => mark.tone))];
-  if (tones.length === 1) return tones[0];
-  return 'linear-gradient(90deg, '+tones.map((tone, i)=>tone+' '+(100*i/tones.length)+'% '+(100*(i+1)/tones.length)+'%').join(', ')+')';
+function calendarBands(items) {
+  const byKind = new Map();
+  for (const event of items) {
+    const key = calendarKind(event);
+    if (!byKind.has(key)) byKind.set(key, {...calendarKinds[key], times:[]});
+    const time = clock.format(new Date(event.published_at));
+    const times = byKind.get(key).times;
+    if (!times.includes(time)) times.push(time);
+  }
+  return [...byKind.values()].sort((a,b)=>a.order-b.order)
+    .map(band=>({...band, times:band.times.sort()}));
 }
 function drawCalendar(filtered) {
   const grouped = new Map();
@@ -71,11 +83,33 @@ function drawCalendar(filtered) {
       cell.className='day-cell';
       cell.append(node('b',Number(day.slice(-2))));
       if(items.length){
-        const marks=items.map(calendarMark);
-        cell.style.setProperty('--tone',calendarTone(marks));
-        const lines=items.map((e,i)=>marks[i].label+' '+clock.format(new Date(e.published_at)));
-        for(const line of lines) cell.append(node('small',line));
-        cell.setAttribute('aria-label',day+' '+lines.join('，'));
+        const bands = calendarBands(items);
+        cell.classList.add('day-filled');
+        if (bands.length === 1) cell.style.setProperty('--tone',bands[0].tone);
+        const panels=node('span','');
+        panels.className='day-panels';
+        const sides=[0,1].map(side=>bands.filter(band=>band.side===side)).filter(side=>side.length);
+        for (const side of sides) {
+          const column=node('span','');
+          column.className='day-column';
+          for (const band of side) {
+            const panel=node('span','');
+            panel.className='day-band';
+            panel.style.setProperty('--band',band.tone);
+            const label=node('small',band.label);
+            label.className='day-label';
+            panel.append(label);
+            for (const time of band.times) {
+              const stamp=node('small',time);
+              stamp.className='day-time';
+              panel.append(stamp);
+            }
+            column.append(panel);
+          }
+          panels.append(column);
+        }
+        cell.append(panels);
+        cell.setAttribute('aria-label',day+' '+bands.map(band=>band.detail+' '+band.times.join('、')).join('，'));
         cell.setAttribute('aria-pressed',String(selected===day));
         cell.onclick=()=>{selected=selected===day?'':day;limit=5;draw();$('rows').scrollIntoView({block:'nearest'})};
       }
