@@ -118,12 +118,13 @@ button:disabled { opacity: .45; cursor: default; }
 .day-filled > b { display: block; padding: 4px 0 3px; }
 .day-panels { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0,1fr); align-self: stretch; flex: 1; min-width: 0; }
 .day-column { display: flex; flex-direction: column; min-width: 0; }
-.day-band { display: flex; flex: 1; flex-direction: column; align-items: center; justify-content: center; min-width: 0; padding: 2px 0 3px; background: var(--band); }
+.day-band { display: flex; flex: 1; flex-direction: column; align-items: center; justify-content: center; min-width: 0; padding: 2px 0 3px; }
+.day-column-multiple .day-band { background: var(--band); }
 .day-band small { display: block; max-width: 100%; box-sizing: border-box; color: #342b25; font-size: 10px; line-height: 1.14; white-space: nowrap; }
 .day-label { font-weight: 650; }
 .day-time { font-variant-numeric: tabular-nums; }
 .week-table button.day-cell { border-color: #6b5c4777; }
-.week-table button.day-cell:hover, .week-table button.day-cell[aria-pressed=true] { border-color: var(--edge); }
+.week-table button.day-cell:hover:not(:disabled), .week-table button.day-cell[aria-pressed=true] { background: var(--tone,var(--sand)); border-color: var(--edge); }
 .week-table button.day-cell[aria-pressed=true] { outline: 2px solid var(--edge); outline-offset: -2px; }
 .legend { font-size: 12px; }
 .archiveHead { border-top: 1px solid var(--line); padding-top: 20px; margin-top: 20px; }

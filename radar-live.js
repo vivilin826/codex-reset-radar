@@ -85,13 +85,15 @@ function drawCalendar(filtered) {
       if(items.length){
         const bands = calendarBands(items);
         cell.classList.add('day-filled');
-        if (bands.length === 1) cell.style.setProperty('--tone',bands[0].tone);
+        const sides=[0,1].map(side=>bands.filter(band=>band.side===side)).filter(side=>side.length);
+        const left=sides[0][0].tone;
+        const right=sides[1]?.[0].tone;
+        cell.style.setProperty('--tone',right ? `linear-gradient(90deg, ${left} 0 50%, ${right} 50% 100%)` : left);
         const panels=node('span','');
         panels.className='day-panels';
-        const sides=[0,1].map(side=>bands.filter(band=>band.side===side)).filter(side=>side.length);
         for (const side of sides) {
           const column=node('span','');
-          column.className='day-column';
+          column.className=side.length>1?'day-column day-column-multiple':'day-column';
           for (const band of side) {
             const panel=node('span','');
             panel.className='day-band';
@@ -111,7 +113,7 @@ function drawCalendar(filtered) {
         cell.append(panels);
         cell.setAttribute('aria-label',day+' '+bands.map(band=>band.detail+' '+band.times.join('、')).join('，'));
         cell.setAttribute('aria-pressed',String(selected===day));
-        cell.onclick=()=>{selected=selected===day?'':day;limit=5;draw();$('rows').scrollIntoView({block:'nearest'})};
+        cell.onclick=()=>{selected=selected===day?'':day;limit=5;draw()};
       }
       row.insertCell().append(cell);
     }
