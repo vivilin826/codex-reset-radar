@@ -31,7 +31,18 @@ function record(parent, title, meta, description, url) {
 }
 const dayMs = 86400000;
 const clock = new Intl.DateTimeFormat('en-GB', {timeZone:'Asia/Shanghai',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
-const phaseNames = {announced:'预告', confirmed:'确认', observed:'观察'};
+function calendarMark(event) {
+  if (event.status === 'announced') return {tone:'var(--mint)', label:'预告'};
+  if (event.status === 'confirmed' && event.type === 'global') return {tone:'var(--rose)', label:'全局确认'};
+  if (event.status === 'confirmed' && event.type === 'banked') return {tone:'var(--card-confirmed)', label:'重置卡确认'};
+  if (event.status === 'confirmed') return {tone:'var(--calendar-neutral)', label:'确认'};
+  return {tone:'var(--calendar-neutral)', label:event.status === 'observed' ? '观察' : '记录'};
+}
+function calendarTone(marks) {
+  const tones = [...new Set(marks.map(mark => mark.tone))];
+  if (tones.length === 1) return tones[0];
+  return 'linear-gradient(90deg, '+tones.map((tone, i)=>tone+' '+(100*i/tones.length)+'% '+(100*(i+1)/tones.length)+'%').join(', ')+')';
+}
 function drawCalendar(filtered) {
   const grouped = new Map();
   for (const event of filtered) {
@@ -60,10 +71,9 @@ function drawCalendar(filtered) {
       cell.className='day-cell';
       cell.append(node('b',Number(day.slice(-2))));
       if(items.length){
-        const has = status=>items.some(e=>e.status===status);
-        const tone = has('announced') && has('confirmed')?'both':has('confirmed')?'done':has('announced')?'forecast':'observation';
-        cell.classList.add(tone);
-        const lines=items.map(e=>(phaseNames[e.status]||'记录')+' '+clock.format(new Date(e.published_at)));
+        const marks=items.map(calendarMark);
+        cell.style.setProperty('--tone',calendarTone(marks));
+        const lines=items.map((e,i)=>marks[i].label+' '+clock.format(new Date(e.published_at)));
         for(const line of lines) cell.append(node('small',line));
         cell.setAttribute('aria-label',day+' '+lines.join('，'));
         cell.setAttribute('aria-pressed',String(selected===day));

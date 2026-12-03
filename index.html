@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#e9dac0"><title>AI 重置雷达 · Codex / Claude Code</title>
 <link rel="alternate" type="application/rss+xml" href="feed.xml" title="Codex 重置雷达">
-<link rel="stylesheet" href="radar.css?v=check1"><script defer src="radar-live.js?v=check1"></script>
+<link rel="stylesheet" href="radar.css?v=calendar-colors1"><script defer src="radar-live.js?v=calendar-colors1"></script>
 </head>
 <body>
 <header><div class="bar"><a class="brand" href="#today"><i aria-hidden="true">◉</i> AI 重置雷达</a><nav id="codexNav" aria-label="Codex 页面导航"><a href="#reviews">预测核对</a><a href="#history">翻看历史 ↓</a></nav></div></header>
@@ -40,9 +40,9 @@
 <section class="paper" id="reviews"><div class="heading"><h2>预测核对</h2><a href="#history">查看公告 ↓</a></div><div id="predictionLatest"></div><details><summary>展开往期预测</summary><div id="predictions"></div></details></section>
 <section id="history" class="paper"><div class="heading"><h2>历史日历</h2><small>公告日期 · 北京时间</small></div>
  <div class="archiveStats"><div><small>已收录公告</small><strong id="total">—</strong></div><div><small>平均确认间隔</small><strong id="meanGap">—</strong></div><div><small>最长确认间隔</small><strong id="maxGap">—</strong></div></div>
- <div class="calendar-tools"><div class="month"><button id="back" aria-label="更早十二周">‹</button><strong id="month"></strong><button id="next" aria-label="更晚十二周">›</button></div><div class="day-key"><span class="forecast">预告</span><span class="done">确认</span><span class="both">同日两者</span><span class="observation">第三方观察</span></div></div>
+ <div class="calendar-tools"><div class="month"><button id="back" aria-label="更早十二周">‹</button><strong id="month"></strong><button id="next" aria-label="更晚十二周">›</button></div><div class="day-key"><span class="forecast">预告</span><span class="done">全局重置已确认</span><span class="card-done">重置卡已确认</span><span class="observation">第三方观察</span></div></div>
  <div id="weekScroll" class="week-scroll" role="region" aria-label="十二周公告日历，可横向滚动" tabindex="0"><table id="days" class="week-table"></table></div>
- <p class="legend">格内为北京时间的公告或观察时刻。点选日期查看来源；空白格表示暂无收录。间隔按已确认记录的公开时间计算。</p>
+ <p class="legend">格内为北京时间。一天有多类记录时，格子会分色，并逐条标明类型和时间。点选日期查看来源；空白格表示暂无收录。间隔按已确认记录的公开时间计算。</p>
  <div class="heading archiveHead"><h2>重置公告</h2><div class="filters" aria-label="记录筛选"><button data-kind="all" aria-pressed="true">全部</button><button data-kind="global">全局重置</button><button data-kind="banked">重置卡</button><button data-kind="announced">预告</button></div></div>
  <button id="clear" hidden></button><div id="rows" aria-live="polite"></div><button id="more" hidden>查看更多 ↓</button>
 </section>
