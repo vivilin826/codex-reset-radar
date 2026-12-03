@@ -119,7 +119,7 @@ button:disabled { opacity: .45; cursor: default; }
 .day-panels { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0,1fr); align-self: stretch; flex: 1; min-width: 0; }
 .day-column { display: flex; flex-direction: column; min-width: 0; }
 .day-band { display: flex; flex: 1; flex-direction: column; align-items: center; justify-content: center; min-width: 0; padding: 2px 0 3px; background: var(--band); }
-.day-band small { display: block; max-width: 100%; color: #342b25; font-size: 10px; line-height: 1.14; white-space: nowrap; }
+.day-band small { display: block; max-width: 100%; box-sizing: border-box; color: #342b25; font-size: 10px; line-height: 1.14; white-space: nowrap; }
 .day-label { font-weight: 650; }
 .day-time { font-variant-numeric: tabular-nums; }
 .week-table button.day-cell { border-color: #6b5c4777; }
