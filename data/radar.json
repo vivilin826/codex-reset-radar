@@ -355,12 +355,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-03T03:44:11Z",
-    "last_success_at": "2026-12-03T03:44:12Z",
+    "last_attempt_at": "2026-12-03T13:27:05Z",
+    "last_success_at": "2026-12-03T13:27:06Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 0,
+    "new_or_changed": 3,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -5757,6 +5757,48 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "@LinusMixson 那个东西其实还没上线，正在打磨完善"
+    },
+    "2128319517700841793": {
+      "id": "2128319517700841793",
+      "published_at": "2026-12-03T02:44:49Z",
+      "text": "@RuhanPonnada @DoorDash Don't forget the icecream",
+      "url": "https://x.com/thsottiaux/status/2128319517700841793",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@RuhanPonnada @DoorDash 别忘了冰淇淋"
+    },
+    "2128316342713385357": {
+      "id": "2128316342713385357",
+      "published_at": "2026-12-03T02:32:12Z",
+      "text": "@poteto yw @poteto",
+      "url": "https://x.com/thsottiaux/status/2128316342713385357",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@poteto 不客气 @poteto"
+    },
+    "2128238343527989714": {
+      "id": "2128238343527989714",
+      "published_at": "2026-12-02T21:22:16Z",
+      "text": "@AdamHoltererer At least we break things less",
+      "url": "https://x.com/thsottiaux/status/2128238343527989714",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@AdamHoltererer 至少我们搞坏的东西更少"
     }
   },
   "review_queue": [
