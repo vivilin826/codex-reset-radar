@@ -2,26 +2,21 @@
   "mode": "live",
   "verified_at": "2026-10-31T06:15:00Z",
   "status": {
-    "emoji": "🎟️",
-    "key": "announced",
-    "title": "下一轮全局重置 · 预计 12 月 3 日 16:00 前",
-    "description": "预告尚未双来源落地确认，窗口可能变化。"
+    "emoji": "✅",
+    "key": "reset",
+    "title": "已确认发放重置",
+    "description": "双来源自动确认；公开落地时间不等于个人到账时刻。"
   },
-  "forecast": {
-    "label": "Tibo 已预告 · 全局重置",
-    "confidence": "预告可信度：待双来源确认",
-    "window": "北京时间 12 月 2 日早上 8 点左右",
-    "reason": "Tibo 预告美国太平洋标准时间 12 月 1 日下午 4 点左右全局重置，对应北京时间 12 月 2 日早上 8 点左右，具体生效时间以实际情况为准。"
-  },
+  "forecast": {},
   "last_reset": {
-    "display": "11 月 26 日 15:26",
-    "description": "Tibo 确认上线",
-    "type": "Banked 重置卡",
-    "explanation": "Go、Plus、Pro、Business 用户各获一张可留待之后使用的重置卡。北京时间 15:26 为公告时间，个人是否收到以 Codex Usage 为准。"
+    "display": "12 月 03 日 15:47",
+    "description": "Tibo 已确认完成",
+    "type": "全局重置",
+    "explanation": "自动确认基于本人帖 + 第三方归档双来源；资格与生效范围以个人 Usage 为准。"
   },
   "advice": {
-    "title": "大任务先留着",
-    "text": "看到落地确认后再放开跑被卡住的活，避免刚用完额度就重置。"
+    "title": "额度已补齐",
+    "text": "优先跑之前被卡住的活；是否到账仍以个人 Usage 实际显示为准。"
   },
   "evidence": [
     {
@@ -367,12 +362,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-03T13:27:05Z",
-    "last_success_at": "2026-12-03T13:27:06Z",
+    "last_attempt_at": "2026-12-04T01:04:56Z",
+    "last_success_at": "2026-12-04T01:04:57Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 3,
+    "new_or_changed": 0,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -5829,6 +5824,20 @@
   },
   "review_queue": [
     {
+      "id": "2128395632465576043",
+      "published_at": "2026-12-03T07:47:17Z",
+      "text": "My dot just confirmed that the reset is done",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "kind_hint": "global",
+      "candidate_state": "context_candidate",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "我的 dot 刚刚确认重置已经完成"
+    },
+    {
       "id": "2127987172976529572",
       "published_at": "2026-12-02T04:44:12Z",
       "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
@@ -6513,24 +6522,10 @@
       "upstream_channel": "feed",
       "quota_verified": false,
       "translation": ""
-    },
-    {
-      "id": "2103911959544610829",
-      "published_at": "2026-09-26T18:17:54Z",
-      "text": "Reset for every paid Codex and ChatGPT Work user, promised after a brief disruption and confirmed fully propagated that evening: “Resets all propagated. That will be all.”",
-      "url": "https://x.com/thsottiaux/status/2103911959544610829",
-      "kind_hint": "global",
-      "candidate_state": "confirmation_candidate",
-      "is_reply": false,
-      "original_verification": "third_party_copy",
-      "upstream_source": "https://codex-reset.com/",
-      "upstream_channel": "timeline",
-      "quota_verified": false,
-      "translation": ""
     }
   ],
   "stats": {
-    "doneCount": 13,
+    "doneCount": 14,
     "announcedCount": 1,
     "trackingStart": "2026-09-26",
     "note": "次数含人工跟踪历史记录，自动统计已确认/实测事件；非官方口径，以个人 Usage 为准。"
