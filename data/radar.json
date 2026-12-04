@@ -51,6 +51,18 @@
   ],
   "events": [
     {
+      "id": "2128395632465576043",
+      "title": "12 月 3 日全局重置 · Tibo 确认完成",
+      "type": "global",
+      "type_label": "全局重置",
+      "status": "confirmed",
+      "status_label": "Tibo 已确认完成",
+      "effective_at": null,
+      "summary": "北京时间 12 月 3 日 15:47，Tibo 发帖表示这轮重置已完成，早于此前预计的 16:00。15:47 是公开确认时间，不是每个账号的到账时间；个人额度以 Codex 用量页为准。",
+      "source_url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "published_at": "2026-12-03T07:47:17Z"
+    },
+    {
       "id": "2127987172976529572-next",
       "source_post_id": "2127987172976529572",
       "title": "下一轮全局重置 · 预计 12 月 3 日 16:00 前",
@@ -5799,6 +5811,20 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "@AdamHoltererer 至少我们搞坏的东西更少"
+    },
+    "2128395632465576043": {
+      "id": "2128395632465576043",
+      "published_at": "2026-12-03T07:47:17Z",
+      "text": "My dot just confirmed that the reset is done",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "kind_hint": "global",
+      "candidate_state": "context_candidate",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "我的 dot 刚刚确认重置已经完成"
     }
   },
   "review_queue": [
