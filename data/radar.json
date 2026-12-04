@@ -362,12 +362,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-04T08:38:17Z",
-    "last_success_at": "2026-12-04T08:38:18Z",
+    "last_attempt_at": "2026-12-04T17:58:45Z",
+    "last_success_at": "2026-12-04T17:58:46Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 1,
+    "new_or_changed": 3,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -5834,6 +5834,48 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "@Techmadara Jarvis"
+    },
+    "2128746424276001085": {
+      "id": "2128746424276001085",
+      "published_at": "2026-12-04T07:01:12Z",
+      "text": "@ajambrosino @pwnies @ajambrosino Could you send this to your dot so that it can send it to you to read",
+      "url": "https://x.com/thsottiaux/status/2128746424276001085",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@ajambrosino @pwnies @ajambrosino 能把这个发给你的 dot，让它再发给你读吗？"
+    },
+    "2128719107432559029": {
+      "id": "2128719107432559029",
+      "published_at": "2026-12-04T05:12:39Z",
+      "text": "@pwnies @ajambrosino Could you send this to your dot?",
+      "url": "https://x.com/thsottiaux/status/2128719107432559029",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@pwnies @ajambrosino 能把这个发给你的 dot 吗？"
+    },
+    "2128718792188703039": {
+      "id": "2128718792188703039",
+      "published_at": "2026-12-04T05:11:24Z",
+      "text": "Actually, make it $1M. See you there.",
+      "url": "https://x.com/thsottiaux/status/2128718792188703039",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "要不，改成 100 万美元吧。到时见。"
     }
   },
   "review_queue": [
