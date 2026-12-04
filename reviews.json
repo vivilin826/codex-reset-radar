@@ -54,8 +54,13 @@
       "status_label": "Tibo 已确认完成",
       "effective_at": null,
       "summary": "北京时间 12 月 3 日 15:47，Tibo 发帖表示这轮重置已完成，早于此前预计的 16:00。15:47 是公开确认时间，不是每个账号的到账时间；个人额度以 Codex 用量页为准。",
-      "source_url": "https://x.com/thsottiaux/status/2128395632465576043"
+      "source_url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "verification_sources": [
+        "https://www.codexreset-news.com/api/v1/tibo/history",
+        "https://codex-reset.aiplanwatch.com/",
+        "https://t.me/s/codexresetalerts"
+      ]
     }
   ],
-  "_instructions": "New posts go to site/data/radar.json review_queue; manually verify original link, timing, plans, reset type, then put approved entries here. Add homepage forecast/status only after independently verified. Do not guess actual individual quota times."
+  "_instructions": "New posts go to data/radar.json review_queue; manually verify original link, timing, plans, reset type, then put approved entries here. Add homepage forecast/status only after independently verified. Do not guess actual individual quota times."
 }
