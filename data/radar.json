@@ -362,12 +362,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-05T09:05:15Z",
-    "last_success_at": "2026-12-05T09:05:16Z",
+    "last_attempt_at": "2026-12-05T17:59:38Z",
+    "last_success_at": "2026-12-05T17:59:39Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 0,
+    "new_or_changed": 2,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -5876,6 +5876,34 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "要不，改成 100 万美元吧。到时见。"
+    },
+    "2129127328727101543": {
+      "id": "2129127328727101543",
+      "published_at": "2026-12-05T08:14:47Z",
+      "text": "@AnthropicAI @merettm Everyone liked this",
+      "url": "https://x.com/thsottiaux/status/2129127328727101543",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@AnthropicAI @merettm 大家都喜欢这条"
+    },
+    "2129126998606024901": {
+      "id": "2129126998606024901",
+      "published_at": "2026-12-05T08:13:28Z",
+      "text": "@_aidan_clark_ Perplexing",
+      "url": "https://x.com/thsottiaux/status/2129126998606024901",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@_aidan_clark_ 令人困惑"
     }
   },
   "review_queue": [
