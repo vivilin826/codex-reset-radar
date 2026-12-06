@@ -362,12 +362,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-06T07:34:06Z",
-    "last_success_at": "2026-12-06T07:34:07Z",
+    "last_attempt_at": "2026-12-06T17:09:48Z",
+    "last_success_at": "2026-12-06T17:09:49Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 0,
+    "new_or_changed": 4,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -5904,6 +5904,62 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "@_aidan_clark_ 令人困惑"
+    },
+    "2129481549313970616": {
+      "id": "2129481549313970616",
+      "published_at": "2026-12-06T07:42:19Z",
+      "text": "@mark_k @OpenAI Hi",
+      "url": "https://x.com/thsottiaux/status/2129481549313970616",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@mark_k @OpenAI 你好"
+    },
+    "2129475413533655211": {
+      "id": "2129475413533655211",
+      "published_at": "2026-12-06T07:17:56Z",
+      "text": "@aymanemsi What would you like the custom voice to be?",
+      "url": "https://x.com/thsottiaux/status/2129475413533655211",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@aymanemsi 你希望自定义语音是什么样的？"
+    },
+    "2129471951475544275": {
+      "id": "2129471951475544275",
+      "published_at": "2026-12-06T07:04:11Z",
+      "text": "@athyuttamre Huge!",
+      "url": "https://x.com/thsottiaux/status/2129471951475544275",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@athyuttamre 太棒了！"
+    },
+    "2129471889466957865": {
+      "id": "2129471889466957865",
+      "published_at": "2026-12-06T07:03:56Z",
+      "text": "@N1njaCodex ?",
+      "url": "https://x.com/thsottiaux/status/2129471889466957865",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@N1njaCodex ？"
     }
   },
   "review_queue": [
