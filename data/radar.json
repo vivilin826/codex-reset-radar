@@ -362,8 +362,8 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-06T23:23:04Z",
-    "last_success_at": "2026-12-06T23:23:05Z",
+    "last_attempt_at": "2026-12-07T08:12:37Z",
+    "last_success_at": "2026-12-07T08:12:38Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
