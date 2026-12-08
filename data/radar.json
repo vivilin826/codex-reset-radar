@@ -362,12 +362,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-08T07:43:31Z",
-    "last_success_at": "2026-12-08T07:43:32Z",
+    "last_attempt_at": "2026-12-08T20:27:58Z",
+    "last_success_at": "2026-12-08T20:27:59Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 0,
+    "new_or_changed": 2,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -5960,6 +5960,34 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "@N1njaCodex ？"
+    },
+    "2130209164953841732": {
+      "id": "2130209164953841732",
+      "published_at": "2026-12-08T07:53:36Z",
+      "text": "Someone said \"big\" on slack, and I agree",
+      "url": "https://x.com/thsottiaux/status/2130209164953841732",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "有人在 Slack 上说了句“大”，我同意"
+    },
+    "2130208982250008624": {
+      "id": "2130208982250008624",
+      "published_at": "2026-12-08T07:52:53Z",
+      "text": "@rezoundous No comment",
+      "url": "https://x.com/thsottiaux/status/2130208982250008624",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@rezoundous 不予置评"
     }
   },
   "review_queue": [
