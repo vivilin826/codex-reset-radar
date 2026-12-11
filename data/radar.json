@@ -362,12 +362,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-10T09:38:48Z",
-    "last_success_at": "2026-12-10T09:38:50Z",
+    "last_attempt_at": "2026-12-11T03:28:50Z",
+    "last_success_at": "2026-12-11T03:28:52Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 0,
+    "new_or_changed": 1,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -5988,6 +5988,20 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "@rezoundous 不予置评"
+    },
+    "2130890565025968208": {
+      "id": "2130890565025968208",
+      "published_at": "2026-12-10T05:01:15Z",
+      "text": "@utsav_sha @OpenAI Welcome!!",
+      "url": "https://x.com/thsottiaux/status/2130890565025968208",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@utsav_sha @OpenAI 欢迎！！"
     }
   },
   "review_queue": [
