@@ -362,12 +362,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-11T03:28:50Z",
-    "last_success_at": "2026-12-11T03:28:52Z",
+    "last_attempt_at": "2026-12-11T20:54:04Z",
+    "last_success_at": "2026-12-11T20:54:04Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 1,
+    "new_or_changed": 2,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -6002,6 +6002,34 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "@utsav_sha @OpenAI 欢迎！！"
+    },
+    "2131157105940038072": {
+      "id": "2131157105940038072",
+      "published_at": "2026-12-10T22:40:23Z",
+      "text": "What else should we improvel?",
+      "url": "https://x.com/thsottiaux/status/2131157105940038072",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "我们还应该改进什么？"
+    },
+    "2131156698006159392": {
+      "id": "2131156698006159392",
+      "published_at": "2026-12-10T22:38:46Z",
+      "text": "Entering an era of leaps and breakthroughs",
+      "url": "https://x.com/thsottiaux/status/2131156698006159392",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "正在进入一个飞跃与突破的时代"
     }
   },
   "review_queue": [
