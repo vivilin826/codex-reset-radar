@@ -5,11 +5,11 @@
     "emoji": "🎟️",
     "key": "announced",
     "title": "Codex 重置预告 · 12 月 12 日 12:00 前",
-    "description": "仅为预告，完成情况和适用套餐尚未确认。"
+    "description": "预告尚未双来源落地确认，窗口可能变化。"
   },
   "forecast": {
     "label": "Tibo 已预告",
-    "confidence": "等待公开完成确认",
+    "confidence": "预告可信度：待双来源确认",
     "window": "北京时间 12 月 12 日 12:00 前",
     "reason": "Tibo 于北京时间 12 月 12 日 05:00 发帖，称重置将在美国太平洋标准时间 12 月 11 日晚 8 点前落地，即北京时间 12 月 12 日中午 12:00 前。尚未核实完成或适用套餐；个人额度以 Codex 用量页为准。"
   },
@@ -20,8 +20,8 @@
     "explanation": "自动确认基于本人帖 + 第三方归档双来源；资格与生效范围以个人 Usage 为准。"
   },
   "advice": {
-    "title": "不急的话可以先留着重置卡",
-    "text": "等公开完成确认或 Codex 用量页刷新，再决定是否使用。"
+    "title": "大任务先留着",
+    "text": "看到落地确认后再放开跑被卡住的活，避免刚用完额度就重置。"
   },
   "evidence": [
     {
@@ -380,12 +380,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-11T20:54:04Z",
-    "last_success_at": "2026-12-11T20:54:04Z",
+    "last_attempt_at": "2026-12-12T00:40:52Z",
+    "last_success_at": "2026-12-12T00:40:52Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 2,
+    "new_or_changed": 0,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
