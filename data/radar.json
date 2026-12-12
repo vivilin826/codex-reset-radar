@@ -2,12 +2,17 @@
   "mode": "live",
   "verified_at": "2026-10-31T06:15:00Z",
   "status": {
-    "emoji": "✅",
-    "key": "reset",
-    "title": "已确认发放重置",
-    "description": "双来源自动确认；公开落地时间不等于个人到账时刻。"
+    "emoji": "🎟️",
+    "key": "announced",
+    "title": "Codex 重置预告 · 12 月 12 日 12:00 前",
+    "description": "仅为预告，完成情况和适用套餐尚未确认。"
   },
-  "forecast": {},
+  "forecast": {
+    "label": "Tibo 已预告",
+    "confidence": "等待公开完成确认",
+    "window": "北京时间 12 月 12 日 12:00 前",
+    "reason": "Tibo 于北京时间 12 月 12 日 05:00 发帖，称重置将在美国太平洋标准时间 12 月 11 日晚 8 点前落地，即北京时间 12 月 12 日中午 12:00 前。尚未核实完成或适用套餐；个人额度以 Codex 用量页为准。"
+  },
   "last_reset": {
     "display": "12 月 03 日 15:47",
     "description": "Tibo 已确认完成",
@@ -15,8 +20,8 @@
     "explanation": "自动确认基于本人帖 + 第三方归档双来源；资格与生效范围以个人 Usage 为准。"
   },
   "advice": {
-    "title": "额度已补齐",
-    "text": "优先跑之前被卡住的活；是否到账仍以个人 Usage 实际显示为准。"
+    "title": "不急的话可以先留着重置卡",
+    "text": "等公开完成确认或 Codex 用量页刷新，再决定是否使用。"
   },
   "evidence": [
     {
@@ -45,6 +50,19 @@
     }
   ],
   "events": [
+    {
+      "id": "2131494304573215049",
+      "title": "Codex 重置预告 · 12 月 12 日 12:00 前",
+      "type": "announcement",
+      "type_label": "重置预告",
+      "status": "announced",
+      "status_label": "Tibo 已预告 · 尚待确认",
+      "published_at": "2026-12-11T21:00:18Z",
+      "effective_at": null,
+      "deadline_at": "2026-12-12T04:00:00Z",
+      "summary": "Tibo 于北京时间 12 月 12 日 05:00 发帖，称重置将在美国太平洋标准时间 12 月 11 日晚 8 点前落地，即北京时间 12 月 12 日中午 12:00 前。尚未核实完成或适用套餐；个人额度以 Codex 用量页为准。",
+      "source_url": "https://x.com/thsottiaux/status/2131494304573215049"
+    },
     {
       "id": "2128395632465576043",
       "title": "12 月 3 日全局重置 · Tibo 确认完成",
