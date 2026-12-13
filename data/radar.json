@@ -2,26 +2,21 @@
   "mode": "live",
   "verified_at": "2026-10-31T06:15:00Z",
   "status": {
-    "emoji": "🎟️",
-    "key": "announced",
-    "title": "Codex 重置预告 · 12 月 12 日 12:00 前",
-    "description": "预告尚未双来源落地确认，窗口可能变化。"
+    "emoji": "✅",
+    "key": "reset",
+    "title": "已确认发放重置",
+    "description": "双来源自动确认；公开落地时间不等于个人到账时刻。"
   },
-  "forecast": {
-    "label": "Tibo 已预告",
-    "confidence": "预告可信度：待双来源确认",
-    "window": "北京时间 12 月 12 日 12:00 前",
-    "reason": "Tibo 于北京时间 12 月 12 日 05:00 发帖，称重置将在美国太平洋标准时间 12 月 11 日晚 8 点前落地，即北京时间 12 月 12 日中午 12:00 前。尚未核实完成或适用套餐；个人额度以 Codex 用量页为准。"
-  },
+  "forecast": {},
   "last_reset": {
-    "display": "12 月 03 日 15:47",
+    "display": "12 月 12 日 12:09",
     "description": "Tibo 已确认完成",
     "type": "全局重置",
     "explanation": "自动确认基于本人帖 + 第三方归档双来源；资格与生效范围以个人 Usage 为准。"
   },
   "advice": {
-    "title": "大任务先留着",
-    "text": "看到落地确认后再放开跑被卡住的活，避免刚用完额度就重置。"
+    "title": "额度已补齐",
+    "text": "优先跑之前被卡住的活；是否到账仍以个人 Usage 实际显示为准。"
   },
   "evidence": [
     {
@@ -51,16 +46,28 @@
   ],
   "events": [
     {
+      "id": "2131602423676641488",
+      "title": "12 月 12 日全局重置 · Tibo 确认完成",
+      "type": "global",
+      "type_label": "全局重置",
+      "status": "confirmed",
+      "status_label": "Tibo 已确认完成",
+      "published_at": "2026-12-12T04:09:55Z",
+      "effective_at": null,
+      "summary": "北京时间 12 月 12 日 12:09，Tibo 引用当日预告并确认重置已完成。12:09 是公开确认时间；适用套餐未逐一公布，个人额度以 Codex 用量页为准。",
+      "source_url": "https://x.com/thsottiaux/status/2131602423676641488"
+    },
+    {
       "id": "2131494304573215049",
-      "title": "Codex 重置预告 · 12 月 12 日 12:00 前",
-      "type": "announcement",
-      "type_label": "重置预告",
+      "title": "12 月 12 日全局重置预告 · 12:00 前",
+      "type": "global",
+      "type_label": "全局重置预告",
       "status": "announced",
-      "status_label": "Tibo 已预告 · 尚待确认",
+      "status_label": "Tibo 已预告",
       "published_at": "2026-12-11T21:00:18Z",
       "effective_at": null,
       "deadline_at": "2026-12-12T04:00:00Z",
-      "summary": "Tibo 于北京时间 12 月 12 日 05:00 发帖，称重置将在美国太平洋标准时间 12 月 11 日晚 8 点前落地，即北京时间 12 月 12 日中午 12:00 前。尚未核实完成或适用套餐；个人额度以 Codex 用量页为准。",
+      "summary": "Tibo 于北京时间 12 月 12 日 05:00 发帖，预计当天中午 12:00 前重置。后续完成确认另见同日记录。",
       "source_url": "https://x.com/thsottiaux/status/2131494304573215049"
     },
     {
@@ -380,12 +387,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-12T11:06:55Z",
-    "last_success_at": "2026-12-12T11:06:56Z",
+    "last_attempt_at": "2026-12-13T00:39:28Z",
+    "last_success_at": "2026-12-13T00:39:29Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 17,
+    "new_or_changed": 4,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -6286,6 +6293,62 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "GPT-6.3 Astra\n\n这个模型非常出色。这是第一个各方面都对上了的模型:聪明、高效、好用。原生支持视频与音频理解。属于同类最佳,但按任务/成本来算又出奇地实惠。我等不及让你们都来试试。\n\n而且在付费套餐里的用量是之前 Astra 模型的 3 倍,让你可以整天使用。\n\nhttps://t.co/Zk7BcaFXMw"
+    },
+    "2131669589620891663": {
+      "id": "2131669589620891663",
+      "published_at": "2026-12-12T08:36:49Z",
+      "text": "@synthwavedd Agree. But also GPT-6.3 Astra",
+      "url": "https://x.com/thsottiaux/status/2131669589620891663",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@synthwavedd 同意。不过还有 GPT-6.3 Astra"
+    },
+    "2131634402371518654": {
+      "id": "2131634402371518654",
+      "published_at": "2026-12-12T06:17:00Z",
+      "text": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished\".",
+      "url": "https://x.com/thsottiaux/status/2131634402371518654",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "GPT-6.3 Astra 对基于时间的约束反应很好。\n\n试试告诉它“快,我 2 分钟内就要”或者“这个你可以花 20 分钟,不急,我更希望它打磨得很精致”。"
+    },
+    "2131633993280053410": {
+      "id": "2131633993280053410",
+      "published_at": "2026-12-12T06:15:22Z",
+      "text": "@SimonHoiberg Gentlemen, run your benchmarks.",
+      "url": "https://x.com/thsottiaux/status/2131633993280053410",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@SimonHoiberg 先生们,跑跑你们的基准测试吧。"
+    },
+    "2131631435949961222": {
+      "id": "2131631435949961222",
+      "published_at": "2026-12-12T06:05:12Z",
+      "text": "@alexmichael What's XQC",
+      "url": "https://x.com/thsottiaux/status/2131631435949961222",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@alexmichael XQC 是谁"
     }
   },
   "review_queue": [
@@ -6991,7 +7054,7 @@
     }
   ],
   "stats": {
-    "doneCount": 14,
+    "doneCount": 15,
     "announcedCount": 1,
     "trackingStart": "2026-09-26",
     "note": "次数含人工跟踪历史记录，自动统计已确认/实测事件；非官方口径，以个人 Usage 为准。"
