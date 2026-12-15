@@ -387,12 +387,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-14T07:54:53Z",
-    "last_success_at": "2026-12-14T07:54:55Z",
+    "last_attempt_at": "2026-12-15T05:08:56Z",
+    "last_success_at": "2026-12-15T05:08:57Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 13,
+    "new_or_changed": 5,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -6755,6 +6755,76 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "@StefanoGPT 你好 Stefano。3X 适用的是周限额，Plus 的 5 小时限额保持不变。Pro 套餐没有 5 小时限额。"
+    },
+    "2132383076655477167": {
+      "id": "2132383076655477167",
+      "published_at": "2026-12-14T07:51:57Z",
+      "text": "@follistatindev @xQc @AnthropicAI @claudeai That was Thariq lol",
+      "url": "https://x.com/thsottiaux/status/2132383076655477167",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@follistatindev @xQc @AnthropicAI @claudeai 那是 Thariq 说的哈哈"
+    },
+    "2132375249044042232": {
+      "id": "2132375249044042232",
+      "published_at": "2026-12-14T07:20:51Z",
+      "text": "In a perfect balance of purpose and play, people are doing a lot more science & math, and a lot more creation of animations and video games with GPT-6.3 Astra than with previous models.",
+      "url": "https://x.com/thsottiaux/status/2132375249044042232",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "在目的与玩乐的完美平衡中，人们用 GPT-6.3 Astra 做的科学与数学比用之前的模型多得多，制作的动画和电子游戏也多得多。"
+    },
+    "2132339597275463889": {
+      "id": "2132339597275463889",
+      "published_at": "2026-12-14T04:59:11Z",
+      "text": "Will select randomly from DMs over next hour.",
+      "url": "https://x.com/thsottiaux/status/2132339597275463889",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "接下来一小时会从私信里随机抽取。"
+    },
+    "2132339476580172101": {
+      "id": "2132339476580172101",
+      "published_at": "2026-12-14T04:58:42Z",
+      "text": "Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out.",
+      "url": "https://x.com/thsottiaux/status/2132339476580172101",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "再来一次，这次完全开放私信，因为之前那样对大家不公平。我还有 500 个码要送出。"
+    },
+    "2132338270067716576": {
+      "id": "2132338270067716576",
+      "published_at": "2026-12-14T04:53:55Z",
+      "text": "@thecsguy @willdepue That's literally the prompt",
+      "url": "https://x.com/thsottiaux/status/2132338270067716576",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@thecsguy @willdepue 那真的就是提示词"
     }
   },
   "review_queue": [
