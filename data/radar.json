@@ -387,12 +387,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-16T01:12:34Z",
-    "last_success_at": "2026-12-16T01:12:35Z",
+    "last_attempt_at": "2026-12-16T12:25:57Z",
+    "last_success_at": "2026-12-16T12:25:58Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 15,
+    "new_or_changed": 3,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -7035,6 +7035,48 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "本周,Chat 与 Work 正在合二为一。感谢所有提前试用并反馈的人。接下来我们该简化什么?\n\n这也意味着 GPT-6.3 Astra 即将来到 chat!"
+    },
+    "2133034930909409477": {
+      "id": "2133034930909409477",
+      "published_at": "2026-12-16T03:02:12Z",
+      "text": "@Nonsolay Plot twist would be that top left is also a model",
+      "url": "https://x.com/thsottiaux/status/2133034930909409477",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@Nonsolay 要是左上角那个其实也是个模型,那才是反转"
+    },
+    "2132943667291984182": {
+      "id": "2132943667291984182",
+      "published_at": "2026-12-15T20:59:33Z",
+      "text": "@mert_gulsun Cool setup",
+      "url": "https://x.com/thsottiaux/status/2132943667291984182",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@mert_gulsun 配置很酷"
+    },
+    "2132943121143239029": {
+      "id": "2132943121143239029",
+      "published_at": "2026-12-15T20:57:22Z",
+      "text": "Skydive + GPT-6.3 Astra in persistent mode",
+      "url": "https://x.com/thsottiaux/status/2132943121143239029",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "Skydive + 持久模式下的 GPT-6.3 Astra"
     }
   },
   "review_queue": [
