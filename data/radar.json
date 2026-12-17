@@ -387,12 +387,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-17T02:25:55Z",
-    "last_success_at": "2026-12-17T02:25:55Z",
+    "last_attempt_at": "2026-12-17T09:51:02Z",
+    "last_success_at": "2026-12-17T09:51:03Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 0,
+    "new_or_changed": 1,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -7077,6 +7077,20 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "Skydive + 持久模式下的 GPT-6.3 Astra"
+    },
+    "2133345435494523380": {
+      "id": "2133345435494523380",
+      "published_at": "2026-12-16T23:36:02Z",
+      "text": "@amorriscode Welcome back",
+      "url": "https://x.com/thsottiaux/status/2133345435494523380",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@amorriscode 欢迎回来"
     }
   },
   "review_queue": [
