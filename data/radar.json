@@ -387,12 +387,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-18T00:38:46Z",
-    "last_success_at": "2026-12-18T00:38:47Z",
+    "last_attempt_at": "2026-12-18T06:35:57Z",
+    "last_success_at": "2026-12-18T06:35:58Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 0,
+    "new_or_changed": 2,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -7175,6 +7175,34 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "@simonbs 要不我们把宇宙里所有的输入框都合并到一起吧"
+    },
+    "2133735828254077216": {
+      "id": "2133735828254077216",
+      "published_at": "2026-12-18T01:27:19Z",
+      "text": "So many tokens, such little time",
+      "url": "https://x.com/thsottiaux/status/2133735828254077216",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "这么多 token,时间却这么少"
+    },
+    "2133642033437065443": {
+      "id": "2133642033437065443",
+      "published_at": "2026-12-17T19:14:36Z",
+      "text": "Send this to your admin",
+      "url": "https://x.com/thsottiaux/status/2133642033437065443",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "把这个发给你们的管理员"
     }
   },
   "review_queue": [
