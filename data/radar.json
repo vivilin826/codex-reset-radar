@@ -387,12 +387,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-19T02:11:32Z",
-    "last_success_at": "2026-12-19T02:11:32Z",
+    "last_attempt_at": "2026-12-19T07:55:17Z",
+    "last_success_at": "2026-12-19T07:55:18Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 0,
+    "new_or_changed": 1,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -7203,9 +7203,37 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "把这个发给你们的管理员"
+    },
+    "2134162240869916889": {
+      "id": "2134162240869916889",
+      "published_at": "2026-12-19T05:41:43Z",
+      "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+      "url": "https://x.com/thsottiaux/status/2134162240869916889",
+      "kind_hint": "global",
+      "candidate_state": "announcement_candidate",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "好吧，重置最晚会在美国太平洋标准时间明天下午 4 点（北京时间 12 月 20 日早上 8 点）生效。祝大家 GPT-6.3 Astra 节快乐！"
     }
   },
   "review_queue": [
+    {
+      "id": "2134162240869916889",
+      "published_at": "2026-12-19T05:41:43Z",
+      "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+      "url": "https://x.com/thsottiaux/status/2134162240869916889",
+      "kind_hint": "global",
+      "candidate_state": "announcement_candidate",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "好吧，重置最晚会在美国太平洋标准时间明天下午 4 点（北京时间 12 月 20 日早上 8 点）生效。祝大家 GPT-6.3 Astra 节快乐！"
+    },
     {
       "id": "2131602423676641488",
       "published_at": "2026-12-12T04:09:55Z",
@@ -7889,20 +7917,6 @@
       "original_verification": "third_party_copy",
       "upstream_source": "https://codex-reset.com/",
       "upstream_channel": "feed",
-      "quota_verified": false,
-      "translation": ""
-    },
-    {
-      "id": "2106131810921136451",
-      "published_at": "2026-10-02T21:18:48Z",
-      "text": "Global reset for all paid ChatGPT accounts, promised the evening before after GPT-6.1 Sol’s slow start and confirmed that afternoon: “Reset all propagated. Enjoy.”",
-      "url": "https://x.com/thsottiaux/status/2106131810921136451",
-      "kind_hint": "global",
-      "candidate_state": "confirmation_candidate",
-      "is_reply": false,
-      "original_verification": "third_party_copy",
-      "upstream_source": "https://codex-reset.com/",
-      "upstream_channel": "timeline",
       "quota_verified": false,
       "translation": ""
     }
