@@ -2,10 +2,10 @@
   "mode": "live",
   "verified_at": "2026-10-31T06:15:00Z",
   "status": {
-    "emoji": "✅",
-    "key": "reset",
-    "title": "已确认发放重置",
-    "description": "双来源自动确认；公开落地时间不等于个人到账时刻。"
+    "emoji": "👀",
+    "key": "observed",
+    "title": "12 月 20 日 Codex 重置后续 · 第三方观察",
+    "description": "公开存档显示，Tibo 于北京时间 12 月 20 日 06:21 引用前一日预告，称额度回到 100%。原帖未能直接核实；06:21 为发帖时间，适用套餐和个人额度以用量页为准。"
   },
   "forecast": {},
   "last_reset": {
@@ -15,8 +15,8 @@
     "explanation": "自动确认基于本人帖 + 第三方归档双来源；资格与生效范围以个人 Usage 为准。"
   },
   "advice": {
-    "title": "额度已补齐",
-    "text": "优先跑之前被卡住的活；是否到账仍以个人 Usage 实际显示为准。"
+    "title": "查看个人额度",
+    "text": "存档观察不等于确认发放，额度以 Codex 用量页为准。"
   },
   "evidence": [
     {
@@ -45,6 +45,30 @@
     }
   ],
   "events": [
+    {
+      "id": "2134413765903069224",
+      "title": "12 月 20 日 Codex 重置后续 · 第三方观察",
+      "type": "global",
+      "type_label": "Codex 重置观察",
+      "status": "observed",
+      "status_label": "第三方观察 · 原帖待核",
+      "published_at": "2026-12-19T22:21:11Z",
+      "effective_at": null,
+      "summary": "公开存档显示，Tibo 于北京时间 12 月 20 日 06:21 引用前一日预告，称额度回到 100%。原帖未能直接核实；06:21 为发帖时间，适用套餐和个人额度以用量页为准。",
+      "source_url": "https://tibo.txyxt.dpdns.org/history/2134413765903069224.html"
+    },
+    {
+      "id": "2134162240869916889",
+      "title": "12 月 19 日 Codex 重置预告 · 原预计次日 08:00 前",
+      "type": "global",
+      "type_label": "Codex 重置预告",
+      "status": "announced",
+      "status_label": "历史预告",
+      "published_at": "2026-12-19T05:41:43Z",
+      "effective_at": null,
+      "summary": "北京时间 12 月 19 日 13:41，Tibo 预告在 12 月 20 日 08:00 前重置。这是当时的预计期限，已过；后续消息另见灰色观察。",
+      "source_url": "https://x.com/thsottiaux/status/2134162240869916889"
+    },
     {
       "id": "2131602423676641488",
       "title": "12 月 12 日全局重置 · Tibo 确认完成",
@@ -387,8 +411,8 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-20T06:20:37Z",
-    "last_success_at": "2026-12-20T06:20:38Z",
+    "last_attempt_at": "2026-12-20T13:10:12Z",
+    "last_success_at": "2026-12-20T13:10:12Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
@@ -7235,6 +7259,20 @@
   },
   "review_queue": [
     {
+      "id": "2134413765903069224",
+      "published_at": "2026-12-19T22:21:11Z",
+      "text": "Back to 100%. What will you do this weekend?",
+      "url": "https://tibo.txyxt.dpdns.org/history/2134413765903069224.html",
+      "original_url": "https://x.com/thsottiaux/status/2134413765903069224",
+      "quoted_post_id": "2134162240869916889",
+      "kind_hint": "global",
+      "candidate_state": "context_candidate",
+      "upstream_channel": "archive",
+      "upstream_source": "https://tibo.txyxt.dpdns.org/history/2134413765903069224.html",
+      "original_verification": "archive_only",
+      "quota_verified": false
+    },
+    {
       "id": "2134162240869916889",
       "published_at": "2026-12-19T05:41:43Z",
       "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
@@ -7913,20 +7951,6 @@
       "url": "https://x.com/thsottiaux/status/2106239435461579088",
       "kind_hint": "global",
       "candidate_state": "confirmation_candidate",
-      "is_reply": false,
-      "original_verification": "third_party_copy",
-      "upstream_source": "https://codex-reset.com/",
-      "upstream_channel": "feed",
-      "quota_verified": false,
-      "translation": ""
-    },
-    {
-      "id": "2106233145163141249",
-      "published_at": "2026-10-03T04:01:28Z",
-      "text": "Seeing some reports that the Pro 500 didn’t get the reset as expected earlier. Investigating and will make up for it",
-      "url": "https://x.com/thsottiaux/status/2106233145163141249",
-      "kind_hint": "global",
-      "candidate_state": "announcement_candidate",
       "is_reply": false,
       "original_verification": "third_party_copy",
       "upstream_source": "https://codex-reset.com/",
