@@ -108,3 +108,19 @@ class RetentionTests(unittest.TestCase):
         actual=self.run_update(True);self.assertEqual(actual['pipeline']['state'],'error');self.assertIn('old',actual['source_posts'])
     def test_candidate_never_confirms_reset(self):
         actual=self.run_update();self.assertEqual(actual['pipeline']['state'],'ok');self.assertFalse(actual['review_queue'][0]['quota_verified'])
+
+class ObservationProjectionTests(unittest.TestCase):
+    def test_observation_does_not_replace_last_reset_or_count_as_done(self):
+        from auto_review import project
+        old = {'display': 'previous'}
+        data = {'last_reset': old.copy(), 'forecast': {'window': 'stale'}}
+        events = [
+            {'status': 'confirmed', 'published_at': '2026-12-12T04:09:55Z'},
+            {'status': 'observed', 'published_at': '2026-12-19T22:21:11Z',
+             'title': '第三方观察', 'summary': '未直核原帖', 'type': 'global'},
+        ]
+        project(data, events)
+        self.assertEqual(data['last_reset'], old)
+        self.assertEqual(data['status']['key'], 'observed')
+        self.assertEqual(data['stats']['doneCount'], 1)
+        self.assertEqual(data['forecast'], {})

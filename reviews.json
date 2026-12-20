@@ -87,6 +87,28 @@
         "https://t.me/s/codexresetalerts",
         "https://github.com/PengZoneLab/thsottiaux-Tibo-x-monitor/blob/master/latest.md"
       ]
+    },
+    {
+      "id": "2134162240869916889",
+      "title": "12 月 19 日 Codex 重置预告 · 原预计次日 08:00 前",
+      "type": "global",
+      "type_label": "Codex 重置预告",
+      "status": "announced",
+      "status_label": "历史预告",
+      "effective_at": null,
+      "summary": "北京时间 12 月 19 日 13:41，Tibo 预告在 12 月 20 日 08:00 前重置。这是当时的预计期限，已过；后续消息另见灰色观察。",
+      "source_url": "https://x.com/thsottiaux/status/2134162240869916889"
+    },
+    {
+      "id": "2134413765903069224",
+      "title": "12 月 20 日 Codex 重置后续 · 第三方观察",
+      "type": "global",
+      "type_label": "Codex 重置观察",
+      "status": "observed",
+      "status_label": "第三方观察 · 原帖待核",
+      "effective_at": null,
+      "summary": "公开存档显示，Tibo 于北京时间 12 月 20 日 06:21 引用前一日预告，称额度回到 100%。原帖未能直接核实；06:21 为发帖时间，适用套餐和个人额度以用量页为准。",
+      "source_url": "https://tibo.txyxt.dpdns.org/history/2134413765903069224.html"
     }
   ],
   "_instructions": "New posts go to data/radar.json review_queue; manually verify original link, timing, plans, reset type, then put approved entries here. Add homepage forecast/status only after independently verified. Do not guess actual individual quota times."

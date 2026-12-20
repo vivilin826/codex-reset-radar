@@ -31,7 +31,7 @@ LANDED = re.compile(
 RESET = re.compile(r'\breset|usage limit|banked|propagat', re.I)
 
 PAIR_WINDOW_HOURS = 24
-CONFIRMED_STATUSES = {'confirmed', 'fulfilled', 'observed'}
+CONFIRMED_STATUSES = {'confirmed', 'fulfilled'}
 
 
 def parse(s):
@@ -139,6 +139,10 @@ def project(data, events):
             'title': '额度已补齐',
             'text': '优先跑之前被卡住的活；是否到账仍以个人 Usage 实际显示为准。',
         }
+    elif latest and latest.get('status') == 'observed':
+        data['status'] = {'emoji': '👀', 'key': 'observed', 'title': latest['title'], 'description': latest['summary']}
+        data['forecast'] = {}
+        data['advice'] = {'title': '查看个人额度', 'text': '存档观察不等于确认发放，额度以 Codex 用量页为准。'}
     elif latest and latest.get('status') in ('announced',):
         old_fc = data.get('forecast') or {}
         data['status'] = {

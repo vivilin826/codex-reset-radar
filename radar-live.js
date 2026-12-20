@@ -232,7 +232,7 @@ function update(data){
     step.classList.toggle('active', i <= stage);
     if(i === stage) step.setAttribute('aria-current','step'); else step.removeAttribute('aria-current');
   });
-  $('stageNote').textContent = ['等待下一条明确预告。',expired?'已过预计窗口，仍在等公开确认。':'已看到公开预告，正在等后续确认。','已收录公开确认，个人额度可在用量页查看。'][stage];
+  $('stageNote').textContent = latest?.status === 'observed' ? '已收录第三方观察，尚未作为公开确认。' : ['等待下一条明确预告。',expired?'已过预计窗口，仍在等公开确认。':'已看到公开预告，正在等后续确认。','已收录公开确认，个人额度可在用量页查看。'][stage];
   $('total').textContent = events.length+' 条';
   const confirmations=events.filter(e=>e.status==='confirmed').map(e=>Date.parse(e.published_at));
   const gaps=confirmations.slice(1).map((time,index)=>(confirmations[index]-time)/dayMs);
