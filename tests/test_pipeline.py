@@ -124,3 +124,64 @@ class ObservationProjectionTests(unittest.TestCase):
         self.assertEqual(data['status']['key'], 'observed')
         self.assertEqual(data['stats']['doneCount'], 1)
         self.assertEqual(data['forecast'], {})
+
+class ArchiveObservationReviewTests(unittest.TestCase):
+    def test_refresh_archive_observation_keeps_review_and_feed_safe(self):
+        import json, shutil, subprocess, tempfile
+        root = pathlib.Path(__file__).resolve().parents[1]
+        with tempfile.TemporaryDirectory() as directory:
+            work = pathlib.Path(directory)
+            shutil.copytree(root / 'scripts', work / 'scripts', ignore=shutil.ignore_patterns('__pycache__'))
+            (work / 'data').mkdir()
+            cache = work / 'data' / 'radar.json'
+            pid = '2134413765903069224'
+            archive = f'https://tibo.txyxt.dpdns.org/history/{pid}.html'
+            canonical = f'https://x.com/thsottiaux/status/{pid}'
+            old_post = {'id': pid, 'published_at': '2026-12-19T22:21:11Z',
+                        'url': archive, 'upstream_channel': 'archive',
+                        'text': 'Back to 100%. What will you do this weekend?'}
+            approval = {'id': pid, 'title': '第三方观察', 'summary': '原帖待核',
+                        'type': 'global', 'type_label': '观察', 'status': 'observed',
+                        'status_label': '第三方观察', 'effective_at': None,
+                        'source_url': archive}
+            previous = {'id': '2131602423676641488', 'title': 'Previous',
+                        'published_at': '2026-12-12T04:09:55Z',
+                        'status': 'confirmed', 'summary': 'Confirmed',
+                        'source_url': 'https://x.com/thsottiaux/status/2131602423676641488'}
+            before = {'source_posts': {pid: old_post}, 'events': [dict(approval, published_at=old_post['published_at']), previous],
+                      'last_reset': {'display': '12 月 12 日 12:09'},
+                      'stats': {'doneCount': 1}}
+            cache.write_text(json.dumps(before))
+            (work / 'reviews.json').write_text(json.dumps({'approved': [approval]}))
+            fixture = work / 'fixture.json'
+            fixture.write_text(json.dumps([{
+                'id': pid, 'published_at': old_post['published_at'],
+                'text': old_post['text'], 'url': canonical
+            }]))
+            def run(script, *args, check=True):
+                return subprocess.run([sys.executable, str(work / 'scripts' / script), *args],
+                                      cwd=work, check=check, capture_output=True, text=True)
+            run('update.py', '--fixture', str(fixture))
+            refreshed = json.loads(cache.read_text())
+            self.assertEqual(refreshed['source_posts'][pid]['url'], canonical)
+            run('auto_review.py')
+            run('review.py')
+            run('build_feed.py')
+            actual = json.loads(cache.read_text())
+            event = next(e for e in actual['events'] if e['id'] == pid)
+            self.assertEqual(event['status'], 'observed')
+            self.assertEqual(event['source_url'], archive)
+            self.assertIsNone(event['effective_at'])
+            self.assertEqual(actual['last_reset'], before['last_reset'])
+            self.assertEqual(actual['stats']['doneCount'], before['stats']['doneCount'])
+            self.assertNotIn(pid, (work / 'feed.xml').read_text())
+
+            # A mismatch is still a hard failure for an incorrect post or host.
+            for wrong in ('https://x.com/thsottiaux/status/2134413765903069225',
+                          f'https://example.com/history/{pid}.html'):
+                invalid = json.loads(cache.read_text())
+                invalid['source_posts'][pid]['url'] = wrong
+                cache.write_text(json.dumps(invalid))
+                failure = run('review.py', check=False)
+                self.assertNotEqual(failure.returncode, 0)
+                self.assertIn('source link mismatch: '+pid, failure.stderr)
