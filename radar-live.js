@@ -4,6 +4,7 @@ const bjDay = new Intl.DateTimeFormat('sv-SE', {timeZone:'Asia/Shanghai', year:'
 const bjTime = new Intl.DateTimeFormat('zh-CN', {timeZone:'Asia/Shanghai', year:'numeric', month:'2-digit', day:'2-digit', hour:'2-digit', minute:'2-digit', hour12:false});
 const today = bjDay.format(new Date());
 let weekOffset = 0, selected = '', kind = 'all', limit = 5, events = [], busy = false;
+let geminiSnapshot, geminiEditorial, geminiReading = false, geminiReadFailed = false;
 const key = e => e.id + ':' + e.status;
 function node(tag, value) {
   const element = document.createElement(tag);
@@ -267,9 +268,16 @@ async function refresh(){
   try{
     const response=await fetch('data/radar.json',{cache:'no-store'});
     if(!response.ok)throw Error();
-    update(await response.json());
+    const data=await response.json();
+    geminiSnapshot=data.gemini||{};
+    geminiReadFailed=false;
+    showGeminiCheck();
+    if (location.hash === '#gemini') renderGeminiPosts();
+    update(data);
   }catch{
     $('pageRead').textContent='本页读取失败，将自动重试。';
+    geminiReadFailed=true;
+    showGeminiCheck();
     if(!baseline){$('fresh').textContent='暂时无法获取云端检查记录。';$('headline').textContent='数据暂时无法读取';}
   }
   finally{busy=false}
@@ -280,15 +288,112 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()}
 
 
 
+function showGeminiCheck() {
+  const pipeline = geminiSnapshot?.pipeline;
+  const checked = pipeline?.last_attempt_at;
+  let message = '等待首次云端检查';
+  if (checked && Number.isFinite(Date.parse(checked))) {
+    message = `最近检查 ${bjTime.format(new Date(checked))} 北京时间`;
+    if (pipeline.state === 'degraded') message += ' · 部分原帖暂无法复核';
+    if (pipeline.state === 'error') message += ' · 采集延迟，已保留历史公告';
+  } else if (!geminiSnapshot) {
+    message = '正在读取最近检查时间…';
+  }
+  if (geminiReadFailed) message = checked ? `${message} · 本页读取暂时失败` : '检查记录暂时无法读取';
+  $('geminiCheck').textContent = message;
+}
+
+function geminiCard(post) {
+  const card = node('article', '');
+  card.className = 'gemini-post';
+  const header = node('div', '');
+  header.className = 'gemini-post-header';
+  if (post.theme === 'holiday') {
+    card.classList.add('gemini-holiday');
+    const illustration = node('span', '');
+    illustration.className = 'gemini-hat';
+    illustration.setAttribute('aria-hidden', 'true');
+    illustration.append(node('i', ''));
+    header.append(illustration);
+  }
+  const meta = node('div', '');
+  meta.append(node('strong', post.author_name || `@${post.author}`));
+  const time = node('time', `${bjTime.format(new Date(post.published_at))} · 北京时间`);
+  time.dateTime = post.published_at;
+  meta.append(time);
+  const badge = node('span', post.status === 'rolling' ? '正在发放' : '官方公告');
+  badge.className = 'gemini-status';
+  header.append(meta, badge);
+  card.append(header, node('h2', post.title), node('p', post.summary));
+  if (post.tip) {
+    const tip = node('p', post.tip);
+    tip.className = 'gemini-tip';
+    card.append(tip);
+  }
+  if (post.excerpt) {
+    const excerpt = node('blockquote', post.excerpt);
+    excerpt.lang = 'en';
+    card.append(excerpt);
+  }
+  const links = node('div', '');
+  links.className = 'gemini-post-links';
+  const original = node('a', '查看 X 原帖 ↗');
+  source(original, post.source_url);
+  links.append(original);
+  if (post.followup_url) {
+    const followup = node('a', 'Antigravity 官方跟进 ↗');
+    source(followup, post.followup_url);
+    links.append(followup);
+  }
+  card.append(links);
+  return card;
+}
+
+function renderGeminiPosts() {
+  if (!geminiEditorial) return;
+  const posts = new Map();
+  for (const post of [...(geminiSnapshot?.posts || []), ...geminiEditorial]) posts.set(post.id, post);
+  const ordered = [...posts.values()].sort((left, right) => Date.parse(right.published_at) - Date.parse(left.published_at));
+  const version = JSON.stringify(ordered);
+  const feed = $('geminiPosts');
+  if (feed.dataset.version === version) return;
+  feed.dataset.version = version;
+  feed.replaceChildren(...ordered.slice(0, 5).map(geminiCard));
+  $('geminiOlder').replaceChildren(...ordered.slice(5).map(geminiCard));
+  $('geminiArchive').hidden = ordered.length <= 5;
+}
+
+async function loadGeminiEditorial() {
+  if (geminiReading || geminiEditorial) return;
+  geminiReading = true;
+  const feed = $('geminiPosts');
+  feed.textContent = '正在读取重置公告…';
+  try {
+    const response = await fetch('data/gemini.json', {cache: 'no-store'});
+    if (!response.ok) throw Error();
+    const posts = await response.json();
+    if (!Array.isArray(posts)) throw Error();
+    geminiEditorial = posts;
+    renderGeminiPosts();
+  } catch {
+    const retry = node('button', '重试读取公告');
+    retry.addEventListener('click', loadGeminiEditorial, {once: true});
+    feed.replaceChildren(node('p', '历史公告暂时无法读取。'), retry);
+  } finally {
+    geminiReading = false;
+  }
+}
+
 function renderProduct() {
-  const showClaude = location.hash === '#claude';
-  $('codexView').hidden = showClaude;
-  $('codexNav').hidden = showClaude;
-  $('claudeView').hidden = !showClaude;
-  $('codexViewLink').removeAttribute('aria-current');
-  $('claudeViewLink').removeAttribute('aria-current');
-  $(showClaude ? 'claudeViewLink' : 'codexViewLink').setAttribute('aria-current', 'page');
-  if (showClaude) {
+  const product = location.hash === '#gemini' ? 'gemini' : location.hash === '#claude' ? 'claude' : 'codex';
+  for (const name of ['codex', 'claude', 'gemini']) {
+    $(name + 'View').hidden = product !== name;
+    $(name + 'ViewLink').removeAttribute('aria-current');
+  }
+  $(product + 'ViewLink').setAttribute('aria-current', 'page');
+  $('codexNav').hidden = product !== 'codex';
+  if (product === 'gemini') loadGeminiEditorial();
+  if (product === 'claude') {
     for (const deadline of document.querySelectorAll('[data-deadline]')) {
       const badge = deadline.closest('.claude-record').querySelector('[data-deadline-status]');
       badge.textContent = Date.now() > Date.parse(deadline.dateTime) ? '已截止' : '限时使用';
@@ -297,7 +402,7 @@ function renderProduct() {
 }
 window.addEventListener('hashchange', () => {
   renderProduct();
-  if (location.hash === '#codex' || location.hash === '#claude') {
+  if (['#codex', '#claude', '#gemini'].includes(location.hash)) {
     window.scrollTo(0, 0);
   } else {
     document.getElementById(location.hash.slice(1))?.scrollIntoView();

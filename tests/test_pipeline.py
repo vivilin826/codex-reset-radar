@@ -98,7 +98,13 @@ class RetentionTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             path=pathlib.Path(directory)/'radar.json';path.write_text(json.dumps(seed))
             post={'id':'2116405414921384099','url':'https://x.com/thsottiaux/status/2116405414921384099','published_at':'2026-10-31T05:42:26Z','text':'Reset all propagated. Enjoy!'}
-            with patch.object(update,'DATA',path),patch.object(sys,'argv',['update.py']),patch.object(update,'collect',side_effect=RuntimeError('offline')) if failure else patch.object(update,'collect',return_value=[post]):
+            collect = patch.object(update, 'collect', side_effect=RuntimeError('offline')) if failure else patch.object(update, 'collect', return_value=[post])
+            with (
+                patch.object(update, 'DATA', path),
+                patch.object(sys, 'argv', ['update.py']),
+                patch.object(update, 'get_json', return_value={'data': [{'kind': 'policy'}]}),
+                collect,
+            ):
                 update.main()
             actual=json.loads(path.read_text())
         for key in ('events','predictions','forecast','status','verified_at'):

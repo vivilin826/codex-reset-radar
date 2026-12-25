@@ -67,6 +67,9 @@ def sane(post):
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--fixture');args=ap.parse_args()
     data=json.loads(DATA.read_text())
+    if not args.fixture:
+        from update_gemini import refresh_gemini
+        refresh_gemini(data, get_json, now())
     p=data.setdefault('pipeline',{})
     p['last_attempt_at']=now();p['provider']='codexreset-news.com public API (third-party archive)'
     try:

@@ -2,9 +2,9 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#e9dac0"><title>AI 重置雷达 · Codex / Claude Code</title>
+<meta name="theme-color" content="#e9dac0"><title>AI 重置雷达 · Codex / Claude Code / Gemini</title>
 <link rel="alternate" type="application/rss+xml" href="feed.xml" title="Codex 重置雷达">
-<link rel="stylesheet" href="radar.css?v=calendar-fill3"><script defer src="radar-live.js?v=calendar-fill3"></script>
+<link rel="stylesheet" href="radar.css?v=gemini1"><script defer src="radar-live.js?v=gemini1"></script>
 </head>
 <body>
 <header><div class="bar"><a class="brand" href="#today"><i aria-hidden="true">◉</i> AI 重置雷达</a><nav id="codexNav" aria-label="Codex 页面导航"><a href="#reviews">预测核对</a><a href="#history">翻看历史 ↓</a></nav></div></header>
@@ -12,6 +12,7 @@
 <nav class="product-nav" aria-label="切换 AI 重置雷达">
  <a id="codexViewLink" href="#codex" aria-current="page">Codex</a>
  <a id="claudeViewLink" href="#claude">Claude Code</a>
+ <a id="geminiViewLink" href="#gemini">Gemini</a>
 </nav>
 <div id="codexView">
 <section id="today">
@@ -122,6 +123,22 @@
   <a href="https://support.claude.com/en/articles/17007452-what-is-a-limit-reset" target="_blank" rel="noopener noreferrer">查看免费重置规则 ↗</a>
  </section>
  <footer>Claude Code 版面收录人工核对的官方公告。个人资格、余额与到期时间请查看 Claude 用量页。</footer>
+</section>
+<section id="geminiView" aria-labelledby="geminiTitle" hidden>
+ <div class="edition-intro gemini-intro">
+  <h1 id="geminiTitle">Gemini <span>重置动态</span></h1>
+  <p>这里记录 Google Antigravity 内的 Gemini 额度重置公告。</p>
+ </div>
+ <div class="gemini-toolbar">
+  <div class="check-times">
+   <p id="geminiCheck" role="status">正在读取最近检查时间…</p>
+   <p>关注 Antigravity 团队在 X 的公告，发帖时间均为北京时间。</p>
+  </div>
+  <a class="quota-button" href="https://antigravity.google/docs/plans/#check-your-usage-and-quota" target="_blank" rel="noopener noreferrer">查看用量路径 ↗</a>
+ </div>
+ <div id="geminiPosts" aria-label="Gemini 重置公告"></div>
+ <details id="geminiArchive" class="gemini-archive" hidden><summary>查看更早的重置公告</summary><div id="geminiOlder"></div></details>
+ <footer>Antigravity 桌面端 → 设置 → 用量，可查看个人剩余额度和下次刷新时间。</footer>
 </section>
 </main><dialog id="mailDialog" aria-labelledby="mailTitle">
  <form method="dialog"><button aria-label="关闭">×</button></form>
