@@ -411,12 +411,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-25T03:07:41Z",
-    "last_success_at": "2026-12-25T03:07:42Z",
+    "last_attempt_at": "2026-12-25T05:28:39Z",
+    "last_success_at": "2026-12-25T05:28:40Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 0,
+    "new_or_changed": 2,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -7563,6 +7563,34 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "@The_Alex Alex,我们还有其他用户"
+    },
+    "2136217819234935272": {
+      "id": "2136217819234935272",
+      "published_at": "2026-12-24T21:49:51Z",
+      "text": "@Lumixlvow @niodev_ Yes",
+      "url": "https://x.com/thsottiaux/status/2136217819234935272",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@Lumixlvow @niodev_ 是的"
+    },
+    "2135265881873690766": {
+      "id": "2135265881873690766",
+      "published_at": "2026-12-22T06:47:12Z",
+      "text": "Agree 6.3 Astra did a good job here, but there is a big difference that I want to highlight. It is *much* easier to recreate than to do something from scratch.\n\nThe first example is generated entirely from nothing, just through the imagination of GPT-Ada. The second one is a reproduction, a bit like decalcomania. It is much easier, yet it still looks worse.",
+      "url": "https://x.com/thsottiaux/status/2135265881873690766",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "同意，6.3 Astra 在这里做得不错，但有一个很大的区别我想强调：复刻比从零开始创作*容易得多*。\n\n第一个例子完全凭空生成，只靠 GPT-Ada 的想象。第二个是复刻，有点像对印。它容易得多，但看起来还是更差。"
     }
   },
   "review_queue": [
@@ -8272,5 +8300,14 @@
     "announcedCount": 1,
     "trackingStart": "2026-09-26",
     "note": "次数含人工跟踪历史记录，自动统计已确认/实测事件；非官方口径，以个人 Usage 为准。"
+  },
+  "gemini": {
+    "posts": [],
+    "pipeline": {
+      "last_attempt_at": "2026-12-25T05:28:39Z",
+      "state": "ok",
+      "last_success_at": "2026-12-25T05:28:39Z"
+    },
+    "reviewed_ids": []
   }
 }
