@@ -411,12 +411,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-26T03:00:31Z",
-    "last_success_at": "2026-12-26T03:00:32Z",
+    "last_attempt_at": "2026-12-26T09:59:30Z",
+    "last_success_at": "2026-12-26T09:59:31Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 0,
+    "new_or_changed": 6,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -7591,9 +7591,121 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "同意，6.3 Astra 在这里做得不错，但有一个很大的区别我想强调：复刻比从零开始创作*容易得多*。\n\n第一个例子完全凭空生成，只靠 GPT-Ada 的想象。第二个是复刻，有点像对印。它容易得多，但看起来还是更差。"
+    },
+    "2136607024532292070": {
+      "id": "2136607024532292070",
+      "published_at": "2026-12-25T23:36:25Z",
+      "text": "@KinderDev I think someone must be paying him",
+      "url": "https://x.com/thsottiaux/status/2136607024532292070",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@KinderDev 我觉得肯定有人在付他钱。"
+    },
+    "2136595292728484104": {
+      "id": "2136595292728484104",
+      "published_at": "2026-12-25T22:49:48Z",
+      "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+      "url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "kind_hint": "global",
+      "candidate_state": "announcement_candidate",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "第一轮重置已在大部分账户生效。第二轮预计最晚于美国太平洋标准时间明天下午 4 点（北京时间 12 月 27 日早上 8 点）生效。祝大家假期愉快！"
+    },
+    "2136554661037646150": {
+      "id": "2136554661037646150",
+      "published_at": "2026-12-25T20:08:21Z",
+      "text": "@ajambrosino @BubbleBrain or so you say",
+      "url": "https://x.com/thsottiaux/status/2136554661037646150",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@ajambrosino @BubbleBrain 你是这么说的"
+    },
+    "2136547424890200433": {
+      "id": "2136547424890200433",
+      "published_at": "2026-12-25T19:39:35Z",
+      "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+      "url": "https://x.com/thsottiaux/status/2136547424890200433",
+      "kind_hint": "global",
+      "candidate_state": "context_candidate",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "今天美国太平洋标准时间下午 1 点前（北京时间 12 月 26 日早上 5 点前）会重置额度。祝大家度过美好的一天！"
+    },
+    "2136546872844271733": {
+      "id": "2136546872844271733",
+      "published_at": "2026-12-25T19:37:24Z",
+      "text": "What would you like under your Christmas tree this year?",
+      "url": "https://x.com/thsottiaux/status/2136546872844271733",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "今年你想在圣诞树下收到什么礼物？"
+    },
+    "2136546208084885541": {
+      "id": "2136546208084885541",
+      "published_at": "2026-12-25T19:34:45Z",
+      "text": "Merry Christmas",
+      "url": "https://x.com/thsottiaux/status/2136546208084885541",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "圣诞快乐！"
     }
   },
   "review_queue": [
+    {
+      "id": "2136595292728484104",
+      "published_at": "2026-12-25T22:49:48Z",
+      "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+      "url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "kind_hint": "global",
+      "candidate_state": "announcement_candidate",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "第一轮重置已在大部分账户生效。第二轮预计最晚于美国太平洋标准时间明天下午 4 点（北京时间 12 月 27 日早上 8 点）生效。祝大家假期愉快！"
+    },
+    {
+      "id": "2136547424890200433",
+      "published_at": "2026-12-25T19:39:35Z",
+      "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+      "url": "https://x.com/thsottiaux/status/2136547424890200433",
+      "kind_hint": "global",
+      "candidate_state": "context_candidate",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "今天美国太平洋标准时间下午 1 点前（北京时间 12 月 26 日早上 5 点前）会重置额度。祝大家度过美好的一天！"
+    },
     {
       "id": "2135894450614550969",
       "published_at": "2026-12-24T00:24:54Z",
@@ -8265,34 +8377,6 @@
       "upstream_channel": "feed",
       "quota_verified": false,
       "translation": ""
-    },
-    {
-      "id": "2106845241357824205",
-      "published_at": "2026-10-04T20:33:43Z",
-      "text": "Over the next 28 days, each day we’ll either ship one thing that is a clear improvement and relevant for most codex/work users or ship a full reset. Let the improvements begin. https://t.co/0oFXZ7LY5T",
-      "url": "https://x.com/thsottiaux/status/2106845241357824205",
-      "kind_hint": "global",
-      "candidate_state": "announcement_candidate",
-      "is_reply": false,
-      "original_verification": "third_party_copy",
-      "upstream_source": "https://codex-reset.com/",
-      "upstream_channel": "feed",
-      "quota_verified": false,
-      "translation": ""
-    },
-    {
-      "id": "2106239435461579088",
-      "published_at": "2026-10-03T04:26:28Z",
-      "text": "All fixed. Surprising number of Pro 500 users on here. https://t.co/fNbajjszn6",
-      "url": "https://x.com/thsottiaux/status/2106239435461579088",
-      "kind_hint": "global",
-      "candidate_state": "confirmation_candidate",
-      "is_reply": false,
-      "original_verification": "third_party_copy",
-      "upstream_source": "https://codex-reset.com/",
-      "upstream_channel": "feed",
-      "quota_verified": false,
-      "translation": ""
     }
   ],
   "stats": {
@@ -8304,9 +8388,9 @@
   "gemini": {
     "posts": [],
     "pipeline": {
-      "last_attempt_at": "2026-12-26T03:00:31Z",
+      "last_attempt_at": "2026-12-26T09:59:30Z",
       "state": "ok",
-      "last_success_at": "2026-12-26T03:00:31Z"
+      "last_success_at": "2026-12-26T09:59:30Z"
     },
     "reviewed_ids": []
   }
