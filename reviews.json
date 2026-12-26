@@ -109,6 +109,37 @@
       "effective_at": null,
       "summary": "公开存档显示，Tibo 于北京时间 12 月 20 日 06:21 引用前一日预告，称额度回到 100%。原帖未能直接核实；06:21 为发帖时间，适用套餐和个人额度以用量页为准。",
       "source_url": "https://tibo.txyxt.dpdns.org/history/2134413765903069224.html"
+    },
+    {
+      "id": "2136547424890200433",
+      "title": "12 月 26 日圣诞重置首轮预告 · 原预计 05:00 前",
+      "type": "global",
+      "type_label": "Codex 重置预告",
+      "status": "announced",
+      "status_label": "历史预告",
+      "effective_at": null,
+      "summary": "北京时间 12 月 26 日 03:39，Tibo 预告首轮在当地 13:00 PST 前生效，即北京时间当天 05:00 前。预计窗口已过；随后他称大部分已推送，尚未确认全部完成。",
+      "source_url": "https://x.com/thsottiaux/status/2136547424890200433",
+      "verification_sources": [
+        "https://nextreset.org/tibo-updates/",
+        "https://www.codexreset-news.com/tibo?lang=en"
+      ]
+    },
+    {
+      "id": "2136595292728484104",
+      "title": "圣诞第二轮 Codex 重置预告 · 12 月 27 日 08:00 前",
+      "type": "global",
+      "type_label": "Codex 重置预告",
+      "status": "announced",
+      "status_label": "Tibo 已预告 · 待确认",
+      "effective_at": null,
+      "deadline_at": "2026-12-27T00:00:00Z",
+      "summary": "北京时间 12 月 26 日 06:49，Tibo 表示首轮重置大部分已推送，第二轮预计在 12 月 26 日 16:00 PST（北京时间 12 月 27 日 08:00）前生效。两份公开存档一致；尚无全部完成、重置卡发放或适用套餐确认，个人额度以 Codex Usage 为准。",
+      "source_url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "verification_sources": [
+        "https://nextreset.org/tibo-updates/",
+        "https://www.codexreset-news.com/tibo?lang=en"
+      ]
     }
   ],
   "_instructions": "New posts go to data/radar.json review_queue; manually verify original link, timing, plans, reset type, then put approved entries here. Add homepage forecast/status only after independently verified. Do not guess actual individual quota times."
