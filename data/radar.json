@@ -441,12 +441,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-26T12:47:32Z",
-    "last_success_at": "2026-12-26T12:47:33Z",
+    "last_attempt_at": "2026-12-26T16:25:49Z",
+    "last_success_at": "2026-12-26T16:25:49Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 0,
+    "new_or_changed": 4,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -7705,9 +7705,79 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "圣诞快乐！"
+    },
+    "2136714611739308541": {
+      "id": "2136714611739308541",
+      "published_at": "2026-12-26T06:43:56Z",
+      "text": "@zhoushuijie @kimmonismus Watch me",
+      "url": "https://x.com/thsottiaux/status/2136714611739308541",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@zhoushuijie @kimmonismus 看我的吧"
+    },
+    "2136713824992731588": {
+      "id": "2136713824992731588",
+      "published_at": "2026-12-26T06:40:48Z",
+      "text": "@kimmonismus How about I reset every single day for a few days. Also, merry Christmas Chubby.",
+      "url": "https://x.com/thsottiaux/status/2136713824992731588",
+      "kind_hint": "global",
+      "candidate_state": "context_candidate",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@kimmonismus 要不我连着几天、每天都重置一次。另外,圣诞快乐,Chubby。"
+    },
+    "2136700672422650068": {
+      "id": "2136700672422650068",
+      "published_at": "2026-12-26T05:48:32Z",
+      "text": "Got swarmed",
+      "url": "https://x.com/thsottiaux/status/2136700672422650068",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "被 swarm 围住了"
+    },
+    "2136700390423064813": {
+      "id": "2136700390423064813",
+      "published_at": "2026-12-26T05:47:25Z",
+      "text": "Megacooked a christmas dinner",
+      "url": "https://x.com/thsottiaux/status/2136700390423064813",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "超级用心地做了一顿圣诞晚餐"
     }
   },
   "review_queue": [
+    {
+      "id": "2136713824992731588",
+      "published_at": "2026-12-26T06:40:48Z",
+      "text": "@kimmonismus How about I reset every single day for a few days. Also, merry Christmas Chubby.",
+      "url": "https://x.com/thsottiaux/status/2136713824992731588",
+      "kind_hint": "global",
+      "candidate_state": "context_candidate",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@kimmonismus 要不我连着几天、每天都重置一次。另外,圣诞快乐,Chubby。"
+    },
     {
       "id": "2136595292728484104",
       "published_at": "2026-12-25T22:49:48Z",
@@ -8393,20 +8463,6 @@
       "upstream_channel": "feed",
       "quota_verified": false,
       "translation": ""
-    },
-    {
-      "id": "2107577536779870210",
-      "published_at": "2026-10-06T21:03:36Z",
-      "text": "I do like giving resets",
-      "url": "https://x.com/thsottiaux/status/2107577536779870210",
-      "kind_hint": "global",
-      "candidate_state": "context_candidate",
-      "is_reply": true,
-      "original_verification": "third_party_copy",
-      "upstream_source": "https://codex-reset.com/",
-      "upstream_channel": "feed",
-      "quota_verified": false,
-      "translation": ""
     }
   ],
   "stats": {
@@ -8418,9 +8474,9 @@
   "gemini": {
     "posts": [],
     "pipeline": {
-      "last_attempt_at": "2026-12-26T12:47:32Z",
+      "last_attempt_at": "2026-12-26T16:25:48Z",
       "state": "ok",
-      "last_success_at": "2026-12-26T12:47:32Z"
+      "last_success_at": "2026-12-26T16:25:48Z"
     },
     "reviewed_ids": []
   }
