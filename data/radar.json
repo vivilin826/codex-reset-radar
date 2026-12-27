@@ -441,12 +441,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-27T00:49:25Z",
-    "last_success_at": "2026-12-27T00:49:26Z",
+    "last_attempt_at": "2026-12-27T07:15:35Z",
+    "last_success_at": "2026-12-27T07:15:37Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 0,
+    "new_or_changed": 10,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -7761,9 +7761,163 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "超级用心地做了一顿圣诞晚餐"
+    },
+    "2136996318010884315": {
+      "id": "2136996318010884315",
+      "published_at": "2026-12-27T01:23:20Z",
+      "text": "@AIDispatchLab Better be on top of your token game with a name like that",
+      "url": "https://x.com/thsottiaux/status/2136996318010884315",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@AIDispatchLab 起了这么个名字，你可得是个用 token 的高手。"
+    },
+    "2136995950824673692": {
+      "id": "2136995950824673692",
+      "published_at": "2026-12-27T01:21:52Z",
+      "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
+      "url": "https://x.com/thsottiaux/status/2136995950824673692",
+      "kind_hint": "global",
+      "candidate_state": "announcement_candidate",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "Plus 的额度重置一度卡住了，现在已经完成。为了庆祝假期，明天还会再重置一次，最晚于美国太平洋标准时间下午 4 点（北京时间 12 月 28 日早上 8 点）生效。"
+    },
+    "2136995636528726368": {
+      "id": "2136995636528726368",
+      "published_at": "2026-12-27T01:20:37Z",
+      "text": "@ItzChickenYall Was stuck, got through",
+      "url": "https://x.com/thsottiaux/status/2136995636528726368",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@ItzChickenYall 之前卡住了，现在已经处理好了。"
+    },
+    "2136995622184190262": {
+      "id": "2136995622184190262",
+      "published_at": "2026-12-27T01:20:34Z",
+      "text": "@SuperformerIbby @dawidziemba4 Was stuck, got through",
+      "url": "https://x.com/thsottiaux/status/2136995622184190262",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@SuperformerIbby @dawidziemba4 之前卡住了，现在已经处理好了。"
+    },
+    "2136995607223169235": {
+      "id": "2136995607223169235",
+      "published_at": "2026-12-27T01:20:30Z",
+      "text": "@whynot_actnow Was stuck, got through",
+      "url": "https://x.com/thsottiaux/status/2136995607223169235",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@whynot_actnow 之前卡住了，现在已经处理好了。"
+    },
+    "2136995593327456383": {
+      "id": "2136995593327456383",
+      "published_at": "2026-12-27T01:20:27Z",
+      "text": "@YvonneL_YL Was stuck, got through",
+      "url": "https://x.com/thsottiaux/status/2136995593327456383",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@YvonneL_YL 之前卡住了，现在已经处理好了。"
+    },
+    "2136951193494839677": {
+      "id": "2136951193494839677",
+      "published_at": "2026-12-26T22:24:01Z",
+      "text": "@javpixel_art You have 10 mins",
+      "url": "https://x.com/thsottiaux/status/2136951193494839677",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@javpixel_art 你还有 10 分钟。"
+    },
+    "2136950577896870018": {
+      "id": "2136950577896870018",
+      "published_at": "2026-12-26T22:21:35Z",
+      "text": "Give it 15 mins, should be all set",
+      "url": "https://x.com/thsottiaux/status/2136950577896870018",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "再等 15 分钟，应该就都好了。"
+    },
+    "2136950463580999714": {
+      "id": "2136950463580999714",
+      "published_at": "2026-12-26T22:21:07Z",
+      "text": "It is time",
+      "url": "https://x.com/thsottiaux/status/2136950463580999714",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "时间到了。"
+    },
+    "2136896907243102428": {
+      "id": "2136896907243102428",
+      "published_at": "2026-12-26T18:48:18Z",
+      "text": "@Aly12138 My job is to find the needles in the haystack",
+      "url": "https://x.com/thsottiaux/status/2136896907243102428",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@Aly12138 我的工作就是大海捞针。"
     }
   },
   "review_queue": [
+    {
+      "id": "2136995950824673692",
+      "published_at": "2026-12-27T01:21:52Z",
+      "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
+      "url": "https://x.com/thsottiaux/status/2136995950824673692",
+      "kind_hint": "global",
+      "candidate_state": "announcement_candidate",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "Plus 的额度重置一度卡住了，现在已经完成。为了庆祝假期，明天还会再重置一次，最晚于美国太平洋标准时间下午 4 点（北京时间 12 月 28 日早上 8 点）生效。"
+    },
     {
       "id": "2136713824992731588",
       "published_at": "2026-12-26T06:40:48Z",
@@ -8449,20 +8603,6 @@
       "upstream_channel": "timeline",
       "quota_verified": false,
       "translation": ""
-    },
-    {
-      "id": "2107578625419866469",
-      "published_at": "2026-10-06T21:07:55Z",
-      "text": "Four updates or a reset. Or both. How was day 2. https://t.co/s8HNYAaVjH",
-      "url": "https://x.com/thsottiaux/status/2107578625419866469",
-      "kind_hint": "global",
-      "candidate_state": "context_candidate",
-      "is_reply": false,
-      "original_verification": "third_party_copy",
-      "upstream_source": "https://codex-reset.com/",
-      "upstream_channel": "feed",
-      "quota_verified": false,
-      "translation": ""
     }
   ],
   "stats": {
@@ -8474,9 +8614,9 @@
   "gemini": {
     "posts": [],
     "pipeline": {
-      "last_attempt_at": "2026-12-27T00:49:25Z",
+      "last_attempt_at": "2026-12-27T07:15:35Z",
       "state": "ok",
-      "last_success_at": "2026-12-27T00:49:25Z"
+      "last_success_at": "2026-12-27T07:15:35Z"
     },
     "reviewed_ids": []
   }
