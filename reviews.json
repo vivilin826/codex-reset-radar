@@ -140,6 +140,22 @@
         "https://nextreset.org/tibo-updates/",
         "https://www.codexreset-news.com/tibo?lang=en"
       ]
+    },
+    {
+      "id": "2136995950824673692",
+      "title": "圣诞下一轮 Codex 重置预告 · 12 月 28 日 08:00 前",
+      "type": "global",
+      "type_label": "Codex 重置预告",
+      "status": "announced",
+      "status_label": "Tibo 已预告 · 待确认",
+      "effective_at": null,
+      "deadline_at": "2026-12-28T00:00:00Z",
+      "summary": "北京时间 12 月 27 日 09:21，公开存档显示 Tibo 称上一轮延迟的 Plus 重置已完成，并预告假期下一轮预计于 12 月 28 日 08:00 前生效。两份公开存档一致；新一轮适用套餐未公布、未宣布发放重置卡，尚无落地确认。个人额度以 Codex Usage 为准。",
+      "source_url": "https://x.com/thsottiaux/status/2136995950824673692",
+      "verification_sources": [
+        "https://nextreset.org/tibo-updates/",
+        "https://www.codexreset-news.com/tibo?lang=en"
+      ]
     }
   ],
   "_instructions": "New posts go to data/radar.json review_queue; manually verify original link, timing, plans, reset type, then put approved entries here. Add homepage forecast/status only after independently verified. Do not guess actual individual quota times."
