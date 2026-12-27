@@ -4,7 +4,7 @@
   "status": {
     "emoji": "🎟️",
     "key": "announced",
-    "title": "圣诞第二轮 Codex 重置预告 · 12 月 27 日 08:00 前",
+    "title": "圣诞下一轮 Codex 重置预告 · 12 月 28 日 08:00 前",
     "description": "预告尚未双来源落地确认，窗口可能变化。"
   },
   "forecast": {
@@ -50,6 +50,19 @@
     }
   ],
   "events": [
+    {
+      "id": "2136995950824673692",
+      "title": "圣诞下一轮 Codex 重置预告 · 12 月 28 日 08:00 前",
+      "type": "global",
+      "type_label": "Codex 重置预告",
+      "status": "announced",
+      "status_label": "Tibo 已预告 · 待确认",
+      "published_at": "2026-12-27T01:21:52Z",
+      "effective_at": null,
+      "summary": "北京时间 12 月 27 日 09:21，公开存档显示 Tibo 称上一轮延迟的 Plus 重置已完成，并预告假期下一轮预计于 12 月 28 日 08:00 前生效。两份公开存档一致；新一轮适用套餐未公布、未宣布发放重置卡，尚无落地确认。个人额度以 Codex Usage 为准。",
+      "source_url": "https://x.com/thsottiaux/status/2136995950824673692",
+      "deadline_at": "2026-12-28T00:00:00Z"
+    },
     {
       "id": "2136595292728484104",
       "title": "圣诞第二轮 Codex 重置预告 · 12 月 27 日 08:00 前",
@@ -441,12 +454,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-27T07:15:35Z",
-    "last_success_at": "2026-12-27T07:15:37Z",
+    "last_attempt_at": "2026-12-27T12:43:42Z",
+    "last_success_at": "2026-12-27T12:43:43Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 10,
+    "new_or_changed": 0,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -8614,9 +8627,9 @@
   "gemini": {
     "posts": [],
     "pipeline": {
-      "last_attempt_at": "2026-12-27T07:15:35Z",
+      "last_attempt_at": "2026-12-27T12:43:42Z",
       "state": "ok",
-      "last_success_at": "2026-12-27T07:15:35Z"
+      "last_success_at": "2026-12-27T12:43:42Z"
     },
     "reviewed_ids": []
   }
