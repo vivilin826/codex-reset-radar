@@ -461,8 +461,8 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-28T06:34:42Z",
-    "last_success_at": "2026-12-28T06:34:42Z",
+    "last_attempt_at": "2026-12-28T17:49:52Z",
+    "last_success_at": "2026-12-28T17:49:53Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
@@ -8676,9 +8676,9 @@
   "gemini": {
     "posts": [],
     "pipeline": {
-      "last_attempt_at": "2026-12-28T06:34:41Z",
+      "last_attempt_at": "2026-12-28T17:49:52Z",
       "state": "ok",
-      "last_success_at": "2026-12-28T06:34:41Z"
+      "last_success_at": "2026-12-28T17:49:52Z"
     },
     "reviewed_ids": []
   }
