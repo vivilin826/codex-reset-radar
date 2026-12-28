@@ -2,17 +2,12 @@
   "mode": "live",
   "verified_at": "2026-10-31T06:15:00Z",
   "status": {
-    "emoji": "🎟️",
-    "key": "announced",
-    "title": "圣诞下一轮 Codex 重置预告 · 12 月 28 日 08:00 前",
-    "description": "预告尚未双来源落地确认，窗口可能变化。"
+    "emoji": "👀",
+    "key": "observed",
+    "title": "12 月 28 日 Codex 重置触发信号 · 尚待落地确认",
+    "description": "北京时间 12 月 28 日 08:04，三份公开存档显示 Tibo 表示 08:00 已触发操作，预计 10–15 分钟传播，与上一轮预告吻合。未明确宣布全部到账、适用套餐或新重置卡；08:04 是发帖时间，个人额度以 Codex Usage 为准。"
   },
-  "forecast": {
-    "label": "Codex 重置预告",
-    "confidence": "预告可信度：待双来源确认",
-    "window": "等待落地记录",
-    "reason": "该预告来自采集候选，完成帖与第三方落地记录尚未相互印证。"
-  },
+  "forecast": {},
   "last_reset": {
     "display": "12 月 12 日 12:09",
     "description": "Tibo 已确认完成",
@@ -20,8 +15,8 @@
     "explanation": "自动确认基于本人帖 + 第三方归档双来源；资格与生效范围以个人 Usage 为准。"
   },
   "advice": {
-    "title": "大任务先留着",
-    "text": "看到落地确认后再放开跑被卡住的活，避免刚用完额度就重置。"
+    "title": "查看个人额度",
+    "text": "存档观察不等于确认发放，额度以 Codex 用量页为准。"
   },
   "evidence": [
     {
@@ -50,6 +45,18 @@
     }
   ],
   "events": [
+    {
+      "id": "2137338978378641753",
+      "title": "12 月 28 日 Codex 重置触发信号 · 尚待落地确认",
+      "type": "global",
+      "type_label": "Codex 重置观察",
+      "status": "observed",
+      "status_label": "推送信号 · 待落地确认",
+      "published_at": "2026-12-28T00:04:56Z",
+      "effective_at": null,
+      "summary": "北京时间 12 月 28 日 08:04，三份公开存档显示 Tibo 表示 08:00 已触发操作，预计 10–15 分钟传播，与上一轮预告吻合。未明确宣布全部到账、适用套餐或新重置卡；08:04 是发帖时间，个人额度以 Codex Usage 为准。",
+      "source_url": "https://x.com/thsottiaux/status/2137338978378641753"
+    },
     {
       "id": "2136995950824673692",
       "title": "圣诞下一轮 Codex 重置预告 · 12 月 28 日 08:00 前",
@@ -454,12 +461,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-27T23:54:59Z",
-    "last_success_at": "2026-12-27T23:54:59Z",
+    "last_attempt_at": "2026-12-28T00:55:51Z",
+    "last_success_at": "2026-12-28T00:55:52Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 0,
+    "new_or_changed": 3,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -7914,6 +7921,48 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "@Aly12138 我的工作就是大海捞针。"
+    },
+    "2137338978378641753": {
+      "id": "2137338978378641753",
+      "published_at": "2026-12-28T00:04:56Z",
+      "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+      "url": "https://x.com/thsottiaux/status/2137338978378641753",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "今天美国太平洋标准时间下午 4 点（北京时间 12 月 28 日早上 8 点），有人按下了某个按钮。要过 10 到 15 分钟，大家才会注意到。"
+    },
+    "2137032230476333092": {
+      "id": "2137032230476333092",
+      "published_at": "2026-12-27T03:46:02Z",
+      "text": "The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do",
+      "url": "https://x.com/thsottiaux/status/2137032230476333092",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "这个假期真是给我们的 GPU 集群出了道难题。没想到大家有这么多事要做。"
+    },
+    "2137031908076986797": {
+      "id": "2137031908076986797",
+      "published_at": "2026-12-27T03:44:45Z",
+      "text": "@beffjezos We might have gotten carried away",
+      "url": "https://x.com/thsottiaux/status/2137031908076986797",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@beffjezos 我们可能有点玩过头了。"
     }
   },
   "review_queue": [
@@ -8627,9 +8676,9 @@
   "gemini": {
     "posts": [],
     "pipeline": {
-      "last_attempt_at": "2026-12-27T23:54:59Z",
+      "last_attempt_at": "2026-12-28T00:55:51Z",
       "state": "ok",
-      "last_success_at": "2026-12-27T23:54:59Z"
+      "last_success_at": "2026-12-28T00:55:51Z"
     },
     "reviewed_ids": []
   }
