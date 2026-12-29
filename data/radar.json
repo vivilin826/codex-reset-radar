@@ -461,8 +461,8 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-28T17:49:52Z",
-    "last_success_at": "2026-12-28T17:49:53Z",
+    "last_attempt_at": "2026-12-29T01:54:41Z",
+    "last_success_at": "2026-12-29T01:54:43Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
@@ -8674,12 +8674,25 @@
     "note": "次数含人工跟踪历史记录，自动统计已确认/实测事件；非官方口径，以个人 Usage 为准。"
   },
   "gemini": {
-    "posts": [],
+    "posts": [
+      {
+        "id": "2137657618319728735",
+        "author": "_mohansolo",
+        "published_at": "2026-12-28T21:11:06+00:00",
+        "title": "Antigravity 发布 Gemini 额度重置消息",
+        "summary": "具体适用范围请查看团队原帖。个人额度和刷新时间可在 Antigravity 用量页核对。",
+        "status": "announced",
+        "excerpt": "Resetting Gemini quota",
+        "source_url": "https://x.com/_mohansolo/status/2137657618319728735"
+      }
+    ],
     "pipeline": {
-      "last_attempt_at": "2026-12-28T17:49:52Z",
+      "last_attempt_at": "2026-12-29T01:54:41Z",
       "state": "ok",
-      "last_success_at": "2026-12-28T17:49:52Z"
+      "last_success_at": "2026-12-29T01:54:41Z"
     },
-    "reviewed_ids": []
+    "reviewed_ids": [
+      "2137657618319728735"
+    ]
   }
 }
