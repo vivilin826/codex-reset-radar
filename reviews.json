@@ -172,6 +172,37 @@
         "https://www.codexreset-news.com/tibo?lang=en",
         "https://github.com/PengZoneLab/thsottiaux-Tibo-x-monitor/blob/master/latest.md"
       ]
+    },
+    {
+      "id": "2137685978311720999",
+      "title": "12 月 29 日 Codex 重置预告 · 原预计 08:00 前",
+      "effective_at": null,
+      "deadline_at": "2026-12-29T00:00:00Z",
+      "type": "global",
+      "type_label": "Codex 重置预告",
+      "status": "announced",
+      "status_label": "历史预告 · 待落地核验",
+      "summary": "北京时间 12 月 29 日 07:03，Tibo 预告美西 12 月 28 日 16:00 前重置，即北京时间当天 08:00 前。两份公开存档一致；预计时间已过，另有第三方根据用户反馈记录到账，但未找到 Tibo 的明确完成帖，不能视为全局确认。",
+      "source_url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "verification_sources": [
+        "https://nextreset.org/tibo-updates/",
+        "https://limitreset.net/codex/reset/external-2137685978311720999"
+      ]
+    },
+    {
+      "id": "2137714741552595054",
+      "title": "下一轮 Codex 重置预告 · 美西 12 月 29 日",
+      "effective_at": null,
+      "type": "global",
+      "type_label": "Codex 重置预告",
+      "status": "announced",
+      "status_label": "Tibo 已预告 · 具体时间待公布",
+      "summary": "北京时间 12 月 29 日 08:58，两份公开存档显示 Tibo 表示明天还会再次重置。按发帖时美西日期推算为北京时间 12 月 29 日 16:00 至 12 月 30 日 16:00（仅日期换算，非公布的截止时刻）。具体小时、适用套餐、到账及重置卡均未确认，个人额度以 Usage 为准。",
+      "source_url": "https://x.com/thsottiaux/status/2137714741552595054",
+      "verification_sources": [
+        "https://nextreset.org/tibo-updates/",
+        "https://codex-reset.com.cn/en"
+      ]
     }
   ],
   "_instructions": "New posts go to data/radar.json review_queue; manually verify original link, timing, plans, reset type, then put approved entries here. Add homepage forecast/status only after independently verified. Do not guess actual individual quota times."

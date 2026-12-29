@@ -2,12 +2,17 @@
   "mode": "live",
   "verified_at": "2026-10-31T06:15:00Z",
   "status": {
-    "emoji": "👀",
-    "key": "observed",
-    "title": "12 月 28 日 Codex 重置触发信号 · 尚待落地确认",
-    "description": "北京时间 12 月 28 日 08:04，三份公开存档显示 Tibo 表示 08:00 已触发操作，预计 10–15 分钟传播，与上一轮预告吻合。未明确宣布全部到账、适用套餐或新重置卡；08:04 是发帖时间，个人额度以 Codex Usage 为准。"
+    "emoji": "🎟️",
+    "key": "announced",
+    "title": "下一轮 Codex 重置预告 · 美西 12 月 29 日",
+    "description": "两份公开存档一致。具体落地时间和适用套餐未公布，尚未确认到账。"
   },
-  "forecast": {},
+  "forecast": {
+    "label": "Codex 重置预告",
+    "confidence": "两份公开存档一致 · 完成待核",
+    "window": "12 月 29 日 16:00 至 30 日 16:00（北京时间，日期换算）",
+    "reason": "美西 12 月 28 日 16:58 发帖称次日再次重置；按美西日期推算，并非官方承诺的截止时间。"
+  },
   "last_reset": {
     "display": "12 月 12 日 12:09",
     "description": "Tibo 已确认完成",
@@ -15,8 +20,8 @@
     "explanation": "自动确认基于本人帖 + 第三方归档双来源；资格与生效范围以个人 Usage 为准。"
   },
   "advice": {
-    "title": "查看个人额度",
-    "text": "存档观察不等于确认发放，额度以 Codex 用量页为准。"
+    "title": "先查看个人额度",
+    "text": "新一轮仅有预告，关注 Codex Usage，暂不必为等待重置而消耗重置卡。"
   },
   "evidence": [
     {
@@ -45,6 +50,31 @@
     }
   ],
   "events": [
+    {
+      "id": "2137714741552595054",
+      "title": "下一轮 Codex 重置预告 · 美西 12 月 29 日",
+      "published_at": "2026-12-29T00:58:05Z",
+      "effective_at": null,
+      "type": "global",
+      "type_label": "Codex 重置预告",
+      "status": "announced",
+      "status_label": "Tibo 已预告 · 具体时间待公布",
+      "summary": "北京时间 12 月 29 日 08:58，两份公开存档显示 Tibo 表示明天还会再次重置。按发帖时美西日期推算为北京时间 12 月 29 日 16:00 至 12 月 30 日 16:00（仅日期换算，非公布的截止时刻）。具体小时、适用套餐、到账及重置卡均未确认，个人额度以 Usage 为准。",
+      "source_url": "https://x.com/thsottiaux/status/2137714741552595054"
+    },
+    {
+      "id": "2137685978311720999",
+      "title": "12 月 29 日 Codex 重置预告 · 原预计 08:00 前",
+      "published_at": "2026-12-28T23:03:48Z",
+      "effective_at": null,
+      "deadline_at": "2026-12-29T00:00:00Z",
+      "type": "global",
+      "type_label": "Codex 重置预告",
+      "status": "announced",
+      "status_label": "历史预告 · 待落地核验",
+      "summary": "北京时间 12 月 29 日 07:03，Tibo 预告美西 12 月 28 日 16:00 前重置，即北京时间当天 08:00 前。两份公开存档一致；预计时间已过，另有第三方根据用户反馈记录到账，但未找到 Tibo 的明确完成帖，不能视为全局确认。",
+      "source_url": "https://x.com/thsottiaux/status/2137685978311720999"
+    },
     {
       "id": "2137338978378641753",
       "title": "12 月 28 日 Codex 重置触发信号 · 尚待落地确认",
@@ -7963,6 +7993,42 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "@beffjezos 我们可能有点玩过头了。"
+    },
+    "2137685978311720999": {
+      "id": "2137685978311720999",
+      "published_at": "2026-12-28T23:03:48Z",
+      "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "kind_hint": "global",
+      "candidate_state": "announcement_candidate",
+      "is_reply": false,
+      "original_verification": "cross_checked_public_archives",
+      "upstream_source": "https://nextreset.org/tibo-updates/",
+      "upstream_channel": "third_party_archive",
+      "quota_verified": false,
+      "translation": "我们会按原计划，在太平洋标准时间下午 4 点前重置一次额度。",
+      "verification_sources": [
+        "https://nextreset.org/tibo-updates/",
+        "https://limitreset.net/codex/reset/external-2137685978311720999"
+      ]
+    },
+    "2137714741552595054": {
+      "id": "2137714741552595054",
+      "published_at": "2026-12-29T00:58:05Z",
+      "text": "@mgeorgi We will reset again tomorrow",
+      "url": "https://x.com/thsottiaux/status/2137714741552595054",
+      "kind_hint": "global",
+      "candidate_state": "announcement_candidate",
+      "is_reply": true,
+      "original_verification": "cross_checked_public_archives",
+      "upstream_source": "https://nextreset.org/tibo-updates/",
+      "upstream_channel": "third_party_archive",
+      "quota_verified": false,
+      "translation": "明天我们会再次重置。",
+      "verification_sources": [
+        "https://nextreset.org/tibo-updates/",
+        "https://codex-reset.com.cn/en"
+      ]
     }
   },
   "review_queue": [
