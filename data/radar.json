@@ -491,12 +491,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-29T18:01:29Z",
-    "last_success_at": "2026-12-29T18:01:31Z",
+    "last_attempt_at": "2026-12-29T23:39:28Z",
+    "last_success_at": "2026-12-29T23:39:28Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 4,
+    "new_or_changed": 1,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -8049,6 +8049,20 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "@neerajjj6785 给你个选择。吃下蓝色药丸，你就忘掉关于 token 的一切，回到无忧无虑的可爱生活。吃下红色药丸，我就带你看看 token 的兔子洞有多深，顺便教你几招提升任务效率的方法。"
+    },
+    "2137980066672112019": {
+      "id": "2137980066672112019",
+      "published_at": "2026-12-29T18:32:24Z",
+      "text": "Morning. What should we improve first thing next year? Anything that is more complicated or not quite working as it should?",
+      "url": "https://x.com/thsottiaux/status/2137980066672112019",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "早。明年一开始,我们最该先改进什么?有没有哪件事用起来比较复杂,或者不太顺手?"
     }
   },
   "review_queue": [
@@ -8773,9 +8787,9 @@
       }
     ],
     "pipeline": {
-      "last_attempt_at": "2026-12-29T18:01:29Z",
+      "last_attempt_at": "2026-12-29T23:39:27Z",
       "state": "ok",
-      "last_success_at": "2026-12-29T18:01:29Z"
+      "last_success_at": "2026-12-29T23:39:27Z"
     },
     "reviewed_ids": [
       "2137657618319728735"
