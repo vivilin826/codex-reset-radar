@@ -491,12 +491,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-29T12:48:43Z",
-    "last_success_at": "2026-12-29T12:48:44Z",
+    "last_attempt_at": "2026-12-29T18:01:29Z",
+    "last_success_at": "2026-12-29T18:01:31Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 0,
+    "new_or_changed": 4,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -8002,15 +8002,11 @@
       "kind_hint": "global",
       "candidate_state": "announcement_candidate",
       "is_reply": false,
-      "original_verification": "cross_checked_public_archives",
-      "upstream_source": "https://nextreset.org/tibo-updates/",
-      "upstream_channel": "third_party_archive",
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
       "quota_verified": false,
-      "translation": "我们会按原计划，在太平洋标准时间下午 4 点前重置一次额度。",
-      "verification_sources": [
-        "https://nextreset.org/tibo-updates/",
-        "https://limitreset.net/codex/reset/external-2137685978311720999"
-      ]
+      "translation": "我们考虑过发布点间谍软件，不过还是决定按剧本走，在太平洋标准时间下午 4 点前重置一次。好好享用吧。"
     },
     "2137714741552595054": {
       "id": "2137714741552595054",
@@ -8020,15 +8016,39 @@
       "kind_hint": "global",
       "candidate_state": "announcement_candidate",
       "is_reply": true,
-      "original_verification": "cross_checked_public_archives",
-      "upstream_source": "https://nextreset.org/tibo-updates/",
-      "upstream_channel": "third_party_archive",
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
       "quota_verified": false,
-      "translation": "明天我们会再次重置。",
-      "verification_sources": [
-        "https://nextreset.org/tibo-updates/",
-        "https://codex-reset.com.cn/en"
-      ]
+      "translation": "@mgeorgi 我们明天会再重置一次。"
+    },
+    "2137718503365054966": {
+      "id": "2137718503365054966",
+      "published_at": "2026-12-29T01:13:02Z",
+      "text": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half the tokens.\n\nThe text hasn't changed. Only the machine reading it has.\n\nYou see, there is no universal token.\n\nAnd yet, entire industries are comparing the price of a million of them.\n\nBut we're barely scratching the surface.\n\nWhat if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question?\n\nOne model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning.\n\nNow throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent.\n\nSuddenly, that cheap million tokens doesn't look so cheap anymore.\n\nYou've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. \n\nNow tell me… what exactly have you been optimizing for?",
+      "url": "https://x.com/thsottiaux/status/2137718503365054966",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "还在看？\n\n好。\n\n你以为你数的是 token？\n\nお誕生日おめでとう\n\nHappy birthday。\n\n27 字节。\nGPT-3 里是 14 个 token。\nGPT-4 里是 9 个。\n\n同一条消息。同样的字节。token 数几乎少了一半。\n\n文字没有变。变的只是读它的机器。\n\n你看，并不存在通用的 token。\n\n然而，整个行业都在比较一百万个 token 的价格。\n\n但这还只是皮毛。\n\n如果我告诉你：就算每个模型都用一模一样的分词器，你问的仍然是错误的问题呢？\n\n一个模型用 1,000 个 token 解决一个问题。另一个用 10,000 个。第三个用 500 个，做错了，然后把你送回起点。\n\n再算上推理、工具调用、重试，还有自主智能体偶尔陷入的无限循环。\n\n突然之间，那“便宜的一百万个 token”看起来就不那么便宜了。\n\n你一直在问一个 token 多少钱。你应该问的是：成功完成一个任务要多少钱。\n\n现在告诉我……你到底在优化什么？"
+    },
+    "2137716780995125550": {
+      "id": "2137716780995125550",
+      "published_at": "2026-12-29T01:06:12Z",
+      "text": "@neerajjj6785 I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how deep the token rabbit hole goes. And teach you a thing or two about task efficiency while we're at it.",
+      "url": "https://x.com/thsottiaux/status/2137716780995125550",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@neerajjj6785 给你个选择。吃下蓝色药丸，你就忘掉关于 token 的一切，回到无忧无虑的可爱生活。吃下红色药丸，我就带你看看 token 的兔子洞有多深，顺便教你几招提升任务效率的方法。"
     }
   },
   "review_queue": [
@@ -8040,15 +8060,11 @@
       "kind_hint": "global",
       "candidate_state": "announcement_candidate",
       "is_reply": true,
-      "original_verification": "cross_checked_public_archives",
-      "upstream_source": "https://nextreset.org/tibo-updates/",
-      "upstream_channel": "third_party_archive",
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
       "quota_verified": false,
-      "translation": "明天我们会再次重置。",
-      "verification_sources": [
-        "https://nextreset.org/tibo-updates/",
-        "https://codex-reset.com.cn/en"
-      ]
+      "translation": "@mgeorgi 我们明天会再重置一次。"
     },
     {
       "id": "2137685978311720999",
@@ -8058,15 +8074,11 @@
       "kind_hint": "global",
       "candidate_state": "announcement_candidate",
       "is_reply": false,
-      "original_verification": "cross_checked_public_archives",
-      "upstream_source": "https://nextreset.org/tibo-updates/",
-      "upstream_channel": "third_party_archive",
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
       "quota_verified": false,
-      "translation": "我们会按原计划，在太平洋标准时间下午 4 点前重置一次额度。",
-      "verification_sources": [
-        "https://nextreset.org/tibo-updates/",
-        "https://limitreset.net/codex/reset/external-2137685978311720999"
-      ]
+      "translation": "我们考虑过发布点间谍软件，不过还是决定按剧本走，在太平洋标准时间下午 4 点前重置一次。好好享用吧。"
     },
     {
       "id": "2136995950824673692",
@@ -8761,9 +8773,9 @@
       }
     ],
     "pipeline": {
-      "last_attempt_at": "2026-12-29T12:48:43Z",
+      "last_attempt_at": "2026-12-29T18:01:29Z",
       "state": "ok",
-      "last_success_at": "2026-12-29T12:48:43Z"
+      "last_success_at": "2026-12-29T18:01:29Z"
     },
     "reviewed_ids": [
       "2137657618319728735"
