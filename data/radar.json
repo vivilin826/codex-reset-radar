@@ -499,12 +499,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-30T02:34:43Z",
-    "last_success_at": "2026-12-30T02:34:44Z",
+    "last_attempt_at": "2026-12-30T06:27:43Z",
+    "last_success_at": "2026-12-30T06:27:44Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 0,
+    "new_or_changed": 4,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -8080,11 +8080,53 @@
       "kind_hint": "global",
       "candidate_state": "announcement_candidate",
       "is_reply": false,
-      "original_verification": "multi_archive_match",
+      "original_verification": "agent_direct_view",
       "upstream_source": "https://x.com/thsottiaux",
       "upstream_channel": "x",
       "quota_verified": false,
-      "translation": "好，我们开始了，预计美国太平洋标准时间下午 6 点前传播完成。接下来一段时间里是最后一次，请好好把握，祝大家节日快乐。"
+      "translation": "好,开始了,将在太平洋标准时间下午 6 点前推送完成。这是近期最后一次,好好利用,祝大家节日快乐。"
+    },
+    "2138087855608275015": {
+      "id": "2138087855608275015",
+      "published_at": "2026-12-30T01:40:43Z",
+      "text": "@Orion_DesignsX ok",
+      "url": "https://x.com/thsottiaux/status/2138087855608275015",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@Orion_DesignsX 好"
+    },
+    "2138064766333804799": {
+      "id": "2138064766333804799",
+      "published_at": "2026-12-30T00:08:58Z",
+      "text": "When is a good time?",
+      "url": "https://x.com/thsottiaux/status/2138064766333804799",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "什么时候合适?"
+    },
+    "2138024890246799435": {
+      "id": "2138024890246799435",
+      "published_at": "2026-12-29T21:30:31Z",
+      "text": "@AdamHoltererer Need this for groceries",
+      "url": "https://x.com/thsottiaux/status/2138024890246799435",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@AdamHoltererer 买菜需要这个"
     }
   },
   "review_queue": [
@@ -8096,11 +8138,11 @@
       "kind_hint": "global",
       "candidate_state": "announcement_candidate",
       "is_reply": false,
-      "original_verification": "multi_archive_match",
+      "original_verification": "agent_direct_view",
       "upstream_source": "https://x.com/thsottiaux",
       "upstream_channel": "x",
       "quota_verified": false,
-      "translation": "好，我们开始了，预计美国太平洋标准时间下午 6 点前传播完成。接下来一段时间里是最后一次，请好好把握，祝大家节日快乐。"
+      "translation": "好,开始了,将在太平洋标准时间下午 6 点前推送完成。这是近期最后一次,好好利用,祝大家节日快乐。"
     },
     {
       "id": "2137714741552595054",
@@ -8809,9 +8851,9 @@
       }
     ],
     "pipeline": {
-      "last_attempt_at": "2026-12-30T02:34:43Z",
+      "last_attempt_at": "2026-12-30T06:27:42Z",
       "state": "ok",
-      "last_success_at": "2026-12-30T02:34:43Z"
+      "last_success_at": "2026-12-30T06:27:42Z"
     },
     "reviewed_ids": [
       "2137657618319728735"
