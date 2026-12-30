@@ -499,12 +499,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-29T23:39:28Z",
-    "last_success_at": "2026-12-29T23:39:28Z",
+    "last_attempt_at": "2026-12-30T02:34:43Z",
+    "last_success_at": "2026-12-30T02:34:44Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 1,
+    "new_or_changed": 0,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -8787,20 +8787,6 @@
       "upstream_channel": "feed",
       "quota_verified": false,
       "translation": "等我们达到完美那天,从那以后就全是重置了。"
-    },
-    {
-      "id": "2109045220411351517",
-      "published_at": "2026-10-10T22:15:39Z",
-      "text": "Day 6/ Reset",
-      "url": "https://x.com/thsottiaux/status/2109045220411351517",
-      "kind_hint": "global",
-      "candidate_state": "context_candidate",
-      "is_reply": false,
-      "original_verification": "third_party_copy",
-      "upstream_source": "https://codex-reset.com/",
-      "upstream_channel": "timeline",
-      "quota_verified": false,
-      "translation": "第 6 天/重置"
     }
   ],
   "stats": {
@@ -8823,9 +8809,9 @@
       }
     ],
     "pipeline": {
-      "last_attempt_at": "2026-12-29T23:39:27Z",
+      "last_attempt_at": "2026-12-30T02:34:43Z",
       "state": "ok",
-      "last_success_at": "2026-12-29T23:39:27Z"
+      "last_success_at": "2026-12-30T02:34:43Z"
     },
     "reviewed_ids": [
       "2137657618319728735"
