@@ -203,6 +203,23 @@
         "https://nextreset.org/tibo-updates/",
         "https://codex-reset.com.cn/en"
       ]
+    },
+    {
+      "id": "2138086935554113935",
+      "title": "12 月 30 日 Codex 重置正在推送 · 预计 10:00 前",
+      "type": "global",
+      "type_label": "Codex 重置观察",
+      "status": "observed",
+      "status_label": "正在推送 · 完成待确认",
+      "effective_at": null,
+      "deadline_at": "2026-12-30T02:00:00Z",
+      "summary": "北京时间 12 月 30 日 09:37，多份公开存档显示 Tibo 宣布本轮开始推送，预计美西 12 月 29 日 18:00 PST（北京时间 12 月 30 日 10:00）前传播完成，并称是接下来一段时间内的最后一次。预计时刻已过，尚未见明确全部完成、适用套餐或新增重置卡公告；个人到账以 Codex Usage 为准。",
+      "source_url": "https://x.com/thsottiaux/status/2138086935554113935",
+      "verification_sources": [
+        "https://nextreset.org/tibo-updates/",
+        "https://codex-reset.com.cn/en",
+        "https://www.nitter.cf/thsottiaux/status/2138086935554113935"
+      ]
     }
   ],
   "_instructions": "New posts go to data/radar.json review_queue; manually verify original link, timing, plans, reset type, then put approved entries here. Add homepage forecast/status only after independently verified. Do not guess actual individual quota times."

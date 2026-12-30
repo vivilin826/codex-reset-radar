@@ -2,17 +2,12 @@
   "mode": "live",
   "verified_at": "2026-10-31T06:15:00Z",
   "status": {
-    "emoji": "🎟️",
-    "key": "announced",
-    "title": "下一轮 Codex 重置预告 · 美西 12 月 29 日",
-    "description": "预告尚未双来源落地确认，窗口可能变化。"
+    "emoji": "👀",
+    "key": "observed",
+    "title": "12 月 30 日 Codex 重置正在推送 · 预计 10:00 前",
+    "description": "北京时间 12 月 30 日 09:37，多份公开存档显示 Tibo 宣布本轮开始推送，预计美西 12 月 29 日 18:00 PST（北京时间 12 月 30 日 10:00）前传播完成，并称是接下来一段时间内的最后一次。预计时刻已过，尚未见明确全部完成、适用套餐或新增重置卡公告；个人到账以 Codex Usage 为准。"
   },
-  "forecast": {
-    "label": "Codex 重置预告",
-    "confidence": "预告可信度：待双来源确认",
-    "window": "12 月 29 日 16:00 至 30 日 16:00（北京时间，日期换算）",
-    "reason": "美西 12 月 28 日 16:58 发帖称次日再次重置；按美西日期推算，并非官方承诺的截止时间。"
-  },
+  "forecast": {},
   "last_reset": {
     "display": "12 月 12 日 12:09",
     "description": "Tibo 已确认完成",
@@ -20,8 +15,8 @@
     "explanation": "自动确认基于本人帖 + 第三方归档双来源；资格与生效范围以个人 Usage 为准。"
   },
   "advice": {
-    "title": "大任务先留着",
-    "text": "看到落地确认后再放开跑被卡住的活，避免刚用完额度就重置。"
+    "title": "查看个人额度",
+    "text": "存档观察不等于确认发放，额度以 Codex 用量页为准。"
   },
   "evidence": [
     {
@@ -50,6 +45,19 @@
     }
   ],
   "events": [
+    {
+      "id": "2138086935554113935",
+      "title": "12 月 30 日 Codex 重置正在推送 · 预计 10:00 前",
+      "type": "global",
+      "type_label": "Codex 重置观察",
+      "status": "observed",
+      "status_label": "正在推送 · 完成待确认",
+      "published_at": "2026-12-30T01:37:03Z",
+      "effective_at": null,
+      "deadline_at": "2026-12-30T02:00:00Z",
+      "summary": "北京时间 12 月 30 日 09:37，多份公开存档显示 Tibo 宣布本轮开始推送，预计美西 12 月 29 日 18:00 PST（北京时间 12 月 30 日 10:00）前传播完成，并称是接下来一段时间内的最后一次。预计时刻已过，尚未见明确全部完成、适用套餐或新增重置卡公告；个人到账以 Codex Usage 为准。",
+      "source_url": "https://x.com/thsottiaux/status/2138086935554113935"
+    },
     {
       "id": "2137714741552595054",
       "title": "下一轮 Codex 重置预告 · 美西 12 月 29 日",
@@ -8063,9 +8071,37 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "早。明年一开始,我们最该先改进什么?有没有哪件事用起来比较复杂,或者不太顺手?"
+    },
+    "2138086935554113935": {
+      "id": "2138086935554113935",
+      "published_at": "2026-12-30T01:37:03Z",
+      "text": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.",
+      "url": "https://x.com/thsottiaux/status/2138086935554113935",
+      "kind_hint": "global",
+      "candidate_state": "announcement_candidate",
+      "is_reply": false,
+      "original_verification": "multi_archive_match",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "好，我们开始了，预计美国太平洋标准时间下午 6 点前传播完成。接下来一段时间里是最后一次，请好好把握，祝大家节日快乐。"
     }
   },
   "review_queue": [
+    {
+      "id": "2138086935554113935",
+      "published_at": "2026-12-30T01:37:03Z",
+      "text": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.",
+      "url": "https://x.com/thsottiaux/status/2138086935554113935",
+      "kind_hint": "global",
+      "candidate_state": "announcement_candidate",
+      "is_reply": false,
+      "original_verification": "multi_archive_match",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "好，我们开始了，预计美国太平洋标准时间下午 6 点前传播完成。接下来一段时间里是最后一次，请好好把握，祝大家节日快乐。"
+    },
     {
       "id": "2137714741552595054",
       "published_at": "2026-12-29T00:58:05Z",
