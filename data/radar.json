@@ -499,12 +499,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2027-01-01T00:35:52Z",
-    "last_success_at": "2027-01-01T00:35:53Z",
+    "last_attempt_at": "2027-01-01T08:20:23Z",
+    "last_success_at": "2027-01-01T08:20:24Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 0,
+    "new_or_changed": 7,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -8393,9 +8393,121 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "@Economist9527 @ChatGPT @OpenAI @OpenAIDevs 真的很惊艳。可惜你们不能骑这些自行车。"
+    },
+    "2138862147052646419": {
+      "id": "2138862147052646419",
+      "published_at": "2027-01-01T04:57:28Z",
+      "text": "@mridultharejaa Keep the mystery alive",
+      "url": "https://x.com/thsottiaux/status/2138862147052646419",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@mridultharejaa 保持点神秘感"
+    },
+    "2138859167104557308": {
+      "id": "2138859167104557308",
+      "published_at": "2027-01-01T04:45:38Z",
+      "text": "@lpolovets It’s been a pretty expensive but fun week",
+      "url": "https://x.com/thsottiaux/status/2138859167104557308",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@lpolovets 这是相当烧钱但也很有趣的一周"
+    },
+    "2138805081932001443": {
+      "id": "2138805081932001443",
+      "published_at": "2027-01-01T01:10:43Z",
+      "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.",
+      "url": "https://x.com/thsottiaux/status/2138805081932001443",
+      "kind_hint": "global",
+      "candidate_state": "announcement_candidate",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "祝欧洲和亚洲的朋友们新年快乐！很快也要祝世界其他地方的朋友们新年快乐。愿我们迎来精彩的 2027 年。使用额度已全部重置，给新年开个好头吧！"
+    },
+    "2138759663550452084": {
+      "id": "2138759663550452084",
+      "published_at": "2026-12-31T22:10:14Z",
+      "text": "5pm PST",
+      "url": "https://x.com/thsottiaux/status/2138759663550452084",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "太平洋标准时间下午 5 点。"
+    },
+    "2138708920264990785": {
+      "id": "2138708920264990785",
+      "published_at": "2026-12-31T18:48:36Z",
+      "text": "Great questions. Let me go through them one by one\n\n> You mentioned the data reached your servers but went unused. Was that data retained anywhere, including logs or backups? And will previously collected data be permanently deleted?\n\nData was stored without processing. All data that unintentionally made it to our servers is in the process of being deleted and that deletion will be completed today.\n\n> Also, when did OpenAI first become aware of this issue?\n\nWe became aware of it a couple of hours ago some time after 7:30am, after which the investigation immediately started to understand the issue. We receive a too many GitHub issues to go through, but I am looking with the team for better ways to surface issues filed that are related to privacy & security.\n\n> Given that this dates back to June, will affected users be able to determine what information was collected from their machines?\n\nWe're deleting the data that made it to the servers by mistake and will not retain the data or any information about the data itself, which means that we won't be able to provide this information.",
+      "url": "https://x.com/thsottiaux/status/2138708920264990785",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "问题很好。我逐条回答\n\n> 你提到数据到达了你们的服务器但未被使用。这些数据是否在任何地方留存过,包括日志或备份?之前收集的数据会被永久删除吗?\n\n数据是未经处理就存储的。所有无意中进入我们服务器的数据正在删除中,删除工作今天会完成。\n\n> 另外,OpenAI 最早是什么时候知道这个问题的?\n\n我们是几个小时前知道的,大约在上午 7:30 之后的某个时间,随后立即展开了调查以弄清问题。我们收到的 GitHub issue 太多,看不过来,但我正在和团队一起找更好的办法,让涉及隐私和安全的 issue 能浮现出来。\n\n> 鉴于这个问题从 6 月就开始了,受影响的用户能否弄清从他们的机器上收集了哪些信息?\n\n我们正在删除因失误而进入服务器的数据,不会保留这些数据本身,也不会保留关于这些数据的任何信息,这意味着我们无法提供这项信息。"
+    },
+    "2138705787627417750": {
+      "id": "2138705787627417750",
+      "published_at": "2026-12-31T18:36:09Z",
+      "text": "@danyafobead This is not the right time for jokes, but it is a good one.",
+      "url": "https://x.com/thsottiaux/status/2138705787627417750",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@danyafobead 现在不是开玩笑的时候,不过这个笑话确实不错。"
+    },
+    "2138705110570336332": {
+      "id": "2138705110570336332",
+      "published_at": "2026-12-31T18:33:28Z",
+      "text": "On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.\n\nWe’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\n\nAs part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "关于 https://t.co/zSr65Ut903\n\n首先,如果你在 Codex 里关闭了训练,我们就不会用你的数据来训练模型。这一点我们在服务端强制执行,不管客户端发来什么。我们也确认过,这次同样遵守了这一点。\n\n再说 Git diff。我刚和团队一起过了一遍代码。今年 6 月,我们在 Codex 应用里发布了一个 bug:即使关闭了分析(analytics),它也会在一轮对话结束后把本地代码改动发送到我们的服务器。处理每轮结束后 Git diff 的代码走了与其它分析功能不同的路径,漏掉了相关的检查。数据到达服务器后就未被使用。总的来说,这是一个相当不幸的错误,不是大家预期会发生的事。\n\n我们已经禁用了这个功能,并部署了服务端改动来丢弃这些事件。我们也正在重构处理这些设置的方式,让单个功能无法意外绕过它们。\n\n作为这次工作的一部分,我们会做一次审计,看看是否还遗漏了别的什么,并随后公布设置打开时打算收集的分析项清单。我们的意图是:除了 agent 正常运行严格必需的部分,你可以关闭所有数据收集。"
     }
   },
   "review_queue": [
+    {
+      "id": "2138805081932001443",
+      "published_at": "2027-01-01T01:10:43Z",
+      "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.",
+      "url": "https://x.com/thsottiaux/status/2138805081932001443",
+      "kind_hint": "global",
+      "candidate_state": "announcement_candidate",
+      "is_reply": false,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "祝欧洲和亚洲的朋友们新年快乐！很快也要祝世界其他地方的朋友们新年快乐。愿我们迎来精彩的 2027 年。使用额度已全部重置，给新年开个好头吧！"
+    },
     {
       "id": "2138509638547222619",
       "published_at": "2026-12-31T05:36:44Z",
@@ -9081,20 +9193,6 @@
       "upstream_channel": "timeline",
       "quota_verified": false,
       "translation": "第 8 天/重置"
-    },
-    {
-      "id": "2109132167112782291",
-      "published_at": "2026-10-11T04:01:09Z",
-      "text": "Day 6 of the 28-day ship-or-reset series: the global reset promised that afternoon landed by evening: “Put the reset in the bag. All propagated.”",
-      "url": "https://x.com/thsottiaux/status/2109132167112782291",
-      "kind_hint": "global",
-      "candidate_state": "announcement_candidate",
-      "is_reply": false,
-      "original_verification": "third_party_copy",
-      "upstream_source": "https://codex-reset.com/",
-      "upstream_channel": "timeline",
-      "quota_verified": false,
-      "translation": ""
     }
   ],
   "stats": {
@@ -9117,9 +9215,9 @@
       }
     ],
     "pipeline": {
-      "last_attempt_at": "2027-01-01T00:35:52Z",
+      "last_attempt_at": "2027-01-01T08:20:23Z",
       "state": "ok",
-      "last_success_at": "2027-01-01T00:35:52Z"
+      "last_success_at": "2027-01-01T08:20:23Z"
     },
     "reviewed_ids": [
       "2137657618319728735"
