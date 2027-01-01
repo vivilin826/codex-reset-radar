@@ -524,12 +524,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2027-01-01T12:43:15Z",
-    "last_success_at": "2027-01-01T12:43:15Z",
+    "last_attempt_at": "2027-01-01T17:25:31Z",
+    "last_success_at": "2027-01-01T17:25:31Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 0,
+    "new_or_changed": 4,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -8516,6 +8516,62 @@
       "upstream_channel": "x",
       "quota_verified": false,
       "translation": "关于 https://t.co/zSr65Ut903\n\n首先,如果你在 Codex 里关闭了训练,我们就不会用你的数据来训练模型。这一点我们在服务端强制执行,不管客户端发来什么。我们也确认过,这次同样遵守了这一点。\n\n再说 Git diff。我刚和团队一起过了一遍代码。今年 6 月,我们在 Codex 应用里发布了一个 bug:即使关闭了分析(analytics),它也会在一轮对话结束后把本地代码改动发送到我们的服务器。处理每轮结束后 Git diff 的代码走了与其它分析功能不同的路径,漏掉了相关的检查。数据到达服务器后就未被使用。总的来说,这是一个相当不幸的错误,不是大家预期会发生的事。\n\n我们已经禁用了这个功能,并部署了服务端改动来丢弃这些事件。我们也正在重构处理这些设置的方式,让单个功能无法意外绕过它们。\n\n作为这次工作的一部分,我们会做一次审计,看看是否还遗漏了别的什么,并随后公布设置打开时打算收集的分析项清单。我们的意图是:除了 agent 正常运行严格必需的部分,你可以关闭所有数据收集。"
+    },
+    "2138919977566765506": {
+      "id": "2138919977566765506",
+      "published_at": "2027-01-01T08:47:16Z",
+      "text": "@davis7 Theo started a lab?",
+      "url": "https://x.com/thsottiaux/status/2138919977566765506",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@davis7 Theo 创办了一家实验室?"
+    },
+    "2138881242385063951": {
+      "id": "2138881242385063951",
+      "published_at": "2027-01-01T06:13:21Z",
+      "text": "@KritiDiaries Hello, feedback please.",
+      "url": "https://x.com/thsottiaux/status/2138881242385063951",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@KritiDiaries 你好,请提反馈。"
+    },
+    "2138880616880095266": {
+      "id": "2138880616880095266",
+      "published_at": "2027-01-01T06:10:52Z",
+      "text": "@LH You're supposed to use 6.3",
+      "url": "https://x.com/thsottiaux/status/2138880616880095266",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@LH 你应该用 6.3"
+    },
+    "2138880492208574536": {
+      "id": "2138880492208574536",
+      "published_at": "2027-01-01T06:10:22Z",
+      "text": "@stephendayai Update on deletion, we've gone through the setup and have started batch deletion. This will take an estimate of 5 days to complete at current pace and we're looking at ways to speed it up.",
+      "url": "https://x.com/thsottiaux/status/2138880492208574536",
+      "kind_hint": "global",
+      "candidate_state": "other",
+      "is_reply": true,
+      "original_verification": "agent_direct_view",
+      "upstream_source": "https://x.com/thsottiaux",
+      "upstream_channel": "x",
+      "quota_verified": false,
+      "translation": "@stephendayai 删除进展:我们已经完成配置并开始批量删除。按目前速度估计需要 5 天完成,我们正在想办法加快。"
     }
   },
   "review_queue": [
@@ -9240,9 +9296,9 @@
       }
     ],
     "pipeline": {
-      "last_attempt_at": "2027-01-01T12:43:15Z",
+      "last_attempt_at": "2027-01-01T17:25:30Z",
       "state": "ok",
-      "last_success_at": "2027-01-01T12:43:15Z"
+      "last_success_at": "2027-01-01T17:25:30Z"
     },
     "reviewed_ids": [
       "2137657618319728735"
