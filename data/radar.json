@@ -4,8 +4,8 @@
   "status": {
     "emoji": "👀",
     "key": "observed",
-    "title": "12 月 30 日 Codex 重置正在推送 · 预计 10:00 前",
-    "description": "北京时间 12 月 30 日 09:37，多份公开存档显示 Tibo 宣布本轮开始推送，预计美西 12 月 29 日 18:00 PST（北京时间 12 月 30 日 10:00）前传播完成，并称是接下来一段时间内的最后一次。预计时刻已过，尚未见明确全部完成、适用套餐或新增重置卡公告；个人到账以 Codex Usage 为准。"
+    "title": "1 月 1 日 Codex 新年完整额度重置消息",
+    "description": "北京时间 1 月 1 日 09:10，两份公开存档显示 Tibo 发布新年完整额度重置消息，引用此前美西下午 5 点的预告。为新一轮重置，不能据此确认 12 月 30 日的落地。X 原帖暂不可直接核验，未公布适用套餐、各账号到账时间或新重置卡，暂保留为观察；个人额度以 Codex Usage 为准。"
   },
   "forecast": {},
   "last_reset": {
@@ -45,6 +45,31 @@
     }
   ],
   "events": [
+    {
+      "id": "2138805081932001443",
+      "title": "1 月 1 日 Codex 新年完整额度重置消息",
+      "type": "global",
+      "type_label": "Codex 重置观察",
+      "status": "observed",
+      "status_label": "公开存档一致 · 原帖待核",
+      "published_at": "2027-01-01T01:10:43Z",
+      "effective_at": null,
+      "summary": "北京时间 1 月 1 日 09:10，两份公开存档显示 Tibo 发布新年完整额度重置消息，引用此前美西下午 5 点的预告。为新一轮重置，不能据此确认 12 月 30 日的落地。X 原帖暂不可直接核验，未公布适用套餐、各账号到账时间或新重置卡，暂保留为观察；个人额度以 Codex Usage 为准。",
+      "source_url": "https://x.com/thsottiaux/status/2138805081932001443"
+    },
+    {
+      "id": "2138759663550452084",
+      "title": "1 月 1 日 Codex 新年重置预告 · 预计 09:00",
+      "type": "global",
+      "type_label": "Codex 重置预告",
+      "status": "announced",
+      "status_label": "历史预告",
+      "published_at": "2026-12-31T22:10:14Z",
+      "effective_at": null,
+      "summary": "北京时间 12 月 31 日 13:36，公开存档显示 Tibo 预告次日重置；1 月 1 日 06:10 补充美西下午 5 点，即北京时间当天 09:00。两份公开存档一致，09:00 是预计时间，非实际到账；后续见同日灰色观察。",
+      "source_url": "https://x.com/thsottiaux/status/2138759663550452084",
+      "deadline_at": "2027-01-01T01:00:00Z"
+    },
     {
       "id": "2138086935554113935",
       "title": "12 月 30 日 Codex 重置正在推送 · 预计 10:00 前",
@@ -499,12 +524,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2027-01-01T08:20:23Z",
-    "last_success_at": "2027-01-01T08:20:24Z",
+    "last_attempt_at": "2027-01-01T12:43:15Z",
+    "last_success_at": "2027-01-01T12:43:15Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 7,
+    "new_or_changed": 0,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -9215,9 +9240,9 @@
       }
     ],
     "pipeline": {
-      "last_attempt_at": "2027-01-01T08:20:23Z",
+      "last_attempt_at": "2027-01-01T12:43:15Z",
       "state": "ok",
-      "last_success_at": "2027-01-01T08:20:23Z"
+      "last_success_at": "2027-01-01T12:43:15Z"
     },
     "reviewed_ids": [
       "2137657618319728735"
