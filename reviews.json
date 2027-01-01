@@ -220,6 +220,38 @@
         "https://codex-reset.com.cn/en",
         "https://www.nitter.cf/thsottiaux/status/2138086935554113935"
       ]
+    },
+    {
+      "id": "2138759663550452084",
+      "title": "1 月 1 日 Codex 新年重置预告 · 预计 09:00",
+      "type": "global",
+      "type_label": "Codex 重置预告",
+      "status": "announced",
+      "status_label": "历史预告",
+      "effective_at": null,
+      "deadline_at": "2027-01-01T01:00:00Z",
+      "summary": "北京时间 12 月 31 日 13:36，公开存档显示 Tibo 预告次日重置；1 月 1 日 06:10 补充美西下午 5 点，即北京时间当天 09:00。两份公开存档一致，09:00 是预计时间，非实际到账；后续见同日灰色观察。",
+      "source_url": "https://x.com/thsottiaux/status/2138759663550452084",
+      "verification_sources": [
+        "https://www.codexreset-news.com/tibo?lang=en",
+        "https://nextreset.org/tibo-updates/",
+        "https://x.com/thsottiaux/status/2138509638547222619"
+      ]
+    },
+    {
+      "id": "2138805081932001443",
+      "title": "1 月 1 日 Codex 新年完整额度重置消息",
+      "type": "global",
+      "type_label": "Codex 重置观察",
+      "status": "observed",
+      "status_label": "公开存档一致 · 原帖待核",
+      "effective_at": null,
+      "summary": "北京时间 1 月 1 日 09:10，两份公开存档显示 Tibo 发布新年完整额度重置消息，引用此前美西下午 5 点的预告。为新一轮重置，不能据此确认 12 月 30 日的落地。X 原帖暂不可直接核验，未公布适用套餐、各账号到账时间或新重置卡，暂保留为观察；个人额度以 Codex Usage 为准。",
+      "source_url": "https://x.com/thsottiaux/status/2138805081932001443",
+      "verification_sources": [
+        "https://www.codexreset-news.com/tibo?lang=en",
+        "https://nextreset.org/tibo-updates/"
+      ]
     }
   ],
   "_instructions": "New posts go to data/radar.json review_queue; manually verify original link, timing, plans, reset type, then put approved entries here. Add homepage forecast/status only after independently verified. Do not guess actual individual quota times."
