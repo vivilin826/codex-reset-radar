@@ -499,12 +499,12 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2026-12-31T18:46:27Z",
-    "last_success_at": "2026-12-31T18:46:28Z",
+    "last_attempt_at": "2027-01-01T00:35:52Z",
+    "last_success_at": "2027-01-01T00:35:53Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
-    "new_or_changed": 16,
+    "new_or_changed": 0,
     "auto_review": {
       "confirmed_auto": 0,
       "rule": "tibo_done + third_party_landed within 24h"
@@ -9117,9 +9117,9 @@
       }
     ],
     "pipeline": {
-      "last_attempt_at": "2026-12-31T18:46:27Z",
+      "last_attempt_at": "2027-01-01T00:35:52Z",
       "state": "ok",
-      "last_success_at": "2026-12-31T18:46:27Z"
+      "last_success_at": "2027-01-01T00:35:52Z"
     },
     "reviewed_ids": [
       "2137657618319728735"
