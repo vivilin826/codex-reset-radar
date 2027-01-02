@@ -524,8 +524,8 @@
   ],
   "pipeline": {
     "state": "ok",
-    "last_attempt_at": "2027-01-01T23:38:29Z",
-    "last_success_at": "2027-01-01T23:38:29Z",
+    "last_attempt_at": "2027-01-02T06:16:47Z",
+    "last_success_at": "2027-01-02T06:16:48Z",
     "provider": "codexreset-news.com public API (third-party archive)",
     "message": "候选原帖已更新；完成/范围仍需人工审核",
     "latest_count": 200,
@@ -9306,9 +9306,9 @@
       }
     ],
     "pipeline": {
-      "last_attempt_at": "2027-01-01T23:38:28Z",
+      "last_attempt_at": "2027-01-02T06:16:47Z",
       "state": "ok",
-      "last_success_at": "2027-01-01T23:38:28Z"
+      "last_success_at": "2027-01-02T06:16:47Z"
     },
     "reviewed_ids": [
       "2137657618319728735",
